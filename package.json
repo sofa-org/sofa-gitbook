@@ -9,15 +9,17 @@
   },
   "name": "sofa-gitbook",
   "version": "1.0.0",
-  "description": "![GitBook](https://img.shields.io/badge/GitBook-Documentation-blue)",
-  "main": "index.js",
+  "description": "Source for the SOFA documentation site (docs.sofa.org)",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "check": "node scripts/check-data.mjs",
+    "build": "honkit build . _book && node scripts/postbuild.mjs",
+    "serve": "honkit serve"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "honkit": "^6.0.3"
-  }
+  },
+  "private": true
 }

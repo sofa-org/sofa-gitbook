@@ -6,48 +6,35 @@ SOFA GitBook is the official documentation repository for [SOFA](https://www.sof
 
 ## Overview
 
-- **Structured Documentation:** Written in Markdown for clarity and ease of maintenance.
-- **Navigation:** The table of contents is managed via `SUMMARY.md` so readers can easily navigate the documentation.
-- **Hosting:** Published on GitBook for an interactive online experience.
+- **Structured Documentation:** Written in Markdown, one folder per language.
+- **Navigation:** Each language has its own `SUMMARY.md`; `LANGS.md` lists the languages.
+- **Hosting:** Built with [HonKit](https://github.com/honkit/honkit) and published to GitHub Pages by the deploy workflow on every push to `main`.
+- **Contract data:** `static/*.json` is read by DefiLlama adapters directly from the `main` branch. Keep file paths and key names stable.
 
 ## Project Structure
 
 ```
 sofa-gitbook/
-├── SUMMARY.md       # Directory structure
-├── README.md        # Repository introduction (this file)
-├── book.json        # GitBook configuration file
-└── docs/            # Documentation content
+├── LANGS.md         # Language list
+├── book.json        # HonKit configuration file
+├── en/              # English (source of truth); other languages mirror this layout
+│   ├── SUMMARY.md   # Table of contents
+│   └── README.md    # Landing page
+├── static/          # Images and contract address JSON
+├── scripts/         # Data check, post-build redirects
+└── styles/
 ```
 
 ## Building the Documentation
 
-### 1. Clone the Repository
-
 ```bash
-git clone https://github.com/ytSOFA/sofa-gitbook.git
+git clone https://github.com/sofa-org/sofa-gitbook.git
 cd sofa-gitbook
+npm install
+npm run check    # validate static/*.json
+npm run serve    # preview at http://localhost:4000
+npm run build    # write the site to _book/
 ```
-
-### 2. Install GitBook CLI
-
-```bash
-npm install -g gitbook-cli
-```
-
-### 3. Install Dependencies
-
-```bash
-gitbook install
-```
-
-### 4. Serve the Documentation Locally
-
-```bash
-gitbook serve
-```
-
-Then, open your browser and navigate to http://localhost:4000 to see the documentation.
 
 ## Online Documentation
 

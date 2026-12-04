@@ -1,0 +1,31 @@
+# Paths that were published before the multilingual layout and are still linked from outside.
+# Format: <old path> <new path>. Root-level English pages and the removed la/ pages are redirected automatically.
+01-features/index.html en/
+02-protocols/index.html en/protocols/
+02-protocols/01-dcv-exotic.html en/protocols/
+02-protocols/01-dcv-exotic/index.html en/protocols/
+02-protocols/01-dcv-exotic/01-design/index.html en/technical-design/
+02-protocols/01-dcv-exotic/01-design/01-vaults.html en/technical-design/vault-classification.html
+02-protocols/01-dcv-exotic/01-design/02-oracles.html en/technical-design/oracle.html
+02-protocols/01-dcv-exotic/01-design/03-settlement.html en/technical-design/settlement.html
+02-protocols/01-dcv-exotic/01-design/04-fees.html en/technical-design/fees.html
+02-protocols/01-dcv-exotic/01-design/05-referral.html en/tokenomics/
+02-protocols/01-dcv-exotic/01-design/06-governance.html en/security/governance.html
+02-protocols/01-dcv-exotic/02-developers/01-marketmaker-open-apis.html en/developer/marketmaker-open-apis.html
+02-protocols/01-dcv-exotic/02-developers/02-dapp-open-apis.html en/developer/dapp-open-apis.html
+02-protocols/01-dcv-exotic/02-developers/03-subgraphs.html en/developer/subgraphs.html
+02-protocols/01-dcv-exotic/02-developers/04-bug-bounty.html en/security/bug-bounty.html
+02-protocols/02-dcv-leverage.html en/protocols/
+02-protocols/03-dcv-wm.html en/protocols/
+03-security/index.html en/security/
+04-tokenomics/index.html en/tokenomics/
+04-tokenomics/01-dual-token-model.html en/tokenomics/
+04-tokenomics/01-rch.html en/tokenomics/
+04-tokenomics/02-rch.html en/tokenomics/
+04-tokenomics/02-sofa.html en/tokenomics/
+04-tokenomics/03-sofa.html en/tokenomics/
+developer/links.html en/links/
+referral/index.html en/tokenomics/
+technical-design/automators.html en/technical-design/automator.html
+technical-design/early-settlement.html en/technical-design/settlement.html
+technical-design/product-scope.html en/technical-design/vault-classification.html

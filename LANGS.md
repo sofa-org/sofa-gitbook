@@ -9,4 +9,3 @@
 * 🇫🇷 [Français (French)](fr/)
 * 🇩🇪 [Deutsch (German)](de/)
 * 🇸🇦 [العربية (Arabic)](ar/)
-* 🏛️ [Latina (Latin)](la/)
