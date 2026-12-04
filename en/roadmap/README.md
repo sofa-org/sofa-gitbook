@@ -31,7 +31,7 @@ Launch of new Structured Product type
 
 Use-case expansion for $RCH
 
-## Q4 and Beyond
+## Q4 2024
 
 Significant ecosystem expansion with new partner protocols
 
@@ -39,6 +39,18 @@ Significant ecosystem expansion with new partner protocols
 
 - Automators
 - Dual Currency Investment
+
+## Q2 2025
+
+- $SOFA Points
+
+## Q3 2025
+
+- Automator 2.0
+
+## 2026
+
+Deepen the multi-chain ecosystem and strengthen partnerships
 
 ## Q1 2027
 

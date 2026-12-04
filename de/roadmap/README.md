@@ -31,7 +31,7 @@ Einführung eines neuen strukturierten Produkttyps
 
 Erweiterung der Anwendungsfälle für $RCH
 
-## Q4 und darüber hinaus
+## Q4 2024
 
 Bedeutende Erweiterung des Ökosystems mit neuen Partnerprotokollen
 
@@ -39,6 +39,18 @@ Bedeutende Erweiterung des Ökosystems mit neuen Partnerprotokollen
 
 - Automators
 - Dual Currency Investment
+
+## Q2 2025
+
+- $SOFA Punkte
+
+## Q3 2025
+
+- Automator 2.0
+
+## 2026
+
+Das Multi-Chain-Ökosystem vertiefen und Partnerschaften stärken
 
 ## Q1 2027
 

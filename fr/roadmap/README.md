@@ -31,7 +31,7 @@ Lancement d'un nouveau type de produit structuré
 
 Expansion des cas d'utilisation pour $RCH
 
-## T4 et au-delà
+## T4 2024
 
 Expansion significative de l'écosystème avec de nouveaux protocoles partenaires
 
@@ -39,6 +39,18 @@ Expansion significative de l'écosystème avec de nouveaux protocoles partenaire
 
 - Automators
 - Investissement en double devise
+
+## T2 2025
+
+- Points $SOFA
+
+## T3 2025
+
+- Automator 2.0
+
+## 2026
+
+Approfondir l'écosystème multi-chaînes et renforcer les partenariats
 
 ## T1 2027
 
