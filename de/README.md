@@ -2,9 +2,11 @@
 description: "SOFA.org ist eine dezentralisierte, gemeinnützige Organisation, die sich auf die Förderung des DeFi-Ökosystems konzentriert."
 ---
 
-![SOFA](../static/1.png)
+<div class="sofa-hero"><h1>SOFA.org Übersicht</h1><p>Dezentrale, gemeinnützige Infrastruktur für die On-Chain-Abwicklung strukturierter Produkte.</p><div class="sofa-actions"><a class="sofa-button is-primary" href="user-guide/README.md">Loslegen</a><a class="sofa-button" href="developer/README.md">Entwicklerdokumentation</a></div></div>
 
-# SOFA.org Übersicht
+<div class="sofa-cards"><a class="sofa-card" href="protocols/README.md"><strong>Produkte</strong><span>Die strukturierten Produkte Earn und Surge erklärt.</span></a><a class="sofa-card" href="technical-design/fees.md"><strong>Gebühren</strong><span>Was jeder Produkttyp kostet und wann.</span></a><a class="sofa-card" href="tokenomics/README.md"><strong>Tokenomics</strong><span>$RCH-Airdrops und der Governance-Token $SOFA.</span></a><a class="sofa-card" href="developer/contracts.md"><strong>Contracts</strong><span>Bereitgestellte Adressen auf allen unterstützten Chains.</span></a><a class="sofa-card" href="security/README.md"><strong>Sicherheit</strong><span>Audits, Bug Bounty und Risikofaktoren.</span></a><a class="sofa-card" href="developer/dapp-open-apis.md"><strong>APIs</strong><span>SOFA-Quotes und -Positionen in Ihre App einbinden.</span></a></div>
+
+<div class="sofa-facts"><div class="sofa-fact"><small>Geprüft von</small>PeckShield · Code4rena · SigmaPrime · yAudit</div><div class="sofa-fact"><small>Verfügbar auf</small>Ethereum · Arbitrum · BNB Chain · Polygon · Sei</div></div>
 
 ## Was ist SOFA.org?
 

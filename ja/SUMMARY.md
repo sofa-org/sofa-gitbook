@@ -1,9 +1,14 @@
 # 概要
 
+## はじめに
+
 * [SOFA.org 概要](README.md)
 * [次世代 DeFi の革新](innovating/README.md)
 * [SOFA プロトコルへようこそ](protocols/README.md)
 * [ロードマップ](roadmap/README.md)
+
+## SOFA を使う
+
 * [ユーザーガイド](user-guide/README.md)
   * [Earn](user-guide/earn.md)
   * [Surge](user-guide/surge.md)
@@ -20,9 +25,15 @@
   * [バグバウンティプログラム](security/bug-bounty.md)
   * [ガバナンスフレームワーク](security/governance.md)
   * [外部の不測の事態とリスク要因](security/external.md)
+
+## トークン
+
 * [トークノミクス](tokenomics/README.md)
   * [仮想の $RCH フロートシナリオ (LP + 累積エアドロップ)](tokenomics/rch-scenario.md)
 * [$SOFA ポイント](sofa-point/README.md)
+
+## リソース
+
 * [SOFA よくある質問](faq/README.md)
 * [開発者ドキュメント](developer/README.md)
   * [マーケットメイカーオープン API](developer/marketmaker-open-apis.md)

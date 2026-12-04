@@ -1,9 +1,14 @@
 # 概要
 
+## 简介
+
 * [SOFA.org 概览](README.md)
 * [创新下一波 DeFi](innovating/README.md)
 * [欢迎来到 SOFA 协议](protocols/README.md)
 * [路线图](roadmap/README.md)
+
+## 使用 SOFA
+
 * [用户指南](user-guide/README.md)
   * [赚取](user-guide/earn.md)
   * [激增](user-guide/surge.md)
@@ -20,9 +25,15 @@
   * [漏洞赏金计划](security/bug-bounty.md)
   * [治理框架](security/governance.md)
   * [外部应急与风险因素](security/external.md)
+
+## 代币
+
 * [代币经济学](tokenomics/README.md)
   * [假设的 $RCH 流通场景（LP + 累积空投）](tokenomics/rch-scenario.md)
 * [$SOFA 积分](sofa-point/README.md)
+
+## 资源
+
 * [SOFA 常见问题](faq/README.md)
 * [开发者文档](developer/README.md)
   * [做市商开放 API](developer/marketmaker-open-apis.md)

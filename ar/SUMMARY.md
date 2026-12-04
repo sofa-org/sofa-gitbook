@@ -1,9 +1,14 @@
 # ملخص
 
+## مقدمة
+
 * [نظرة عامة على SOFA.org](README.md)
 * [ابتكار الموجة التالية من DeFi](innovating/README.md)
 * [مرحبًا بكم في بروتوكولات SOFA](protocols/README.md)
 * [خارطة الطريق](roadmap/README.md)
+
+## استخدام SOFA
+
 * [دليل المستخدم](user-guide/README.md)
   * [Earn](user-guide/earn.md)
   * [Surge](user-guide/surge.md)
@@ -20,9 +25,15 @@
   * [برنامج مكافآت الأخطاء](security/bug-bounty.md)
   * [إطار الحوكمة](security/governance.md)
   * [الطوارئ الخارجية وعوامل المخاطر](security/external.md)
+
+## الرموز
+
 * [اقتصاديات الرموز](tokenomics/README.md)
   * [سيناريو افتراضي للمعروض المتداول من $RCH (LP + الإسقاطات الجوية التراكمية)](tokenomics/rch-scenario.md)
 * [نقاط $SOFA](sofa-point/README.md)
+
+## الموارد
+
 * [أسئلة شائعة حول SOFA](faq/README.md)
 * [وثائق المطورين](developer/README.md)
   * [واجهات برمجة التطبيقات المفتوحة لصانع السوق](developer/marketmaker-open-apis.md)

@@ -1,9 +1,14 @@
 # Summary
 
+## Introduction
+
 * [SOFA.org Overview](README.md)
 * [Innovating the Next Wave of DeFi](innovating/README.md)
 * [Welcome To the SOFA Protocols](protocols/README.md)
 * [Roadmap](roadmap/README.md)
+
+## Using SOFA
+
 * [User Guide](user-guide/README.md)
   * [Earn](user-guide/earn.md)
   * [Surge](user-guide/surge.md)
@@ -20,9 +25,15 @@
   * [Bug Bounty Program](security/bug-bounty.md)
   * [Governance Framework](security/governance.md)
   * [External Contingencies & Risk Factors](security/external.md)
+
+## Tokens
+
 * [Tokenomics](tokenomics/README.md)
   * [Hypothetical $RCH Float Scenario (LP + Cumulative Airdrops)](tokenomics/rch-scenario.md)
 * [$SOFA Points](sofa-point/README.md)
+
+## Resources
+
 * [SOFA FAQs](faq/README.md)
 * [Developer Documentation](developer/README.md)
   * [Market Maker Open APIs](developer/marketmaker-open-apis.md)

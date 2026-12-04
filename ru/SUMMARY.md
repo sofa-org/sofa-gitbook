@@ -1,9 +1,14 @@
 # Содержание
 
+## Введение
+
 * [Обзор SOFA.org](README.md)
 * [Инновации следующей волны DeFi](innovating/README.md)
 * [Добро пожаловать в протоколы SOFA](protocols/README.md)
 * [Дорожная карта](roadmap/README.md)
+
+## Работа с SOFA
+
 * [Руководство пользователя](user-guide/README.md)
   * [Earn](user-guide/earn.md)
   * [Surge](user-guide/surge.md)
@@ -20,9 +25,15 @@
   * [Программа поощрения за обнаружение ошибок](security/bug-bounty.md)
   * [Рамки управления](security/governance.md)
   * [Внешние непредвиденные обстоятельства и факторы риска](security/external.md)
+
+## Токены
+
 * [Токеномика](tokenomics/README.md)
   * [Гипотетический сценарий обращения $RCH (LP + накопленные аирдропы)](tokenomics/rch-scenario.md)
 * [Очки $SOFA](sofa-point/README.md)
+
+## Ресурсы
+
 * [Часто задаваемые вопросы SOFA](faq/README.md)
 * [Документация для разработчиков](developer/README.md)
   * [Открытые API для маркетмейкеров](developer/marketmaker-open-apis.md)

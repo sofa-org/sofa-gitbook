@@ -2,9 +2,11 @@
 description: "SOFA.org 是一個去中心化的非營利組織，專注於推動 DeFi 生態系統的發展。"
 ---
 
-![SOFA](../static/1.png)
+<div class="sofa-hero"><h1>SOFA.org 概覽</h1><p>去中心化、非營利的基礎設施，在鏈上結算結構化產品。</p><div class="sofa-actions"><a class="sofa-button is-primary" href="user-guide/README.md">開始使用</a><a class="sofa-button" href="developer/README.md">開發者文檔</a></div></div>
 
-# SOFA.org 概覽
+<div class="sofa-cards"><a class="sofa-card" href="protocols/README.md"><strong>產品</strong><span>了解 Earn 和 Surge 結構化產品。</span></a><a class="sofa-card" href="technical-design/fees.md"><strong>費用</strong><span>各類產品收取哪些費用、何時收取。</span></a><a class="sofa-card" href="tokenomics/README.md"><strong>代幣經濟學</strong><span>$RCH 空投與 $SOFA 治理代幣。</span></a><a class="sofa-card" href="developer/contracts.md"><strong>合約</strong><span>各條鏈上的已部署地址。</span></a><a class="sofa-card" href="security/README.md"><strong>安全</strong><span>審計、漏洞賞金與風險因素。</span></a><a class="sofa-card" href="developer/dapp-open-apis.md"><strong>API</strong><span>把 SOFA 的報價和頭寸接入你的應用。</span></a></div>
+
+<div class="sofa-facts"><div class="sofa-fact"><small>審計方</small>PeckShield · Code4rena · SigmaPrime · yAudit</div><div class="sofa-fact"><small>部署於</small>Ethereum · Arbitrum · BNB Chain · Polygon · Sei</div></div>
 
 ## 什麼是 SOFA.org？
 

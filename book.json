@@ -8,16 +8,14 @@
         "katex",
         "-lunr",
         "-search",
+        "-fontsettings",
+        "-sharing",
         "search-plus",
         "back-to-top-button",
         "chapter-fold",
         "intopic-toc"
     ],
     "pluginsConfig": {
-        "fontsettings": {
-            "theme": "white",
-            "family": "sans"
-        },
         "back-to-top-button": {},
         "chapter-fold": {},
         "katex": {

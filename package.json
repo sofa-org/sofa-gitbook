@@ -13,7 +13,7 @@
   "description": "Source for the SOFA documentation site (docs.sofa.org)",
   "scripts": {
     "check": "node scripts/check-data.mjs && node scripts/check-content.mjs && node scripts/check-translations.mjs",
-    "build": "node scripts/prebuild.mjs && honkit build . _book && node scripts/seo.mjs && node scripts/postbuild.mjs",
+    "build": "node scripts/prebuild.mjs && honkit build . _book && node scripts/ui.mjs && node scripts/seo.mjs && node scripts/postbuild.mjs",
     "serve": "node scripts/prebuild.mjs && honkit serve"
   },
   "keywords": [],

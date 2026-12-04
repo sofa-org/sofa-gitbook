@@ -2,9 +2,11 @@
 description: "SOFA.org は、DeFi エコシステムの発展に焦点を当てた分散型の非営利団体です。"
 ---
 
-![SOFA](../static/1.png)
+<div class="sofa-hero"><h1>SOFA.org 概要</h1><p>仕組商品をオンチェーンで決済する、分散型・非営利のインフラ。</p><div class="sofa-actions"><a class="sofa-button is-primary" href="user-guide/README.md">はじめる</a><a class="sofa-button" href="developer/README.md">開発者向けドキュメント</a></div></div>
 
-# SOFA.org 概要
+<div class="sofa-cards"><a class="sofa-card" href="protocols/README.md"><strong>商品</strong><span>Earn と Surge の仕組商品を解説。</span></a><a class="sofa-card" href="technical-design/fees.md"><strong>手数料</strong><span>商品タイプごとの手数料と徴収のタイミング。</span></a><a class="sofa-card" href="tokenomics/README.md"><strong>トークノミクス</strong><span>$RCH エアドロップと $SOFA ガバナンストークン。</span></a><a class="sofa-card" href="developer/contracts.md"><strong>コントラクト</strong><span>対応する各チェーンのデプロイ済みアドレス。</span></a><a class="sofa-card" href="security/README.md"><strong>セキュリティ</strong><span>監査、バグバウンティ、リスク要因。</span></a><a class="sofa-card" href="developer/dapp-open-apis.md"><strong>API</strong><span>SOFA の見積もりとポジションをアプリに組み込む。</span></a></div>
+
+<div class="sofa-facts"><div class="sofa-fact"><small>監査</small>PeckShield · Code4rena · SigmaPrime · yAudit</div><div class="sofa-fact"><small>デプロイ先</small>Ethereum · Arbitrum · BNB Chain · Polygon · Sei</div></div>
 
 ## SOFA.org とは？
 
