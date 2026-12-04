@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>链上结算考虑 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="SOFA 产品如何在到期时通过 ChainLink Automation 完成链上结算。">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -32,6 +32,10 @@
                 
             
                 
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-intopic-toc/style.css">
+                
+            
+                
                 <link rel="stylesheet" href="../../gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
@@ -45,13 +49,7 @@
 
     
         
-    
-        
-    
-        
-    
-        
-    
+        <link rel="stylesheet" href="../styles/website.css">
         
     
 
@@ -129,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 欢迎来到 SOFA 协议 🌏
+                    欢迎来到 SOFA 协议
             
                 </a>
             
@@ -195,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    领取您的 $RCH 奖励！🎁
+                    领取您的 $RCH 奖励！
             
                 </a>
             
@@ -579,16 +577,16 @@
                                 <h1 id="链上结算注意事项">链上结算注意事项</h1>
 <h2 id="结算物流">结算物流</h2>
 <blockquote>
-<p><strong>DeFi世界中的作业调度挑战</strong></p>
+<p><strong>DeFi 世界中的作业调度挑战</strong></p>
 </blockquote>
-<p>对于传统系统来说微不足道的事情，<strong>时间调度的数据检索对于区块链来说是一个挑战，因为智能合约没有原生的类似'Cron'的作业调度器</strong>。我们如何设计一个自动化机制，以确保加密货币中的价格按时调度和更新？</p>
-<p>加密货币中的“算法稳定币”如Basis Cash或ESD曾经席卷DeFi领域，采用“纪元”间隔方法，这需要在每个纪元结束时手动触发以推进操作并建立新的结算价格。<strong>奖励机制被内置到智能合约代码中，以迫使志愿者“触发推进”</strong>，并保持协议的顺利运行。同样，由Andre Cronje（Yearn Finance, Fantom）创立的一个名为Keep3r的热门项目创建了一个虚拟的工作板，人们可以在上面发布推进请求和指定的工作奖励，专门用于这个目的。</p>
+<p>对于传统系统来说微不足道的事情，时间调度的数据检索对于区块链来说是一个挑战，因为智能合约没有原生的类似'Cron'的作业调度器。我们如何设计一个自动化机制，以确保加密货币中的价格按时调度和更新？</p>
+<p>加密货币中的“算法稳定币”如 Basis Cash 或 ESD 曾经席卷 DeFi 领域，采用“纪元”间隔方法，这需要在每个纪元结束时手动触发以推进操作并建立新的结算价格。<strong>奖励机制被内置到智能合约代码中，以迫使志愿者“触发推进”</strong>，并保持协议的顺利运行。同样，由 Andre Cronje（Yearn Finance, Fantom）创立的一个名为 Keep3r 的热门项目创建了一个虚拟的工作板，人们可以在上面发布推进请求和指定的工作奖励，专门用于这个目的。</p>
 <p>这两种解决方案都不太完美，因为它们<strong>最终依赖于人为干预</strong>（动机自利），更不用说由于需要手动操作而导致的<strong>实际最终执行时间的不确定性</strong>。这可能导致不愉快的情况，即结算修正直到到期后很久才更新，从而导致不太满意的用户体验。</p>
 <p>我们能否创建和依赖于链下解决方案来定期触发价格更新？虽然可能，但<strong>我们对集中化的“捷径”不感兴趣</strong>，因为协议可能因服务器故障等风险而受到严重损害。</p>
-<p>如我们在oracle部分所述，SOFA利用<strong>ChainLink的自动化服务作为我们的结算定价来源</strong>。他们的服务通过一个可靠且去中心化的自动化平台，利用经过验证的外部节点操作网络，当前保护着数十亿美元的TVL，实现智能合约功能的条件执行。</p>
-<p>最后，随着<strong>最终结算价格的确定，用户和市场做市商可以随时调用合约来销毁他们的头寸代币并接收应得的付款</strong>，这些计算由智能合约无缝处理，并由SOFA的去中心化oracle提供可靠的数据馈送。</p>
+<p>如我们在 oracle 部分所述，SOFA 利用<strong>ChainLink 的自动化服务作为我们的结算定价来源</strong>。他们的服务通过一个可靠且去中心化的自动化平台，利用经过验证的外部节点操作网络，当前保护着数十亿美元的 TVL，实现智能合约功能的条件执行。</p>
+<p>最后，随着最终结算价格的确定，用户和市场做市商可以随时调用合约来销毁他们的头寸代币并接收应得的付款，这些计算由智能合约无缝处理，并由 SOFA 的去中心化 oracle 提供可靠的数据馈送。</p>
 <h2 id="收益计算">收益计算</h2>
-<p>用于计算产品收益的合约是完全标准化的，与Vault无关且与抵押品无关。相反，<strong>计算合约是由结构化产品的基础类型定义的</strong>，以计算模型支付。以下是一些收益示例：</p>
+<p>用于计算产品收益的合约是完全标准化的，与 Vault 无关且与抵押品无关。相反，<strong>计算合约是由结构化产品的基础类型定义的</strong>，以计算模型支付。以下是一些收益示例：</p>
 <h3 id="区间限制"><em>区间限制</em></h3>
 <ul>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>P</mi><mi>a</mi><mi>y</mi><mi>o</mi><mi>f</mi><mi>f</mi><mrow><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi></mrow><mo>=</mo><mrow><mo fence="true">{</mo><mtable><mtr><mtd><mrow><mi>X</mi><mo separator="true">,</mo><mi>H</mi><mi>i</mi><mi>g</mi><mi>h</mi><mi>S</mi><mi>e</mi><mi>t</mi><mi>t</mi><mi>l</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi><mo>≥</mo><mi>H</mi><mi>i</mi><mi>g</mi><mi>h</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi><mo>∨</mo><mi>L</mi><mi>o</mi><mi>w</mi><mi>S</mi><mi>e</mi><mi>t</mi><mi>t</mi><mi>l</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi><mo>≤</mo><mi>L</mi><mi>o</mi><mi>w</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi></mrow></mtd></mtr><mtr><mtd><mrow><mn>0</mn><mo separator="true">,</mo><mi>H</mi><mi>i</mi><mi>g</mi><mi>h</mi><mi>S</mi><mi>e</mi><mi>t</mi><mi>t</mi><mi>l</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi><mo>&lt;</mo><mi>H</mi><mi>i</mi><mi>s</mi><mi>g</mi><mi>h</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi><mo>∧</mo><mi>L</mi><mi>o</mi><mi>w</mi><mi>S</mi><mi>e</mi><mi>t</mi><mi>t</mi><mi>l</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi><mo>&gt;</mo><mi>L</mi><mi>o</mi><mi>w</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi></mrow></mtd></mtr></mtable></mrow></mrow><annotation encoding="application/x-tex">Payoff{maker}=\begin{cases}X, HighSettlePrice\geq HighStrikePrice\vee LowSettlePrice\leq LowStrikePrice\\  0, HighSettlePrice&lt;HisghStrikePrice\wedge LowSettlePrice&gt;LowStrikePrice\end{cases}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:1.75em;"></span><span class="strut bottom" style="height:3.0000299999999998em;vertical-align:-1.25003em;"></span><span class="base textstyle uncramped"><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03588em;">y</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.10764em;">f</span><span class="mord mathit" style="margin-right:0.10764em;">f</span><span class="mord textstyle uncramped"><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span></span><span class="mrel">=</span><span class="minner textstyle uncramped"><span class="mopen style-wrap reset-textstyle textstyle uncramped" style="top:0em;"><span class="delimsizing size4">{</span></span><span class="mord"><span class="mtable"><span class="col-align-l"><span class="vlist"><span style="top:-0.6819999999999999em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="mord textstyle uncramped"><span class="mord mathit" style="margin-right:0.07847em;">X</span><span class="mpunct">,</span><span class="mord mathit" style="margin-right:0.08125em;">H</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">h</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">e</span><span class="mord mathit">t</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span><span class="mrel">≥</span><span class="mord mathit" style="margin-right:0.08125em;">H</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">h</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span><span class="mbin">∨</span><span class="mord mathit">L</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02691em;">w</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">e</span><span class="mord mathit">t</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span><span class="mrel">≤</span><span class="mord mathit">L</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02691em;">w</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span></span></span><span style="top:0.7579999999999999em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="mord textstyle uncramped"><span class="mord mathrm">0</span><span class="mpunct">,</span><span class="mord mathit" style="margin-right:0.08125em;">H</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">h</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">e</span><span class="mord mathit">t</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span><span class="mrel">&lt;</span><span class="mord mathit" style="margin-right:0.08125em;">H</span><span class="mord mathit">i</span><span class="mord mathit">s</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">h</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span><span class="mbin">∧</span><span class="mord mathit">L</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02691em;">w</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">e</span><span class="mord mathit">t</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span><span class="mrel">&gt;</span><span class="mord mathit">L</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02691em;">w</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span></span><span class="mclose sizing reset-size5 size5 reset-textstyle textstyle uncramped nulldelimiter"></span></span></span></span></span></li>
@@ -656,7 +654,7 @@ X\times\frac{SettlePrice-LowStrikePrice}{HighStrikePrice-LowStrikePrice},LowStri
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"链上结算考虑","level":"1.6.4","depth":2,"next":{"title":"协议费用","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},"previous":{"title":"预言机构建","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*"},"file":{"path":"technical-design/settlement.md","mtime":"2026-12-04T08:34:12.697Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:34:24.750Z"},"basePath":"..","book":{"language":"zh"}});
+            gitbook.page.hasChanged({"page":{"description":"SOFA 产品如何在到期时通过 ChainLink Automation 完成链上结算。","title":"链上结算考虑","level":"1.6.4","depth":2,"next":{"title":"协议费用","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},"previous":{"title":"预言机构建","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/settlement.md","mtime":"2026-12-04T08:56:49.047Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:57:00.936Z"},"basePath":"..","book":{"language":"zh"}});
         });
     </script>
 </div>
@@ -723,6 +721,18 @@ X\times\frac{SettlePrice-LowStrikePrice}{HighStrikePrice-LowStrikePrice},LowStri
     
         
         <script src="../../gitbook/gitbook-plugin-chapter-fold/chapter-fold.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/anchor.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/gumshoe.polyfills.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/plugin.js"></script>
         
     
         

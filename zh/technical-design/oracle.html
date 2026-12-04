@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>预言机构建 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="在加密货币和去中心化金融（DeFi）的世界中，及时准确地获取链下数据至关重要。 由于智能合约无法直接访问外部系统或数据源，预言机通过将外部信息引入区块链来弥合这一差距。">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -32,6 +32,10 @@
                 
             
                 
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-intopic-toc/style.css">
+                
+            
+                
                 <link rel="stylesheet" href="../../gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
@@ -45,13 +49,7 @@
 
     
         
-    
-        
-    
-        
-    
-        
-    
+        <link rel="stylesheet" href="../styles/website.css">
         
     
 
@@ -129,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 欢迎来到 SOFA 协议 🌏
+                    欢迎来到 SOFA 协议
             
                 </a>
             
@@ -195,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    领取您的 $RCH 奖励！🎁
+                    领取您的 $RCH 奖励！
             
                 </a>
             
@@ -578,30 +576,29 @@
                                 
                                 <h1 id="oracle-construction">Oracle Construction</h1>
 <p>在加密货币和去中心化金融（DeFi）的世界中，<strong>及时准确地获取链下数据至关重要。</strong> 由于智能合约无法直接访问外部系统或数据源，预言机通过将外部信息引入区块链来弥合这一差距。必须提供可信的数据服务，以确保结算的完全透明和可追溯性，同时尽量减少可能的争议。</p>
-<p>以高度去中心化、可靠性和适应性著称的<strong>ChainLink</strong>预言机服务被选为SOFA获取链下数据的主要方式。此外，使用ChainLink价格馈送还有<strong>额外的好处，即保护协议免受“闪电贷攻击”</strong>，而<strong>数据馈送的来源将来自Coinbase等信誉良好的交易平台</strong>，以确保数据的完整性。</p>
-<p><img src="../../static/chainlink.png" alt=""></img></p>
-<p>SOFA利用<a href="https://www.apro.com" target="_blank">APRO Oracle</a>来保护我们在多条链上的资产。来自<strong>APRO Oracle</strong>的支持和保护使我们能够保持链上资产的稳定性和安全性。有关更多信息，请参阅<a href="https://docs.apro.com/en" target="_blank">APRO Oracle文档</a>。</p>
-<p><img src="../../static/apro.jpg" alt=""></img></p>
+<p>以高度去中心化、可靠性和适应性著称的<strong>ChainLink</strong>预言机服务被选为 SOFA 获取链下数据的主要方式。此外，使用 ChainLink 价格馈送还有<strong>额外的好处，即保护协议免受“闪电贷攻击”</strong>，而<strong>数据馈送的来源将来自 Coinbase 等信誉良好的交易平台</strong>，以确保数据的完整性。</p>
+<p>SOFA 利用<a href="https://www.apro.com" target="_blank">APRO Oracle</a>来保护我们在多条链上的资产。来自<strong>APRO Oracle</strong>的支持和保护使我们能够保持链上资产的稳定性和安全性。有关更多信息，请参阅<a href="https://docs.apro.com/en" target="_blank">APRO Oracle 文档</a>。</p>
+<p><img src="../../static/apro.jpg" alt="Oracle Construction"></img></p>
 <h2 id="现货价格--到期价格">现货价格 / 到期价格</h2>
 <p>通过预言机在链上获取基础资产的当前价格通常有两种方式：</p>
 <ul>
-<li>从Uniswap等去中心化交易所（DEX）调用合约以获取基础资产的价格或时间加权平均价格（TWAP）</li>
-<li>通过ChainLink等预言机服务提供的数据馈送获取资产价格</li>
+<li>从 Uniswap 等去中心化交易所（DEX）调用合约以获取基础资产的价格或时间加权平均价格（TWAP）</li>
+<li>通过 ChainLink 等预言机服务提供的数据馈送获取资产价格</li>
 </ul>
-<p>考虑到结算价格需要尽可能接近CeFi交易所价格（以便用户或做市商对冲）以及出于安全原因（避免操纵和攻击），我们<strong>选择ChainLink的数据馈送作为我们的到期价格的预言机来源</strong>。</p>
-<p>通过ChainLink的去中心化数据源从不同交易所聚合的定价信息，我们确保我们的智能合约执行基于最新、可靠和最公平的公开可用定价数据集。</p>
+<p>考虑到结算价格需要尽可能接近 CeFi 交易所价格（以便用户或做市商对冲）以及出于安全原因（避免操纵和攻击），我们选择 ChainLink 的数据馈送作为我们的到期价格的预言机来源。</p>
+<p>通过 ChainLink 的去中心化数据源从不同交易所聚合的定价信息，我们确保我们的智能合约执行基于最新、可靠和最公平的公开可用定价数据集。</p>
 <h2 id="从历史收盘价计算得出的价格">从历史收盘价计算得出的价格</h2>
-<p>对于像Rangebound这样的产品，需要知道从铸造开始到到期的基础代币的最高和最低价格，以计算最终支付。常见的链上通常无法提供此数据，因为链上预言机不提供连续的时间序列数据。</p>
-<p>我们没有部署自己的预言机合约作为一种（常见的）中心化妥协，而是在<strong>ChainLink的Functions产品</strong>中找到了一个解决方案。得益于最新的创新，我们能够以去中心化的方式调用链下API，并通过像典型数据馈送一样的去中心化节点在链上发布获取的数据。</p>
-<p><img src="../../static/KxYlbnS0IoEtX6xAxV1uB0WKsLg.png" alt=""></img></p>
+<p>对于像 Rangebound 这样的产品，需要知道从铸造开始到到期的基础代币的最高和最低价格，以计算最终支付。常见的链上通常无法提供此数据，因为链上预言机不提供连续的时间序列数据。</p>
+<p>我们没有部署自己的预言机合约作为一种（常见的）中心化妥协，而是在<strong>ChainLink 的 Functions 产品</strong>中找到了一个解决方案。得益于最新的创新，我们能够以去中心化的方式调用链下 API，并通过像典型数据馈送一样的去中心化节点在链上发布获取的数据。</p>
+<p><img src="../../static/KxYlbnS0IoEtX6xAxV1uB0WKsLg.png" alt="从历史收盘价计算得出的价格"></img></p>
 <h2 id="自动化定期更新服务">自动化定期更新服务</h2>
-<p>SOFA利用ChainLink自动化服务，确保价格定期自动更新并推送到区块链上。ChainLink自动化提供了一个去中心化网络，智能合约可以在其中调度和自动执行复杂任务，包括间隔数据更新、触发事件，甚至关键合约调整。这<strong>确保链上价格始终保持最新，并为SOFA的连接dApp网络提供数据信心</strong>。</p>
-<p><img src="../../static/FESNbrjpEobC0DxtBz5u6Og0sgf.png" alt=""></img></p>
+<p>SOFA 利用 ChainLink 自动化服务，确保价格定期自动更新并推送到区块链上。ChainLink 自动化提供了一个去中心化网络，智能合约可以在其中调度和自动执行复杂任务，包括间隔数据更新、触发事件，甚至关键合约调整。这确保链上价格始终保持最新，并为 SOFA 的连接 dApp 网络提供数据信心。</p>
+<p><img src="../../static/FESNbrjpEobC0DxtBz5u6Og0sgf.png" alt="自动化定期更新服务"></img></p>
 <h2 id="去中心化和可追溯性">去中心化和可追溯性</h2>
-<p>忠于我们的核心DeFi精神，<strong>SOFA的价格数据检索过程将始终完全去中心化</strong>，在合约层面提供完整的审计可追溯性。我们对透明处理的倡导确保系统中的每一步都可以被用户公开验证，定价数据的细节如提供者来源和聚合逻辑始终可观察。</p>
-<h2 id="oracle服务中的持续创新">Oracle服务中的持续创新</h2>
-<p>尽管ChainLink仍然是DeFi数据可靠性的黄金标准，SOFA正在不断探索并了解oracle服务中的最新创新。我们意识到过度依赖有限的供应商来源的问题，并将<strong>尽可能在技术上努力多样化我们的协议输入</strong>。</p>
-<p>从长远来看，SOFA力求为用户提供一个强大、透明、去中心化和可持续的数据获取系统，以保障用户利益，同时确保运营的长久性。</p>
+<p>忠于我们的核心 DeFi 精神，<strong>SOFA 的价格数据检索过程将始终完全去中心化</strong>，在合约层面提供完整的审计可追溯性。我们对透明处理的倡导确保系统中的每一步都可以被用户公开验证，定价数据的细节如提供者来源和聚合逻辑始终可观察。</p>
+<h2 id="oracle-服务中的持续创新">Oracle 服务中的持续创新</h2>
+<p>尽管 ChainLink 仍然是 DeFi 数据可靠性的黄金标准，SOFA 正在不断探索并了解 oracle 服务中的最新创新。我们意识到过度依赖有限的供应商来源的问题，并将<strong>尽可能在技术上努力多样化我们的协议输入</strong>。</p>
+<p>从长远来看，SOFA 力求为用户提供一个强大、透明、去中心化和可持续的数据获取系统，以保障用户利益，同时确保运营的长久性。</p>
 
                                 
                                 </section>
@@ -645,7 +642,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"预言机构建","level":"1.6.3","depth":2,"next":{"title":"链上结算考虑","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"previous":{"title":"定义您的风险偏好","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*"},"file":{"path":"technical-design/oracle.md","mtime":"2026-12-04T08:34:12.697Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:34:24.750Z"},"basePath":"..","book":{"language":"zh"}});
+            gitbook.page.hasChanged({"page":{"description":"在加密货币和去中心化金融（DeFi）的世界中，及时准确地获取链下数据至关重要。 由于智能合约无法直接访问外部系统或数据源，预言机通过将外部信息引入区块链来弥合这一差距。","title":"预言机构建","level":"1.6.3","depth":2,"next":{"title":"链上结算考虑","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"previous":{"title":"定义您的风险偏好","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/oracle.md","mtime":"2026-12-04T08:56:49.047Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:57:00.936Z"},"basePath":"..","book":{"language":"zh"}});
         });
     </script>
 </div>
@@ -712,6 +709,18 @@
     
         
         <script src="../../gitbook/gitbook-plugin-chapter-fold/chapter-fold.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/anchor.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/gumshoe.polyfills.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/plugin.js"></script>
         
     
         

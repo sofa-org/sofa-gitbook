@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Protocol Fees · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="At SOFA, we are committed to creating a fair and transparent financial ecosystem where users can democratically purchase in a wide gamut of structured…">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -32,6 +32,10 @@
                 
             
                 
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-intopic-toc/style.css">
+                
+            
+                
                 <link rel="stylesheet" href="../../gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
@@ -45,13 +49,7 @@
 
     
         
-    
-        
-    
-        
-    
-        
-    
+        <link rel="stylesheet" href="../styles/website.css">
         
     
 
@@ -129,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Welcome To the SOFA Protocols 🌏
+                    Welcome To the SOFA Protocols
             
                 </a>
             
@@ -195,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Claiming Your $RCH Rewards! 🎁
+                    Claiming Your $RCH Rewards!
             
                 </a>
             
@@ -577,12 +575,12 @@
                                 <section class="normal markdown-section">
                                 
                                 <h1 id="protocol-fees">Protocol Fees</h1>
-<p>At SOFA, we are committed to creating a fair and transparent financial ecosystem where users can democratically purchase in a wide gamut of structured products with transparent and fair pricing from market makers.  Furthermore, <strong>as a fully decentralized project, we want to ensure that any protocol gains are primarily shared with our underlying users</strong>, ensuring full incentive alignment rather than privileged payouts to special interest groups.  As such, we have devised a series of fee structures with <strong>'fair-launch' tokenomics to ensure proper value-accrual and support long-term platform longevity</strong>.  There will be no VC joy-riding or exit-liquidity dumps within SOFA.</p>
+<p>At SOFA, we are committed to creating a fair and transparent financial ecosystem where users can democratically purchase in a wide gamut of structured products with transparent and fair pricing from market makers. Furthermore, as a fully decentralized project, we want to ensure that any protocol gains are primarily shared with our underlying users, ensuring full incentive alignment rather than privileged payouts to special interest groups. As such, we have devised a series of fee structures with 'fair-launch' tokenomics to ensure proper value-accrual and support long-term platform longevity. There will be no VC joy-riding or exit-liquidity dumps within SOFA.</p>
 <h2 id="protocol-fees">Protocol Fees</h2>
 <blockquote>
-<p>💰 For Earn and Surge products, SOFA collects 15% of the user's option premium as a base trading fee.  Furthermore, in the event of a 'winning' payout occurring for the user, a further 5% settlement fee will be charged against the total Gross Upside Payout.</p>
+<p>💰 For Earn and Surge products, SOFA collects 15% of the user's option premium as a base trading fee. Furthermore, in the event of a 'winning' payout occurring for the user, a further 5% settlement fee will be charged against the total Gross Upside Payout.</p>
 </blockquote>
-<p>Fees depend on the product type.  The trading and settlement fee rates are protocol parameters stored on-chain: every vault reads them from the fee collector contract it points to, so the live values can be checked by calling <code>tradingFeeRate()</code> and <code>settlementFeeRate()</code> on the vault's <code>feeCollector</code>.  Rates can differ between vault groups.</p>
+<p>Fees depend on the product type. The trading and settlement fee rates are protocol parameters stored on-chain: every vault reads them from the fee collector contract it points to, so the live values can be checked by calling <code>tradingFeeRate()</code> and <code>settlementFeeRate()</code> on the vault's <code>feeCollector</code>. Rates can differ between vault groups.</p>
 <table>
 <thead>
 <tr>
@@ -642,16 +640,16 @@
 </li>
 </ol>
 <h3 id="numerical-example-rangebound">Numerical Example (Rangebound)</h3>
-<p><img src="../../static/fees_formula.png" alt=""></img></p>
+<p><img src="../../static/fees_formula.png" alt="Numerical Example (Rangebound)"></img></p>
 <h3 id="distribution-waterfall-usdt">Distribution Waterfall (USDT)</h3>
-<p><img src="../../static/distribution_waterfall.png" alt=""></img></p>
+<p><img src="../../static/distribution_waterfall.png" alt="Distribution Waterfall (USDT)"></img></p>
 <h3 id="native-token-rch-buyback">Native Token ($RCH) Buyback</h3>
 <blockquote>
 <p><strong>Aligning protocol success with Token performance</strong></p>
 </blockquote>
-<p>At SOFA, we believe that the<strong> most straight-forward way to align user and hodler incentives are through token buybacks</strong>, with $RCH being our native utility token.  We will <strong>commit all protocol income to be exclusively used for $RCH buybacks</strong>, creating a virtuous loop of token price gains being driven off protocol usage.</p>
-<p>With a <strong>fixed deflationary supply, methodical release schedule, and usage-driven airdops, the long-term value accretion for $RCH is largely a function of protocol revenue,</strong> which in itself is a direct measure of adoption success.  Furthermore, with <strong>Token airdrops exclusively limited to protocol users and supporters</strong>, we can ensure that they stand best to benefit from SOFA's long-term success, staying true to DeFi's commerical ideals of 'giving back' to true core users and early adopters.</p>
-<p><strong>The token buyback logic is an integral part of the SOFA protocol smart contract</strong>.  Protocol administrators will regularly trigger this process to purchase and burn $RCH with protocol revenue through supported DEX venues.  Destroyed $RCH will be no longer enter circulation, and the total amount of $RCH will gradually decrease over time on rising protocol usage.</p>
+<p>At SOFA, we believe that the most straight-forward way to align user and hodler incentives are through token buybacks, with $RCH being our native utility token. We will commit all protocol income to be exclusively used for $RCH buybacks, creating a virtuous loop of token price gains being driven off protocol usage.</p>
+<p>With a fixed deflationary supply, methodical release schedule, and usage-driven airdops, the long-term value accretion for $RCH is largely a function of protocol revenue, which in itself is a direct measure of adoption success. Furthermore, with Token airdrops exclusively limited to protocol users and supporters, we can ensure that they stand best to benefit from SOFA's long-term success, staying true to DeFi's commerical ideals of 'giving back' to true core users and early adopters.</p>
+<p>The token buyback logic is an integral part of the SOFA protocol smart contract. Protocol administrators will regularly trigger this process to purchase and burn $RCH with protocol revenue through supported DEX venues. Destroyed $RCH will be no longer enter circulation, and the total amount of $RCH will gradually decrease over time on rising protocol usage.</p>
 <p>More details of our Tokenomics model will be covered in its own dedicated section below.</p>
 
                                 
@@ -696,7 +694,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Protocol Fees","level":"1.6.5","depth":2,"next":{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"previous":{"title":"On-Chain Settlement Considerations","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"en","gitbook":"*"},"file":{"path":"technical-design/fees.md","mtime":"2026-12-04T08:34:12.602Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:34:24.750Z"},"basePath":"..","book":{"language":"en"}});
+            gitbook.page.hasChanged({"page":{"description":"At SOFA, we are committed to creating a fair and transparent financial ecosystem where users can democratically purchase in a wide gamut of structured…","title":"Protocol Fees","level":"1.6.5","depth":2,"next":{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"previous":{"title":"On-Chain Settlement Considerations","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"en","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/fees.md","mtime":"2026-12-04T08:56:48.967Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:57:00.936Z"},"basePath":"..","book":{"language":"en"}});
         });
     </script>
 </div>
@@ -763,6 +761,18 @@
     
         
         <script src="../../gitbook/gitbook-plugin-chapter-fold/chapter-fold.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/anchor.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/gumshoe.polyfills.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/plugin.js"></script>
         
     
         

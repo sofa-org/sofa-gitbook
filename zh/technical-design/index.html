@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>技术设计 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="SOFA 协议最初将专注于结算和代币化加密结构化产品，作为我们的概念验证。我们选择了一条“少有人走的路”，首先攻克最复杂的产品，一旦成功部署，将迅速扩展到所有其他加密资产类别。">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -32,6 +32,10 @@
                 
             
                 
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-intopic-toc/style.css">
+                
+            
+                
                 <link rel="stylesheet" href="../../gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
@@ -45,13 +49,7 @@
 
     
         
-    
-        
-    
-        
-    
-        
-    
+        <link rel="stylesheet" href="../styles/website.css">
         
     
 
@@ -129,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 欢迎来到 SOFA 协议 🌏
+                    欢迎来到 SOFA 协议
             
                 </a>
             
@@ -195,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    领取您的 $RCH 奖励！🎁
+                    领取您的 $RCH 奖励！
             
                 </a>
             
@@ -579,7 +577,7 @@
                                 <h2 id="产品范围">产品范围</h2>
 <p>SOFA 协议<strong>最初将专注于结算和代币化加密结构化产品</strong>，作为我们的概念验证。我们选择了一条“少有人走的路”，首先攻克最复杂的产品，一旦成功部署，将迅速扩展到所有其他加密资产类别。SOFA 协议将首先在<strong>以太坊和其他 L1 EVM 区块链</strong>上启动。</p>
 <h2 id="协议工作流程">协议工作流程</h2>
-<p><img src="../../static/draw4.png" alt=""></img></p>
+<p><img src="../../static/draw4.png" alt="协议工作流程"></img></p>
 <p>通过 SOFA 执行典型交易的高级流程如下：</p>
 <ul>
 <li>参与的机构做市商持续向协议的 dApp 流播可执行的结构化产品价格</li>
@@ -591,14 +589,14 @@
 </li>
 <li>相应的头寸代币声明（参考资产详情）将被铸造给用户和做市商，像任何传统的 ERC-20 代币一样可以自由转移到任何其他钱包地址</li>
 </ul>
-<p><img src="../../static/TnMSbh4G7oO4fDxf7FbuTkh2sbe.png" alt=""></img></p>
+<p><img src="../../static/TnMSbh4G7oO4fDxf7FbuTkh2sbe.png" alt="协议工作流程"></img></p>
 <ul>
 <li><strong>仅对于“收益”结构，</strong>保险库中的抵押品将被质押到成熟且安全的收益协议中，如 Compound、AAVE 等，为用户赚取基础利息<ul>
 <li>这一步将进行特别仔细的审查，合格的目的地将由治理代币持有者投票决定</li>
 </ul>
 </li>
 </ul>
-<p><img src="../../static/Stosbf6jcoxtvyxnO3OuSb9XsPf.png" alt=""></img></p>
+<p><img src="../../static/Stosbf6jcoxtvyxnO3OuSb9XsPf.png" alt="协议工作流程"></img></p>
 <ul>
 <li>最后，在产品到期时，相关的支付将被释放，并可由用户和做市商在保险库中领取<ul>
 <li>如果相应的头寸代币被转移到新钱包，地址的所有者将能够在到期后随时领取资产</li>
@@ -606,10 +604,10 @@
 </li>
 </ul>
 <h2 id="代币标准-erc-1155">代币标准 (ERC-1155)</h2>
-<p><strong>SOFA 协议通过 ERC-1155 多代币标准对用户的链上锁定头寸进行代币化，记录重要的头寸细节，如[到期]、[锚定价格]、[做市/接单切换]以及与相关工具相关的其他字段</strong>。</p>
-<p><img src="../../static/UhIbbGdnioqb4pxRiouubc9fsOg.png" alt=""></img></p>
-<p>与传统的单资产代币标准相比，ERC-1155 允许在单个合约中创建和管理多种类型的代币，并支持每种类型的代币具有不同的属性。具有相同参数的头寸仍然可以合并或拆分，同时实现像标准 ERC-20 代币一样方便的转移。<strong>这一创新在广泛的资产兼容性、高灵活性和燃气效率之间取得了平衡</strong>。</p>
-<p><img src="../../static/DkgrbQ5FDo5ZyxxdZvmuoixCsee.png" alt=""></img></p>
+<p>SOFA 协议通过 ERC-1155 多代币标准对用户的链上锁定头寸进行代币化，记录重要的头寸细节，如[到期]、[锚定价格]、[做市/接单切换]以及与相关工具相关的其他字段。</p>
+<p><img src="../../static/UhIbbGdnioqb4pxRiouubc9fsOg.png" alt="代币标准 (ERC-1155)"></img></p>
+<p>与传统的单资产代币标准相比，ERC-1155 允许在单个合约中创建和管理多种类型的代币，并支持每种类型的代币具有不同的属性。具有相同参数的头寸仍然可以合并或拆分，同时实现像标准 ERC-20 代币一样方便的转移。这一创新在广泛的资产兼容性、高灵活性和燃气效率之间取得了平衡。</p>
+<p><img src="../../static/DkgrbQ5FDo5ZyxxdZvmuoixCsee.png" alt="代币标准 (ERC-1155)"></img></p>
 <p>具有相同执行价格和到期时间的头寸代币像任何标准代币一样是可替代的，并且可以在单次操作中批量结算，以实现显著的燃气节省。</p>
 
                                 
@@ -638,7 +636,7 @@
 
             
                 
-                <a href="../user-guide/claim.html" class="navigation navigation-prev " aria-label="Previous page: 领取您的 $RCH 奖励！🎁">
+                <a href="../user-guide/claim.html" class="navigation navigation-prev " aria-label="Previous page: 领取您的 $RCH 奖励！">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
@@ -654,7 +652,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"技术设计","level":"1.6","depth":1,"next":{"title":"保险库分类","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},"previous":{"title":"领取您的 $RCH 奖励！🎁","level":"1.5.3","depth":2,"path":"user-guide/claim.md","ref":"user-guide/claim.md","articles":[]},"articles":[{"title":"保险库分类","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"定义您的风险偏好","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"预言机构建","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"链上结算考虑","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"协议费用","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"自动化器","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"双币投资","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*"},"file":{"path":"technical-design/README.md","mtime":"2026-12-04T08:34:12.697Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:34:24.750Z"},"basePath":"..","book":{"language":"zh"}});
+            gitbook.page.hasChanged({"page":{"description":"SOFA 协议最初将专注于结算和代币化加密结构化产品，作为我们的概念验证。我们选择了一条“少有人走的路”，首先攻克最复杂的产品，一旦成功部署，将迅速扩展到所有其他加密资产类别。","title":"技术设计","level":"1.6","depth":1,"next":{"title":"保险库分类","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},"previous":{"title":"领取您的 $RCH 奖励！","level":"1.5.3","depth":2,"path":"user-guide/claim.md","ref":"user-guide/claim.md","articles":[]},"articles":[{"title":"保险库分类","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"定义您的风险偏好","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"预言机构建","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"链上结算考虑","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"协议费用","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"自动化器","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"双币投资","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/README.md","mtime":"2026-12-04T08:56:49.046Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:57:00.936Z"},"basePath":"..","book":{"language":"zh"}});
         });
     </script>
 </div>
@@ -721,6 +719,18 @@
     
         
         <script src="../../gitbook/gitbook-plugin-chapter-fold/chapter-fold.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/anchor.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/gumshoe.polyfills.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/plugin.js"></script>
         
     
         

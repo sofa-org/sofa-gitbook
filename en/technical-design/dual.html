@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Dual Currency · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="Dual Currency products let a user place a deposit that is repaid in one of two tokens, depending on where the market settles, and earn a premium for…">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -32,6 +32,10 @@
                 
             
                 
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-intopic-toc/style.css">
+                
+            
+                
                 <link rel="stylesheet" href="../../gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
@@ -45,13 +49,7 @@
 
     
         
-    
-        
-    
-        
-    
-        
-    
+        <link rel="stylesheet" href="../styles/website.css">
         
     
 
@@ -129,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Welcome To the SOFA Protocols 🌏
+                    Welcome To the SOFA Protocols
             
                 </a>
             
@@ -195,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Claiming Your $RCH Rewards! 🎁
+                    Claiming Your $RCH Rewards!
             
                 </a>
             
@@ -577,7 +575,7 @@
                                 <section class="normal markdown-section">
                                 
                                 <h1 id="dual-currency">Dual Currency</h1>
-<p>Dual Currency products let a user place a deposit that is repaid in one of two tokens, depending on where the market settles, and earn a premium for accepting either outcome.  They suit users who are happy to buy a token at a lower price, or sell one at a higher price, and want to be paid while they wait.</p>
+<p>Dual Currency products let a user place a deposit that is repaid in one of two tokens, depending on where the market settles, and earn a premium for accepting either outcome. They suit users who are happy to buy a token at a lower price, or sell one at a higher price, and want to be paid while they wait.</p>
 <h2 id="buy-low-and-sell-high">Buy Low and Sell High</h2>
 <table>
 <thead>
@@ -607,19 +605,19 @@
 </tbody>
 </table>
 <p>In both cases the premium is yours to keep.</p>
-<p>Dual Currency vaults are currently live on Ethereum for the RCH/USDT and CRV/crvUSD pairs.  Addresses are listed under <a href="../developer/contracts.html">Deployment Contracts</a>.</p>
+<p>Dual Currency vaults are currently live on Ethereum for the RCH/USDT and CRV/crvUSD pairs. Addresses are listed under <a href="../developer/contracts.html">Deployment Contracts</a>.</p>
 <h2 id="how-a-position-works">How a Position Works</h2>
 <ol>
-<li><strong>Open.</strong>  The user picks an expiry and a target price and accepts a signed quote from a market maker.  The user's deposit and the market maker's premium are locked in the vault together, and the user receives an ERC-1155 position token for the combined amount.  The premium is therefore paid up front and is part of the position from the start.</li>
+<li><strong>Open.</strong>  The user picks an expiry and a target price and accepts a signed quote from a market maker. The user's deposit and the market maker's premium are locked in the vault together, and the user receives an ERC-1155 position token for the combined amount. The premium is therefore paid up front and is part of the position from the start.</li>
 <li><strong>Expiry.</strong>  The position expires at the chosen expiry time.</li>
-<li><strong>Exercise window.</strong>  For <strong>2 hours after expiry</strong>, the market maker may exercise all or part of the position.  To exercise, the market maker pays the other token at the target price and takes the corresponding amount of the locked deposit.</li>
-<li><strong>Redeem.</strong>  Once the 2-hour window has closed, the user redeems the position.  The payout is the unexercised part in the deposited token plus the exercised part converted at the target price.  If only part of a product was exercised, every holder of that product is paid in the same proportion of the two tokens.</li>
+<li><strong>Exercise window.</strong>  For <strong>2 hours after expiry</strong>, the market maker may exercise all or part of the position. To exercise, the market maker pays the other token at the target price and takes the corresponding amount of the locked deposit.</li>
+<li><strong>Redeem.</strong>  Once the 2-hour window has closed, the user redeems the position. The payout is the unexercised part in the deposited token plus the exercised part converted at the target price. If only part of a product was exercised, every holder of that product is paid in the same proportion of the two tokens.</li>
 </ol>
-<p>Whether the market maker exercises is the market maker's decision; the vault does not read an oracle price for Dual Currency products.  The target price and expiry are fixed when the position is opened and cannot be changed afterwards.</p>
+<p>Whether the market maker exercises is the market maker's decision; the vault does not read an oracle price for Dual Currency products. The target price and expiry are fixed when the position is opened and cannot be changed afterwards.</p>
 <h2 id="yield-on-locked-deposits">Yield on Locked Deposits</h2>
-<p>Deposits in USDT, crvUSD and $RCH vaults are placed in Aave, Curve savings and $RCH staking respectively while they are locked.  That yield is collected as the protocol fee instead of a deduction from the user's payout.  CRV deposits are held as CRV and are charged a fee on the payout.  See <a href="fees.html">Protocol Fees</a> for the details.</p>
+<p>Deposits in USDT, crvUSD and $RCH vaults are placed in Aave, Curve savings and $RCH staking respectively while they are locked. That yield is collected as the protocol fee instead of a deduction from the user's payout. CRV deposits are held as CRV and are charged a fee on the payout. See <a href="fees.html">Protocol Fees</a> for the details.</p>
 <h2 id="rch-airdrops">$RCH Airdrops</h2>
-<p>Dual Currency trades earn $RCH airdrops.  The premium approximation and vault weight used for Dual are listed under <a href="../tokenomics/">Tokenomics</a>.</p>
+<p>Dual Currency trades earn $RCH airdrops. The premium approximation and vault weight used for Dual are listed under <a href="../tokenomics/">Tokenomics</a>.</p>
 <h2 id="risks">Risks</h2>
 <ul>
 <li><strong>Conversion risk.</strong>  If the position is exercised, you are repaid in the other token at the target price, even if the market has moved well beyond it by then.</li>
@@ -669,7 +667,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Dual Currency","level":"1.6.7","depth":2,"next":{"title":"Security","level":"1.7","depth":1,"path":"security/README.md","ref":"security/README.md","articles":[{"title":"Bug Bounty Program","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"Governance Framework","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"External Contingencies & Risk Factors","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}]},"previous":{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"en","gitbook":"*"},"file":{"path":"technical-design/dual.md","mtime":"2026-12-04T08:34:12.602Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:34:24.750Z"},"basePath":"..","book":{"language":"en"}});
+            gitbook.page.hasChanged({"page":{"description":"Dual Currency products let a user place a deposit that is repaid in one of two tokens, depending on where the market settles, and earn a premium for…","title":"Dual Currency","level":"1.6.7","depth":2,"next":{"title":"Security","level":"1.7","depth":1,"path":"security/README.md","ref":"security/README.md","articles":[{"title":"Bug Bounty Program","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"Governance Framework","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"External Contingencies & Risk Factors","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}]},"previous":{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"en","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/dual.md","mtime":"2026-12-04T08:56:48.967Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:57:00.936Z"},"basePath":"..","book":{"language":"en"}});
         });
     </script>
 </div>
@@ -736,6 +734,18 @@
     
         
         <script src="../../gitbook/gitbook-plugin-chapter-fold/chapter-fold.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/anchor.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/gumshoe.polyfills.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-intopic-toc/plugin.js"></script>
         
     
         
