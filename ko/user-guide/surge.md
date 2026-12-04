@@ -1,22 +1,26 @@
-# 서지
+---
+description: "Surge 프로토콜에서 Rangebound 및 Trend 제품을 구매하는 단계별 가이드."
+---
 
-[서지](https://dapp.sofa.org/products/customize?project=Surge)로 이동
+# Surge
 
-## **범위 제한**
+[Surge](https://dapp.sofa.org/products/customize?project=Surge)로 이동
 
-### **1단계: 제품 선택하기**
+## Rangebound
 
-→ 프로토콜 탭으로 이동하여 서지를 클릭합니다.
+### 1단계: 제품 선택하기
 
-→ **범위 제한** 구조화된 제품을 선택합니다.
+→ 프로토콜 탭으로 이동하여 Surge를 클릭합니다.
+
+→ **Rangebound** 구조화된 제품을 선택합니다.
 
 → 선호하는 기초 자산을 선택합니다—BTC 또는 ETH.
 
 → 선택한 자산에 대해 나열된 Top Pick Trades 중 하나를 선택합니다.
 
-![](../../static/D5kEbfGCroUXUbxsASLuvX8asmh.png)
+![1단계: 제품 선택하기](../../static/D5kEbfGCroUXUbxsASLuvX8asmh.png)
 
-### **2단계: 거래 세부정보 설정하기**
+### 2단계: 거래 세부정보 설정하기
 
 → 빠른 선택을 위해 상단에 Quick Picks가 표시됩니다.
 
@@ -26,9 +30,9 @@
 
 → 선택한 내용을 검토하고 **모든 티켓 구매**를 클릭하여 진행합니다.
 
-![](../../static/K4nfbKWLQoD1tNxcYt5uVYs5ssd.png)
+![2단계: 거래 세부정보 설정하기](../../static/K4nfbKWLQoD1tNxcYt5uVYs5ssd.png)
 
-### **3단계: 거래 확인하기**
+### 3단계: 거래 확인하기
 
 프롬프트가 표시되면 거래 확인을 위해 다음 창과 상호작용합니다:
 
@@ -37,26 +41,27 @@
 
 ✅ 두 작업이 모두 완료되어야 거래가 성공적으로 수행됩니다.
 
-![](../../static/MNn5b6amVo2vDqxlgGyuZEjEsic.png)
+![3단계: 거래 확인하기](../../static/MNn5b6amVo2vDqxlgGyuZEjEsic.png)
 
-![](../../static/NcKjbHhfVoXaJgxVOkPuX1Isswh.png)
+![3단계: 거래 확인하기](../../static/NcKjbHhfVoXaJgxVOkPuX1Isswh.png)
 
-### **4단계: 거래 실행**
+### 4단계: 거래 실행
 
 → 축하합니다! 귀하의 거래가 성공적으로 온체인에 제출되었습니다. ✅
 
-![](../../static/JDidb7C0Go1YWLxacZ1umoO5sMg.png)
+![4단계: 거래 실행](../../static/JDidb7C0Go1YWLxacZ1umoO5sMg.png)
 
-### **5단계: 포지션 모니터링**
+### 5단계: 포지션 모니터링
 
 → 거래 실행 후 거래 세부 정보를 보려면 **포지션** 탭에 액세스하세요.
 
-![](../../static/ImXVbPatdoZlP1xbtoauuLXOsag.png)
+![5단계: 포지션 모니터링](../../static/ImXVbPatdoZlP1xbtoauuLXOsag.png)
 
-### **6단계: 지급금 청구하기**
+### 6단계: 지급금 청구하기
 
 → 정산(만기) 날짜에 **포지션** 탭으로 가서 거래 티켓을 열고 **청구**를 클릭하여 지급금을 받으세요.
 
-## **강세 트렌드 및 약세 트렌드**
+## Bull Trend 및 Bear Trend
 
-범위 제한 제품에 대해 설명된 동일한 단계를 따릅니다.
+Rangebound 제품에 대해 설명된 동일한 단계를 따릅니다.
+

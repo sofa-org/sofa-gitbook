@@ -1,10 +1,14 @@
-# 契約
+---
+description: "Ethereum、Arbitrum、BNB Chain、Polygon、Sei にデプロイされた SOFA コントラクトのアドレス。"
+---
+
+# コントラクト
 
 ## メインネット
 
 ### トークノミクス
 
-| 名前               | アドレス                                    |
+| 名前 | アドレス |
 |--------------------|--------------------------------------------|
 | RCH                | 0x57B96D4aF698605563A4653D882635da59Bf11AF |
 | StRCH              | 0x2B9aeA129B85F51A468274e7271434A83c3BB6b4 |
@@ -15,7 +19,7 @@
 
 ### USDT
 
-| 名前                              | アドレス                                    |
+| 名前 | アドレス |
 |-----------------------------------|--------------------------------------------|
 | DNTVault(ETH/USDT)                | 0x3a253838121b9ad9736fAFc030Cf4971615D68b2 |
 | DNTVault(BTC/USDT)                | 0xD9cFF1bc89f705EaB2579fA2DC86E9a6F971370a |
@@ -42,11 +46,11 @@
 | LeverageBearSpreadVault(ETH/USDT) | 0x3AbC7053ec29e26c1429195fd971F280422ecA80 |
 | LeverageBearSpreadVault(BTC/USDT) | 0x071E0C2BE2b16c8B00173c6535eF8331b8e1feeD |
 
-> AAVEDNTVaultV1.1は、ユーザーが保護されたAPYを得られるように、期限前の請求を無効にしました。
+> AAVEDNTVaultV1.1 は、ユーザーが保護された APY を確実に得られるように、満期前の請求を無効にしました
 
 ### RCH
 
-| 名前                     | アドレス                                    |
+| 名前 | アドレス |
 |--------------------------|--------------------------------------------|
 | DNTVault(ETH/RCH)        | 0xBEFB3aAD1dfb1660444f0D76A91261EF755B2B86 |
 | DNTVault(BTC/RCH)       | 0xBFD58c8150cF7048D5C149fA2bAdDD194b8416fe |
@@ -57,7 +61,7 @@
 
 ### RCH Earn
 
-| 名前                        | アドレス                                    |
+| 名前 | アドレス |
 |-----------------------------|--------------------------------------------|
 | RCHDNTVault(ETH/RCH)        | 0xe517772Fa1EeDAF3F69917240Da5f6dC3294499D |
 | RCHDNTVault(BTC/RCH)       | 0x53EE67c562A7e933679425e6C0070E2b810387A3 |
@@ -68,7 +72,7 @@
 
 ### stETH
 
-| 名前                                     | アドレス                                    |
+| 名前 | アドレス |
 |------------------------------------------|--------------------------------------------|
 | StETHDNTVault(ETH/STETH)                 | 0x141B893e4ae446e634E92116000e54d7fc72Bc65 |
 | StETHDNTVault(BTC/STETH)                | 0xC0f6d3B7B4073Df68DB5897C0884264D03A780C1 |
@@ -85,33 +89,69 @@
 
 ### crvUSD
 
-| 名前                              | アドレス                                    |
+| 名前 | アドレス |
 |-----------------------------------|--------------------------------------------|
 | CrvUSDBullTrendVault(ETH/crvUSD)  | 0xF5BF8aa4b571FF2Be9905289bfcEbC1D46408D9F |
 | CrvUSDBearTrendVault(ETH/crvUSD)  | 0x9832e7E40d5a1495cA7bdbCd6A5C0A90D28F6cFA |
 | CrvUSDBullTrendVault(BTC/crvUSD) | 0x99595455Ba95b286F8e2614470b865e34f034Aa1 |
 | CrvUSDBearTrendVault(BTC/crvUSD) | 0xf421B050647CF6eB757dE873F212e04a5e324487 |
 
-### 自動化ツール
+### Automator
 
-| 名前                              | アドレス                                    |
+| 名前 | アドレス |
 |-----------------------------------|--------------------------------------------|
 | Automator(lbcrvUSD)               | 0x267adC3E106b72ce3b0F2BbDb6c638A12110CF8C |
 | Automator(lecrvUSD)               | 0x31D22b4afEC06e67A37AF38A62a6ec9546c1bF8A |
 | AutomatorFactory(AAVE)            | 0x438b597bdc946dB1Bd62c2BB32CcEc7742Be720b |
 | AutomatorFactory(RCH)               | 0x3079993B5BE4D18d504a6e58939aC6637d47Dc1A |
 
-## アービトラム
+### Automator ボールト (scrvUSD)
+
+| 名前 | アドレス |
+|-------------------------------|--------------------------------------------|
+| SimpleSmartBullVault(scrvUSD) | 0x4A1Bc9d8B2eD7BF9B9C1979037992Cff064E4F40 |
+| SimpleSmartBullVault(scrvUSD) | 0x5e5E689284a614127Af9deA546b8D943B8b80e5c |
+
+### Automator ボールト (aUSDT)
+
+| 名前 | アドレス |
+|-------------------------------------|--------------------------------------------|
+| RebaseSmartBullVault(ETH/aUSDT)     | 0x550cceC27639E01C5d9adE39f75e1351F791d2C2 |
+| RebaseSmartBullVault(BTC/aUSDT)     | 0x622ccb3C38502DD9175B347FD32bb327A7175ffD |
+| RebaseSmartBearVault(ETH/aUSDT)     | 0x26E9aA240070d37C109E976b688E9B05C6Bd946b |
+| RebaseSmartBearVault(BTC/aUSDT)     | 0xA86dC0E47697D23469C1804a3a40021BEfCd89A2 |
+| SellRebaseSmartBullVault(ETH/aUSDT) | 0x4a42a325C5Ec31F6a6eb547B00ce6Bf6f2c057F2 |
+| SellRebaseSmartBullVault(BTC/aUSDT) | 0x81ed11567B73043ad7F05d4531Ba431811029452 |
+| SellRebaseSmartBearVault(ETH/aUSDT) | 0x69Bd97280e3e3597b42b0c9e01000812EAd5af6E |
+| SellRebaseSmartBearVault(BTC/aUSDT) | 0xE8F4CEf205aDCae6521da662954Ebc6fe4497968 |
+
+### R2MNER
+
+| 名前 | アドレス |
+|----------------------------------|--------------------------------------------|
+| R2MNERSmartBullVault(BTC/R2MNER) | 0x09df1703f353a3345261359a43a210448ae4ff6f |
+| R2MNERSmartBearVault(BTC/R2MNER) | 0xf2a7d953b2d7d821cade13f8a3af257b092cfe71 |
+
+### Dual
+
+| 名前 | アドレス |
+|--------------------------------------|--------------------------------------------|
+| CrvUSDDualVault(CRV/crvUSD, Buy Low) | 0xEECACc0D50f26fEe5aa1aFBa83e8c4E77EbA162C |
+| DualVault(CRV/crvUSD, Sell High)     | 0x4dE9d93993C1D4944Fb6044a2dd8877D945Fd43C |
+| AAVEDualVault(RCH/USDT, Buy Low)     | 0x7Df81fDd4B995b31624F3d6662d547ac313B32ad |
+| RCHDualVault(RCH/USDT, Sell High)    | 0x5354C5d057c73B24aa941eA57a07D0E1079be18B |
+
+## Arbitrum
 
 ### トークノミクス
 
-| 名前                              | アドレス                                    |
+| 名前 | アドレス |
 |-----------------------------------|--------------------------------------------|
 | FeeCollector                      | 0x4Bd6bE959897631fbE5a8Aae01707219850e032f |
 
 ### USDT
 
-| 名前                              | アドレス                                    |
+| 名前 | アドレス |
 |-----------------------------------|--------------------------------------------|
 | DNTVault(ETH/USDT)                | 0x7ECd1b5255543F4C2D7D8E475afCd01699dBE2B0 |
 | DNTVault(BTC/USDT)               | 0xdFEb3460771148799b2D4344c369e2b2d6C26c42 |
@@ -136,7 +176,7 @@
 
 ### USDC
 
-| Name                               | Address                                    |
+| 名前 | アドレス |
 |------------------------------------|--------------------------------------------|
 | AAVEDNTVault(ETH/USDC)             | 0x8F9259a355933737F8F11f95d32460eCd5ED0706 |
 | AAVEDNTVault(BTC/USDC)            | 0x3AbC7053ec29e26c1429195fd971F280422ecA80 |
@@ -151,24 +191,55 @@
 | LeverageBearSpreadVault(ETH/USDC)  | 0x4a5B4049a4aFae31278d36768704872f73dA67D1 |
 | LeverageBearSpreadVault(BTC/USDC) | 0x08c57aE48a89b6876A76dC618972Ef1602da7ED8 |
 
-### Automators
+### Automator
 
-| Name                            | Address                                    |
+| 名前 | アドレス |
 |---------------------------------|--------------------------------------------|
 | Automator(USDT)                 | 0x4C241483B4a85e44C59bcEcFe17A4E7d0A073CDB |
 | AutomatorFactory(AAVE)          | 0x1893B75A9711E1c84BE86a81Edc7f2929d6E5aFf |
+
+### Automator ボールト (aUSDT)
+
+| 名前 | アドレス |
+|-------------------------------------|--------------------------------------------|
+| RebaseSmartBullVault(ETH/aUSDT)     | 0x3d5489b9846cD3BC3e05D32d46C51d50fA37c049 |
+| RebaseSmartBullVault(BTC/aUSDT)     | 0x40e439cb71379eE5fF6b914313c11A792A385e93 |
+| RebaseSmartBearVault(ETH/aUSDT)     | 0x68C91Df6ecBa6c697217d747f04B72EEDc6af1e7 |
+| RebaseSmartBearVault(BTC/aUSDT)     | 0xC914Ba8F6393cC611BD1d207e317C68BE27943eB |
+| SellRebaseSmartBullVault(ETH/aUSDT) | 0x09ccc21c7f914ce089CB3C512Db0dC5A46aAAd4e |
+| SellRebaseSmartBullVault(BTC/aUSDT) | 0x6c18e7879aFC7b913B97FbCcE49b159181460FB3 |
+| SellRebaseSmartBearVault(ETH/aUSDT) | 0xE4dF808C3Ab52ef62e3A953aA11957eFeFe75933 |
+| SellRebaseSmartBearVault(BTC/aUSDT) | 0xD1c8522B723d625593f2920694e94e1D8Ad1FBd1 |
+
+### USDT (追加)
+
+| 名前 | アドレス |
+|------------------------------|--------------------------------------------|
+| AAVESmartBullVault(ETH/USDT) | 0x3f4DcE54FF5f07F5907123eB678528f7c913C773 |
+| AAVESmartBullVault(BTC/USDT) | 0xCb7C53dd726cAAA129A2736AeBeCf1E5d5Bc87aD |
+| AAVESmartBearVault(ETH/USDT) | 0x3d407e582aA504ac9E8417098807C1E10f2Bb97c |
+| AAVESmartBearVault(BTC/USDT) | 0x4713584839E3Cd8A76433f64318ee202501173cC |
+
+### USDT (Automator)
+
+| 名前 | アドレス |
+|------------------------------|--------------------------------------------|
+| AAVESmartBullVault(ETH/USDT) | 0x986Fa0383C39dBdA1B3A29Ac536fe5Df354Ed160 |
+| AAVESmartBullVault(BTC/USDT) | 0x770f7fcEce69C68B208B80bBc4e3d1Bf8f9c0672 |
+| AAVESmartBearVault(ETH/USDT) | 0x1e5A684d263F42BaC1f2bAd6fB379277D4D6c28C |
+| AAVESmartBearVault(BTC/USDT) | 0xBF898C0C2E7d415dE8FCcc78d1200D029a060560 |
 
 ## BSC
 
 ### トークノミクス
 
-| 名前         | アドレス                                    |
+| 名前 | アドレス |
 |--------------|--------------------------------------------|
 | FeeCollector | 0xEC722a53Efee08ebFF8d2C61622991a33705fA79 |
 
 ### USDT
 
-| 名前                              | アドレス                                    |
+| 名前 | アドレス |
 |-----------------------------------|--------------------------------------------|
 | AAVESmartBullVault(ETH/USDT)      | 0x89c82D1B7616B0a465311FF077db6Bc21d43eA22 |
 | AAVESmartBullVault(BTC/USDT)      | 0x842E97BaA96cFE1534F1A50Da112C7800134656A |
@@ -179,17 +250,35 @@
 | LeverageBearSpreadVault(ETH/USDT) | 0xD0fb7977df47d7Fe946A21679DAbCe877f7A3a05 |
 | LeverageBearSpreadVault(BTC/USDT) | 0xab08fF5dd91636fE556f692825Cadd7bA04A4c97 |
 
+### rtCIC
+
+| 名前 | アドレス |
+|--------------------------------|--------------------------------------------|
+| rtCICSmartBullVault(BTC/rtCIC) | 0x084Ca8e8690e3e8FE0Bd4836c90B4107cD40E712 |
+| rtCICSmartBearVault(BTC/rtCIC) | 0x9b9B91081f2fb23F4872B7C0e50A6d30e5DD8A8b |
+| rtCICSmartBullVault(ETH/rtCIC) | 0x6779E7867cf63D6D78D5bbAb7253450529514C65 |
+| rtCICSmartBearVault(ETH/rtCIC) | 0x72F25A7689eC614E0Ff6376308aF96bea110FEca |
+
+### rtMNER
+
+| 名前 | アドレス |
+|----------------------------------|--------------------------------------------|
+| rtMNERSmartBullVault(BTC/rtMNER) | 0xCd0e489D8f83Ba71130EEF4D71264a6dbBBae742 |
+| rtMNERSmartBearVault(BTC/rtMNER) | 0x4fBC6710B7C394a8cb19998c3dc541b3D25D36f5 |
+| rtMNERSmartBullVault(ETH/rtMNER) | 0x72eCe83959A1621e1E2798198Ab4CC2EcDE6bf13 |
+| rtMNERSmartBearVault(ETH/rtMNER) | 0xa0fA94f10907a8367D01061C1C80a3298dfBcc35 |
+
 ## Polygon
 
 ### トークノミクス
 
-| 名前               | アドレス                                    |
+| 名前 | アドレス |
 |--------------------|--------------------------------------------|
 | FeeCollectorSimple | 0x6a7F97eD710A162cf5F1Eb8024e613FC9Ce9d563 |
 
-### USDT 
+### USDT
 
-| 名前                              | アドレス                                    |
+| 名前 | アドレス |
 |-----------------------------------|--------------------------------------------|
 | AAVESmartBullVault(ETH/USDT)      | 0x4FD90c6B2a81d65a10E366dC5051D4D1A2A1c021 |
 | AAVESmartBullVault(BTC/USDT)      | 0x89c82D1B7616B0a465311FF077db6Bc21d43eA22 |
@@ -200,28 +289,46 @@
 | LeverageBearSpreadVault(ETH/USDT) | 0x41Df07a5E58D551164fCAEaD4c1ee67B77a84776 |
 | LeverageBearSpreadVault(BTC/USDT) | 0xD0fb7977df47d7Fe946A21679DAbCe877f7A3a05 |
 
-## セイ
+## Sei
 
 ### トークノミクス
 
-| 名前               | アドレス                                    |
+| 名前 | アドレス |
 |--------------------|--------------------------------------------|
 | FeeCollectorSimple | 0x6a7F97eD710A162cf5F1Eb8024e613FC9Ce9d563 |
 
-### sUSDa 
+### sUSDa
 
-| 名前                           | アドレス                                    |
+| 名前 | アドレス |
 |--------------------------------|--------------------------------------------|
 | SUSDaBullTrendVault(ETH/sUSDa) | 0x842E97BaA96cFE1534F1A50Da112C7800134656A |
 | SUSDaBearTrendVault(ETH/sUSDa) | 0x46706780749bC41E7Ab99D13BC1B2a74Df40A7DA |
 | SUSDaBullTrendVault(BTC/sUSDa) | 0x5DcEFCa5207c58dCbcf41eF017D1D0EB42d83701 |
-| SUSDaBearTrendVault(BTC/sUSDa) | 0x4573382A9d101EB6DFa1C4B448f939c41fF3e81d |
+| SUSDaBearTrendVault(BTC/sUSDa) | 0x4573382A9d101EB6DFa1C4B448f939c41fF3e81d |  
 
 ### USDC
 
-| 名前                         | アドレス                                   |
+| 名前 | アドレス |
 |------------------------------|--------------------------------------------|
 | USDCBullTrendVault(ETH/USDC) | 0x64bb275066E7275FB0803c3e617Ae3ab2A882fF3 |
 | USDCBearTrendVault(ETH/USDC) | 0x634B69cC4168Cfc1c366078FDeB874AfFBb478b5 |
 | USDCBullTrendVault(BTC/USDC) | 0x088dBBeEC1489c557f8D4fD6146E0590E303d7d9 |
 | USDCBearTrendVault(BTC/USDC) | 0xFFf0d064B1cbf5D4C97D0af56a73a4C7e31DFb0D |
+
+### Automator ボールト (aUSDC)
+
+| 名前 | アドレス |
+|---------------------------------|--------------------------------------------|
+| RebaseSmartBullVault(ETH/aUSDC) | 0x4Bd6bE959897631fbE5a8Aae01707219850e032f |
+| RebaseSmartBullVault(BTC/aUSDC) | 0xD812F221FA9bF01C1F475D03Ae853D90Ee91E79D |
+| RebaseSmartBearVault(ETH/aUSDC) | 0xaA7764bdD6Ee88E2d59933CBb588144c5474503F |
+| RebaseSmartBearVault(BTC/aUSDC) | 0x0c11a73Ae97A68388d1034662C914B022eD26257 |
+
+### ネイティブ USDC
+
+| 名前 | アドレス |
+|------------------------------------|--------------------------------------------|
+| SmartBullAAVEVault(ETH/NativeUSDC) | 0x4f1B513F846821559d59e8324EaeF201Cb5B0479 |
+| SmartBearAAVEVault(ETH/NativeUSDC) | 0x989897f1D976EE0b59Bf0A3172C170D8f3Cb84e3 |
+| SmartBullAAVEVault(BTC/NativeUSDC) | 0x00aEca021D0f06c7dee54D58ee6Af47B5645aB19 |
+| SmartBearAAVEVault(BTC/NativeUSDC) | 0x6E72C8726c71a4Cbc6e31ff7d47B399Fa983C7B8 |

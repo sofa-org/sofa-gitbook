@@ -1,12 +1,16 @@
+---
+description: "Häufig gestellte Fragen zu SOFA.org, den SOFA-Protokollen, strukturierten Produkten, Gebühren sowie den Token $RCH und $SOFA."
+---
+
 # SOFA FAQs
 
 ## Hintergrund
 
-### 1. Was ist die Mission von [SOFA.org](https://www.sofa.org/)?
+### 1. Was ist die Mission von SOFA.org?
 
 [SOFA.org](https://www.sofa.org/) ist eine **dezentralisierte, gemeinnützige Organisation**, die sich auf die Förderung des DeFi-Ökosystems konzentriert. Unser Vorgehen besteht darin, die höchsten DeFi-Standards zu fördern, qualitativ hochwertige Projekte zu unterstützen und die Akzeptanz von Blockchain-Technologien im Mainstream-Finanzwesen voranzutreiben.
 
-### 2. Was genau versucht [SOFA.org](https://www.sofa.org/) zu bauen?
+### 2. Was genau versucht SOFA.org zu bauen?
 
 Wir versuchen, ein Basis-Layer-Settlement-Framework zu entwickeln, um die Abwicklung aller finanziellen Vermögenswerte on-chain zu verwalten. Unsere Landing-Protokolle werden sich auf Krypto-Strukturprodukte als Anlageklasse konzentrieren.
 
@@ -27,7 +31,7 @@ Die ursprünglichen SOFA-Protokolle haben eine vollständige Chain-Prüfung mit 
   - [Code4rena](https://code4rena.com/reports/2024-05-sofa-pro-league)
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
 
-### 6. Ist [SOFA.org](https://www.sofa.org/) ein Market Maker?
+### 6. Ist SOFA.org ein Market Maker?
 
 Nein, wir sind Infrastruktur- und Protokollbauer, ganz einfach.
 
@@ -38,7 +42,6 @@ Ein wenig, aber nicht ganz im Umfang unserer Ambitionen.
 Es gibt sicherlich andere Protokolle, die hochverzinsliche Strukturen mit Einzahlungs-Epochen und anderen passiven Methoden versprechen. Wir verfolgen momentan einen erheblich anderen Ansatz als die meisten:
 
 - SOFA ist kein Market Maker. Wir sind einfach die Protokollbauer. Wir nehmen oder verwalten keine Benutzervermögenswerte. Alle Einzahlungsflüsse werden durch den on-chain Smart Contract und die Tresore verwaltet.
-
 - Preise werden im 'RFQ'-Stil (Request for Quote) mit externen Market Makern durchgeführt, anstatt willkürlicher fester Zeitpunkte.
 - Benutzer haben volle Entscheidungsfreiheit über ihre Produktparameter, den Zeitpunkt der Transaktion und die endgültige Ausführungsentscheidung.
 - Die SOFA-Protokolle sind inklusiv und heißen alle externen Market Maker willkommen.
@@ -54,9 +57,9 @@ Darüber hinaus sind viele von uns auch natürliche Störer mit dem Wunsch, das 
 
 ### 9. Entwicklerdokumentation / Git-hub?
 
-Bitte siehe [https://docs.sofa.org/en/developer/](https://docs.sofa.org/en/developer/) und [https://github.com/sofa-org/sofa-protocol](https://github.com/sofa-org/sofa-protocol)
+Bitte siehe [https://docs.sofa.org/de/developer/](https://docs.sofa.org/de/developer/) und [https://github.com/sofa-org/sofa-protocol](https://github.com/sofa-org/sofa-protocol)
 
-### Protokollerklärung
+## Protokollerklärung
 
 ### 10. Was ist der Anwendungsfall des Protokolls?
 
@@ -70,7 +73,7 @@ Am wichtigsten ist, dass Protokollbenutzer stark mit einem innovativen, benutzer
 
 ### 12. Wie verdienen die SOFA-Protokolle Geld?
 
-Abwicklungsgebühren. Bitte siehe [https://docs.sofa.org/en/technical-design/fees.html](https://docs.sofa.org/en/technical-design/fees.html)
+Abwicklungsgebühren. Bitte siehe [https://docs.sofa.org/de/technical-design/fees.html](https://docs.sofa.org/de/technical-design/fees.html)
 
 Das Protokoll erhebt von den Benutzern eine Grundgebühr (basierend auf ihrer Optionsprämie) für die Nutzung unserer dApp zur Ausführung und Smart Contracts für die Abwicklung. Das Protokoll erzielt eine zusätzliche Gebühr, wenn (und nur wenn) der Benutzer von einem weiteren positiven Ergebnis 'gewinnt'.
 
@@ -108,7 +111,7 @@ Aus eigener Tasche. Die anfänglichen Entwicklungskosten wurden von unseren Kern
 
 ### 18. OK, gut. Wofür ist dieser $RCH-Token gut?
 
-Bitte siehe [https://docs.sofa.org/en/tokenomics/](https://docs.sofa.org/en/tokenomics/)
+Bitte siehe [https://docs.sofa.org/de/tokenomics/](https://docs.sofa.org/de/tokenomics/)
 
 $RCH ist unser Utility-Token. Feste deflationäre Menge, 67% am Tag 1 auf Uniswap geprägt, 33% werden exklusiv an Benutzer nach einem festen täglichen Zeitplan über einen langen Zeitraum verteilt.
 
@@ -120,21 +123,21 @@ Die Idee des Utility-Tokens ist es, unsere Benutzer und langfristigen Token-Hodl
 - Höherer $RCH, höhere _Überrendite_ auf unseren strukturierten Produkten, was sie attraktiver macht.
 - Mehr Käufe, der tugendhafte Loop wiederholt sich.
 
-**Natürlich ist das $RCH-Angebot langfristig deflationär, solange die Rückkaufvolumina des Protokolls unsere täglichen Airdrop-Emissionen übersteigen.**
+Natürlich ist das $RCH-Angebot langfristig deflationär, solange die Rückkaufvolumina des Protokolls unsere täglichen Airdrop-Emissionen übersteigen.
 
-**Anders ausgedrückt, der langfristige Erfolg unseres Tokens hängt von der kumulierten Nutzung der SOFA-Protokolle auf lange Sicht ab.** Klingt ziemlich fair, oder?
+Anders ausgedrückt, der langfristige Erfolg unseres Tokens hängt von der kumulierten Nutzung der SOFA-Protokolle auf lange Sicht ab. Klingt ziemlich fair, oder?
 
 ### 19. Hey, ich habe tatsächlich deine Dokumente gelesen. Was ist dieses Dual-Token-System?
 
-Bitte siehe [https://docs.sofa.org/en/tokenomics/](https://docs.sofa.org/en/tokenomics/)
+Bitte siehe [https://docs.sofa.org/de/tokenomics/](https://docs.sofa.org/de/tokenomics/)
 
 $RCH belohnt unsere Nutzer und langfristigen Hodler aus den Protokolleinnahmen, die recycelt werden, um die Coins zu verbrennen. Effektiv akkumulieren wir alle Protokolleinnahmen direkt an unsere Endnutzer und Tokeninhaber, indem wir die Knappheit der verbleibenden Tokens erhöhen.
 
-$SOFA ist unser Governance-Token, der später (hoffentlich in weniger als 6 Monaten) seine eigene TGE haben wird. Als dezentrale, gemeinnützige, Open-Source-Technologieorganisation werden alle Entscheidungen innerhalb des [SOFA.org](https://www.sofa.org/) Ökosystems durch $SOFA-Token-Abstimmungen bestimmt. _Um klarzustellen: Als reiner Governance-Token nimmt $SOFA nicht an der Gewinnverteilung innerhalb des Ökosystems teil._
+$SOFA ist unser Governance-Token, der später (hoffentlich <6 Monate) seine eigene TGE haben wird. Als dezentrale, gemeinnützige, Open-Source-Technologieorganisation werden alle Entscheidungen innerhalb des [SOFA.org](https://www.sofa.org/) Ökosystems durch $SOFA-Token-Abstimmungen bestimmt. _Um klarzustellen: Als reiner Governance-Token nimmt $SOFA nicht an der Gewinnverteilung innerhalb des Ökosystems teil._
 
 ### 20. Worüber können die Governance-Token abstimmen?
 
-Bitte siehe [https://docs.sofa.org/en/tokenomics/](https://docs.sofa.org/en/tokenomics/)
+Bitte siehe [https://docs.sofa.org/de/tokenomics/](https://docs.sofa.org/de/tokenomics/)
 
 _Eine beispielhafte, aber nicht erschöpfende Liste von Abstimmungsmaßnahmen umfasst:_
 
@@ -146,7 +149,7 @@ _Eine beispielhafte, aber nicht erschöpfende Liste von Abstimmungsmaßnahmen um
 6. Tempo der $RCH-Airdrops
 7. Und andere Entscheidungen, die kommen werden, während das Ökosystem reift
 
-### 21. Wie kann ich mehr $RCH und $SOFA verdienen?
+### 21. Wie kann ich mehr $RCH und $SOFA verdienen
 
 **$RCH:**
 
@@ -165,10 +168,11 @@ Nein, wirklich. Die tägliche Airdrop-Zuteilung wird basierend auf einem Pro-rat
 
 Bitte konzentrieren Sie sich darauf, das richtige Produkt mit dem Risikoprofil zu kaufen, das Ihren Bedürfnissen entspricht!
 
-Für weitere Berechnungsdetails siehe bitte [https://docs.sofa.org/en/tokenomics/](https://docs.sofa.org/en/tokenomics/)
+Für weitere Berechnungsdetails siehe bitte [https://docs.sofa.org/de/tokenomics/](https://docs.sofa.org/de/tokenomics/)
 
 ### 23. Börsennotierung?
 
 $RCH wurde fair auf Uniswap gestartet, ohne vorherige Diskussionen über CEX-Listings. Das gesagt, haben mehrere CEX begonnen, $RCH freiwillig aus eigenem Willen zu listen. Bitte besuchen Sie die Coingecko-Website für eine vollständige Liste der aktuellen Märkte:
 
 [https://www.coingecko.com/en/coins/rch-token](https://www.coingecko.com/en/coins/rch-token)
+

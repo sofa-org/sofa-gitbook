@@ -6,11 +6,11 @@ description: "关于 SOFA.org、SOFA 协议、结构化产品、费用以及 $RC
 
 ## 背景
 
-### 1. [SOFA.org](https://www.sofa.org/) 的使命是什么？
+### 1. SOFA.org 的使命是什么？
 
 [SOFA.org](https://www.sofa.org/) 是一个**去中心化的非营利组织**，专注于推动 DeFi 生态系统的发展。我们的运作方式是促进最高的 DeFi 标准，支持高质量项目，并推动区块链技术在主流金融中的应用。
 
-### 2. [SOFA.org](https://www.sofa.org/) 具体想要构建什么？
+### 2. SOFA.org 具体想要构建什么？
 
 我们正在尝试开发一个基础层结算框架，以处理所有金融资产的链上结算。我们的着陆协议将专注于加密结构性产品作为一种资产类别。
 
@@ -31,7 +31,7 @@ dApp 只是将用户连接到产品做市商，执行不会在用户提交并协
   - [Code4rena](https://code4rena.com/reports/2024-05-sofa-pro-league)
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
 
-### 6. [SOFA.org](https://www.sofa.org/) 是做市商吗？
+### 6. SOFA.org 是做市商吗？
 
 不，我们只是基础设施和协议的构建者，纯粹而简单。
 
@@ -60,7 +60,7 @@ dApp 只是将用户连接到产品做市商，执行不会在用户提交并协
 
 请参阅 [https://docs.sofa.org/zh/developer/](https://docs.sofa.org/zh/developer/) 和 [https://github.com/sofa-org/sofa-protocol](https://github.com/sofa-org/sofa-protocol)
 
-### 协议解释
+## 协议解释
 
 ### 10. 协议的使用案例是什么？
 

@@ -46,12 +46,12 @@ The team has made the following design compromises against the preceding challen
 
 1. **Daily Range Checks:**
 
-  - In the interest of gas fees and on-chain TPS, our Rangebound product will only do a _daily_ price check (at 4pm OTC+8) of whether the product has been knocked out over the past 24 hours.
+  - In the interest of gas fees and on-chain TPS, our Rangebound product will only do a _daily_ price check (at 4pm UTC+8) of whether the product has been knocked out over the past 24 hours.
   - Knocked-out products will terminate with no more exposure going forward.
 
 2. **Daily Product Cycles:**
 
-  - Consistent with the daily range checks and settlement cadence, our observation cycle will always begin from the _next _4pm (OTC+8) period
+  - Consistent with the daily range checks and settlement cadence, our observation cycle will always begin from the _next_ 4pm (UTC+8) period
   - Nevertheless, users are free to subscribe and purchase a Rangebound product at anytime, and their Base+ Yield will start accruing immediately.
 
 3. **Early Termination vs Final Withdrawal:**

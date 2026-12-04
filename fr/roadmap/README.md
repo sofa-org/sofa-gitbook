@@ -1,36 +1,41 @@
+---
+description: "Étapes clés des protocoles SOFA depuis le lancement en 2024."
+---
+
 # Feuille de route
 
-## 🎯Mai 2024
+## Mai 2024
 
   - Lancer les protocoles SOFA sur le test-net
 
   - Compléter les audits avec **PeckShield**
 
-## 🎯Juin 2024
+## Juin 2024
 
-  - Les protocoles SOFA passent en direct sur le main-net
+  - Les protocoles SOFA passent en production sur le main-net
 
-  - Lancement équitable à 100 % du token utilitaire $RCH
+  - Lancement équitable à 100 % du jeton utilitaire $RCH
 
   - Compléter les audits avec **Code4rena** et **SigmaPrime**
 
-## 🎯Juillet 2024
+## Juillet 2024
 
-Étendre le support pour d'autres dénominations de tokens
 
-## 🎯Août 2024
+Étendre la prise en charge à d'autres dénominations de jetons
+
+## Août 2024
 
 Lancement d'un nouveau type de produit structuré
 
-## 🎯Octobre 2024
+## Octobre 2024
 
 Expansion des cas d'utilisation pour $RCH
 
-## 🎯T4 et au-delà
+## T4 et au-delà
 
 Expansion significative de l'écosystème avec de nouveaux protocoles partenaires
 
-## 📃T1 2025
+## T1 2025
 
-- Automatisateurs
+- Automators
 - Investissement en double devise

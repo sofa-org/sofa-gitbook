@@ -76,7 +76,7 @@ _请务必阅读[协议费用部分](../technical-design/fees.md)以获取有关
 | Surge                  | 整个购买金额                                                                      | 整个购买金额用作期权溢价以投机高收益。                                                                        |
 | Automator              | Min(takerCollateral, makerCollateral) of mintProducts                             | takerCollateral = totalCollateral - makerCollateral                                                           |
 | Dual(CRV)              | makerCollateral                                                                   |                                                                                                               |
-| Dual(RCH, USDT, crvUSD)| 来自 RCH 质押、AAVE、crvSUD 质押的收益 / 交易费率                                |                                                                                                               |
+| Dual(RCH, USDT, crvUSD)| 来自 RCH 质押、AAVE、crvUSD 质押的收益 / 交易费率                                |                                                                                                               |
 
 此外，为了激励跨协议的活动，我们在公式末尾加入了一个**金库权重**：
 

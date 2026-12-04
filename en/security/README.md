@@ -8,7 +8,7 @@ Security is the cornerstone and bedrock behind any decentralized platform. We de
 
 ## Simple is More Secure
 
-SOFA's smart contracts, which carry the platform's core functionalities, follow the principle of "**simple is more secure**". This principle seeks to avoid unnecessary complexity to reduce potential security risks. The interaction between smart contracts is meticulously designed to ensure a streamlined and clear logical process, thereby minimizing the possibility of errors and vulnerabilities. Furthermore, all of the protocol's smart contracts are open source and transparent, providing a full auditable trial to any 3rd party observer.
+SOFA's smart contracts, which carry the platform's core functionalities, follow the principle of "**simple is more secure**". This principle seeks to avoid unnecessary complexity to reduce potential security risks. The interaction between smart contracts is meticulously designed to ensure a streamlined and clear logical process, thereby minimizing the possibility of errors and vulnerabilities. Furthermore, all of the protocol's smart contracts are open source and transparent, providing a full auditable trail to any 3rd party observer.
 
 ## Upgrade Mechanism
 

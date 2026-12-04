@@ -1,10 +1,10 @@
 // Content checks for the Markdown pages. Run by `npm run check`.
-//   all languages:      code fences are balanced; every SUMMARY.md link points at an existing file
-//   maintained (en, zh): headings carry no bold markers; images have alt text; local images exist
+// In every language: the same pages exist as in en/; code fences are balanced; every SUMMARY.md link
+// points at an existing file; headings carry no bold markers; images have alt text; local images exist.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, normalize } from 'node:path';
 
-const MAINTAINED = new Set(['en', 'zh']);
+const SOURCE = 'en';
 const languages = [...readFileSync('LANGS.md', 'utf8').matchAll(/\]\(([^)/]+)\/?\)/g)].map((match) => match[1]);
 const errors = [];
 
@@ -16,7 +16,7 @@ function markdownFiles(dir) {
   });
 }
 
-function checkPage(path, maintained) {
+function checkPage(path) {
   const lines = readFileSync(path, 'utf8').split('\n');
   let inFence = false;
   lines.forEach((line, index) => {
@@ -25,7 +25,7 @@ function checkPage(path, maintained) {
       inFence = !inFence;
       return;
     }
-    if (inFence || !maintained) return;
+    if (inFence) return;
     if (/^#{1,6} .*\*\*/.test(line)) errors.push(`${where}: heading contains bold markers`);
     for (const [, alt, target] of line.matchAll(/!\[([^\]]*)\]\(([^)\s]+)[^)]*\)/g)) {
       if (alt.trim() === '') errors.push(`${where}: image has no alt text`);
@@ -46,9 +46,15 @@ function checkSummary(lang) {
   }
 }
 
+const sourcePages = markdownFiles(SOURCE).map((path) => path.slice(SOURCE.length + 1));
+
 for (const lang of languages) {
   checkSummary(lang);
-  for (const path of markdownFiles(lang)) checkPage(path, MAINTAINED.has(lang));
+  const pages = markdownFiles(lang);
+  for (const path of pages) checkPage(path);
+  const relative = new Set(pages.map((path) => path.slice(lang.length + 1)));
+  for (const page of sourcePages) if (!relative.has(page)) errors.push(`${lang}: missing page ${page}`);
+  for (const page of relative) if (!sourcePages.includes(page)) errors.push(`${lang}: page not in ${SOURCE}/: ${page}`);
 }
 
 if (errors.length > 0) {

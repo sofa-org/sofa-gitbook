@@ -46,7 +46,7 @@ description: "Deployed SOFA contract addresses on Ethereum, Arbitrum, BNB Chain,
 | LeverageBearSpreadVault(ETH/USDT) | 0x3AbC7053ec29e26c1429195fd971F280422ecA80 |
 | LeverageBearSpreadVault(BTC/USDT) | 0x071E0C2BE2b16c8B00173c6535eF8331b8e1feeD |
 
-> AAVEDNTVaultV1.1 disabled claims before expiry to maker efforts to ensure users get the protected APY
+> AAVEDNTVaultV1.1 disabled claims before expiry to ensure users get the protected APY
 
 ### RCH
 

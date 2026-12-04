@@ -8,11 +8,11 @@ description: "How SOFA products are settled on-chain at expiry using ChainLink A
 
 > **Job-scheduling challenges in the world of DeFi**
 
-With trivial for conventional systems, time-scheduled data retrievals are challenging for blockchain, as smart contracts do not have a native 'Cron-like' job scheduler. How can we design an automated mechanism to ensure that prices are scheduled and updated on time in crypto?
+While trivial for conventional systems, time-scheduled data retrievals are challenging for blockchain, as smart contracts do not have a native 'Cron-like' job scheduler. How can we design an automated mechanism to ensure that prices are scheduled and updated on time in crypto?
 
 Crypto 'algo-stables' such as Basis Cash or ESD once swept through the DeFi sector, deploying an 'epoch' interval approach which required a _manual_ trigger to advance operations at the end of each epoch and establish a new settlement price. Reward mechanisms were built-in to smart contract code to compel volunteers to 'trigger the advance' and keep the protocols in smooth operation. Similarly, a popular project called Keep3r founded by Andre Cronje (Yearn Finance, Fantom) created a virtual job board where one would post advance requests and specified job awards for this very specific purpose.
 
-Neither solution was far from perfect as they **ultimately relied on human intervention** (motivated self-interests), not to mention **uncertainties over the actual final execution time**, given the manual efforts required. This can lead to uncomfortable situations where the settlement fixing isn't updated until well after the expiry, leading to a less than satisfactory user-experience.
+Neither solution was perfect as they **ultimately relied on human intervention** (motivated self-interests), not to mention **uncertainties over the actual final execution time**, given the manual efforts required. This can lead to uncomfortable situations where the settlement fixing isn't updated until well after the expiry, leading to a less than satisfactory user-experience.
 
 Could we create and rely on off-chain solutions that call for a periodic triggering of price updates? While possible, **we remain disinterested in centralized 'shortcuts'** where the protocol could be critically impaired by risks such as a server failure.
 
@@ -26,7 +26,7 @@ The contract for calculating product payoffs is completely standardized, and is 
 
 ### _Rangebound_
 
-- $$Payoff{maker}=\begin{cases}X, HighSettlePrice\geq HighStrikePrice\vee LowSettlePrice\leq LowStrikePrice\\  0, HighSettlePrice<HisghStrikePrice\wedge LowSettlePrice>LowStrikePrice\end{cases}$$
+- $$Payoff{maker}=\begin{cases}X, HighSettlePrice\geq HighStrikePrice\vee LowSettlePrice\leq LowStrikePrice\\  0, HighSettlePrice<HighStrikePrice\wedge LowSettlePrice>LowStrikePrice\end{cases}$$
 - $$Payoff {user}=X - Payoff {maker}$$
 
 ### _Smart Trend_
