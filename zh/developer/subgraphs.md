@@ -1,3 +1,6 @@
+---
+description: "我们通过使用 The Graph 的索引协议，支持高效和响应迅速的应用程序开发，提供实时和准确的区块链数据访问。"
+---
 
 # 子图
 
@@ -31,7 +34,7 @@
 
 根据模式，您可以开始编写 GraphQL 查询以从子图中查询数据。GraphQL 允许进行非常具体的查询，只请求您感兴趣的字段。例如，如果您想查询每笔交易的详细信息，您可以编写如下查询：
 
-```
+```graphql
 {
   transactions(first: 5) {
     vault
@@ -56,19 +59,19 @@
 
 这将返回区块链上前五条记录的交易及其相关详细信息。
 
-### 第4步：发送查询请求
+### 第 4 步：发送查询请求
 
 使用任何支持 GraphQL 的 HTTP 客户端发送查询请求。您可以使用命令行工具如 curl，或集成到应用程序中的库，如 apollo-client。通常，请求作为 POST 请求发送到端点 URL。
 
 使用 curl 的示例代码如下：
 
-```
+```bash
 curl -X POST -H "Content-Type: application/json" --data '{"query": "{ transactions(first: 5) { id vault totalCollateral minter timestamp } }"}'  https://api.studio.thegraph.com/query/77961/sofa-mainnet/version/latest
 ```
 
 根据实际情况替换 URL。
 
-### 第5步：分析和使用响应
+### 第 5 步：分析和使用响应
 
 发送查询请求后，GraphQL 服务将以 JSON 格式返回响应。您可以在应用程序中处理这些数据或直接在前端显示给用户。
 

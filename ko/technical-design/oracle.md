@@ -4,8 +4,6 @@
 
 **ChainLink** 오라클 서비스는 높은 분산화, 신뢰성 및 적응성으로 알려져 있으며, SOFA의 주요 온체인 외부 데이터 접근 수단으로 선택되었습니다. 또한, ChainLink 가격 피드를 사용하면 **'플래시 론 공격'으로부터 프로토콜을 보호하는 추가적인 이점이 있습니다.** 데이터 피드의 **출처는 Coinbase와 같은 신뢰할 수 있는 거래 플랫폼에서 제공되어 데이터의 신뢰성을 보장합니다.**
 
-![](../../static/chainlink.png)
-
 SOFA는 [APRO Oracle](https://www.apro.com)을 활용하여 여러 체인에서 우리의 자산을 보호합니다. **APRO Oracle**의 지원과 보호는 우리의 온체인 자산의 안정성과 보안을 유지할 수 있게 해줍니다. 자세한 내용은 [APRO Oracle 문서](https://docs.apro.com/en)를 참조하시기 바랍니다.
 
 ![](../../static/apro.jpg)

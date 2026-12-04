@@ -1,3 +1,7 @@
+---
+description: "Official SOFA.org websites, social channels and resources."
+---
+
 # Links
 
 - [Official Website](https://www.sofa.org)

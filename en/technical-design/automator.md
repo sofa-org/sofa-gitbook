@@ -1,39 +1,43 @@
+---
+description: "In our mission to democratise option trading for the masses, the SOFA team has created Automator as an intuitive way for users to earn strategy yields…"
+---
+
 # Automator
 
 Go to [Automator](https://dapp.sofa.org/products?project=Automator)
 
 ## Introduction
 
-In our mission to democratise option trading for the masses, the SOFA team has created **Automator** as an intuitive way for users to earn strategy yields passively.  By leveraging a community of strategy managers, collectively known as **Optivisors, **users are able to participate in their favourite managed strategies in return for sharing a small upside profit fee.  This win-win model will provide decentralized and on-chain access for depositors to earn a variety of high quality returns with an evolving base of community recognized Optivisors.
+In our mission to democratise option trading for the masses, the SOFA team has created **Automator** as an intuitive way for users to earn strategy yields passively. By leveraging a community of strategy managers, collectively known as **Optivisors,** users are able to participate in their favourite managed strategies in return for sharing a small upside profit fee. This win-win model will provide decentralized and on-chain access for depositors to earn a variety of high quality returns with an evolving base of community recognized Optivisors.
 
-![](../../static/WpN2bQGaOoLbV5xAyAtuLyhXsWe.png)
+![Introduction](../../static/WpN2bQGaOoLbV5xAyAtuLyhXsWe.png)
 
 
 ## Key Automator Features
 
 1. **Community Driven Design.**  The launch of Automator reflects our dedication to community engagement, providing decentralized tools to democratize DeFi options trading journey, while expanding user access to secure yield solutions that will evolve with time.
 
-2. **Intuitive Interface**.  Complex option strategies have been distilled into an intuitive and simple to use interface, while offering full on-chain transparency and strategy disclosure consistent with the DeFi ethos.
+2. **Intuitive Interface**. Complex option strategies have been distilled into an intuitive and simple to use interface, while offering full on-chain transparency and strategy disclosure consistent with the DeFi ethos.
 
-3. **Market Agnostic**.  Benefit from volatility movements in either direction, with SOFA products giving Optivisors full strategy flexibility regardless of market outlook.
+3. **Market Agnostic**. Benefit from volatility movements in either direction, with SOFA products giving Optivisors full strategy flexibility regardless of market outlook.
 
-4. **Substantial Gas Savings**.  Optivisors will be able to 'roll' their on-going strategies on Automator will zero additional gas costs, promoting long-term profitability and sustainability.
+4. **Substantial Gas Savings**. Optivisors will be able to 'roll' their on-going strategies on Automator will zero additional gas costs, promoting long-term profitability and sustainability.
 
-![](../../static/WhuobjfZ6oJLI7xIJxduEgXGsHe.png)
+![Key Automator Features](../../static/WhuobjfZ6oJLI7xIJxduEgXGsHe.png)
 
 
 ## Optivisors: Our Community Strategy Champions
 
-One of Automator’s standout features lies in its community-driven approach.  By engaging the collective wisdom of our DeFi community, strategy creators, aka Optivisors, are able to design, execute, and monitor ongoing SOFA strategies for the benefit of passive depositers.  In return for their expertise, Optivisors will receive a share of the _total_ strategy upside to create a win-win outcome that aligns economic incentives and promotes long-running engagement.
+One of Automator’s standout features lies in its community-driven approach. By engaging the collective wisdom of our DeFi community, strategy creators, aka Optivisors, are able to design, execute, and monitor ongoing SOFA strategies for the benefit of passive depositers. In return for their expertise, Optivisors will receive a share of the _total_ strategy upside to create a win-win outcome that aligns economic incentives and promotes long-running engagement.
 
-As SOFA continues to expand its product offerings and chain connectivity, Optivisors will play an increasingly important role in our ecosystem as their strategies scale in complexity and reach.  Protocol expansion into additional instruments and CeFi connectivity offer feasible milestones that we can look forward to, and we encourage ongoing community feedback to power us towards the next steps.
+As SOFA continues to expand its product offerings and chain connectivity, Optivisors will play an increasingly important role in our ecosystem as their strategies scale in complexity and reach. Protocol expansion into additional instruments and CeFi connectivity offer feasible milestones that we can look forward to, and we encourage ongoing community feedback to power us towards the next steps.
 
-![](../../static/FaqsbCCa5oihmhx6SXFuuJfds7b.png)
+![Optivisors: Our Community Strategy Champions](../../static/FaqsbCCa5oihmhx6SXFuuJfds7b.png)
 
 
 ## Automator WorkFlow
 
-![](../../static/automator_workflow.png)
+![Automator WorkFlow](../../static/automator_workflow.png)
 
 
 ## Automator FAQ
@@ -58,7 +62,7 @@ Automator involves three key participants: **Users**, **Optivisors**, and **Mark
 
 The protocol charges a 15% service fee on the profits generated by Automators. If no profit is generated, no service fees are charged.
 
-Optivisors can also set a management fee of up to 15% when creating an Automator. This fee applies only to profits but is recorded as a liability during periods of losses. **The Optivisor can only collect management fees again once the Automator’s cumulative profits turn positive.**
+Optivisors can also set a management fee of up to 15% when creating an Automator. This fee applies only to profits but is recorded as a liability during periods of losses. The Optivisor can only collect management fees again once the Automator’s cumulative profits turn positive.
 
 ### C. How to become an Optivisor and create an Automator?
 

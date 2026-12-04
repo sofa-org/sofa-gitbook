@@ -1,15 +1,18 @@
+---
+description: "我们的 RFQ 平台要求合作伙伴签名以批准请求，随后进行验证程序。验证失败将导致平台拒绝并返回401未授权响应。"
+---
 
-# 市场做市商的开放API
+# 市场做市商的开放 API
 
 ## 规范
 
 ### 前缀
 
-1. 为确保交易安全，使用HTTPS进行传输。
-2. JSON是数据交换格式。
-3. 普遍采用UTF-8字符编码。
-4. 接口签名算法使用HMAC-SHA256。
-5. 使用UNIX毫秒时间戳，表示自1970年1月1日0:00:00以来的毫秒数。
+1. 为确保交易安全，使用 HTTPS 进行传输。
+2. JSON 是数据交换格式。
+3. 普遍采用 UTF-8 字符编码。
+4. 接口签名算法使用 HMAC-SHA256。
+5. 使用 UNIX 毫秒时间戳，表示自 1970 年 1 月 1 日 0:00:00 以来的毫秒数。
 
 ### 参数
 
@@ -17,11 +20,11 @@
 
 | 名称          | 类型   | 备注                                                  |
 | ------------- | ------ | ----------------------------------------------------- |
-| H-Request-Id  | string | [Header]请求ID，唯一                                  |
-| H-Api-Key     | string | [Header]API密钥                                       |
+| H-Request-Id  | string | [Header]请求 ID，唯一                                  |
+| H-Api-Key     | string | [Header]API 密钥                                       |
 | H-Timestamp   | long   | [Header]有效时间戳，例如：1672387200000               |
 | H-Nonce       | string | [Header]随机字符串                                    |
-| Authorization | string | [Header]签名，例如：[mm_id]-hmac-sha256签名           |
+| Authorization | string | [Header]签名，例如：[mm_id]-hmac-sha256 签名           |
 
 #### 响应
 
@@ -33,7 +36,7 @@
 
 ### 签名生成
 
-我们的RFQ平台要求合作伙伴签名以批准请求，随后进行验证程序。验证失败将导致平台拒绝并返回`401`未授权响应。
+我们的 RFQ 平台要求合作伙伴签名以批准请求，随后进行验证程序。验证失败将导致平台拒绝并返回`401`未授权响应。
 
 #### 构建签名字符串：
 
@@ -272,17 +275,16 @@ GET rfq/dual/quote
 | 3001 | 请求的信息不存在。                                               |
 | 3002 | 存款金额超出_depositRange_。                                     |
 | 3003 | 达到最大订阅限制。                                               |
-| 3004 | 由于premiumAmount差异过大，订阅失败。                           |
+| 3004 | 由于 premiumAmount 差异过大，订阅失败。                           |
 | 3005 | 报价失败。                                                       |
 | 3006 | 暂时不提供服务。                                                 |
-| 3007 | 超出API速率限制。请放慢速度。                                   |
+| 3007 | 超出 API 速率限制。请放慢速度。                                   |
 | 3100 | 订单创建失败。                                                   |
 
 **必需的功能**：
 
 - $$premiumAmount = collateralAtRisk - makerCollateral$$
 - $$depositAmount = totalCollater - makerCollateral$$
-```
 
 - $$bookingQuantity = collateralAtRisk$$
 - $$projectedFundingAmount = projectedFundingAPY * (expDateTime - refDateTime) / 365$$

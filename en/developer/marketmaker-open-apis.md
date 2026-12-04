@@ -1,3 +1,7 @@
+---
+description: "Our RFQ platform requires partner signatures to approve requests, followed by a verification procedure."
+---
+
 # Open APIs for Market Maker
 
 ## Specification
@@ -32,11 +36,11 @@
 
 ### Signature Generation
 
-Our RFQ platform requires partner signatures to approve requests, followed by a verification procedure.  A verification failure will lead to a platform rejection with a `401` Unauthorized response.
+Our RFQ platform requires partner signatures to approve requests, followed by a verification procedure. A verification failure will lead to a platform rejection with a `401` Unauthorized response.
 
 #### Building the signature string:
 
-The signature string consists of five lines, each representing a parameter.  Each line ends with a semicolon, including the last line.  The valid timestamp and the request nonce are taken from the `H-Timestamp` and `H-Nonce` parameters in the header, respectively.
+The signature string consists of five lines, each representing a parameter. Each line ends with a semicolon, including the last line. The valid timestamp and the request nonce are taken from the `H-Timestamp` and `H-Nonce` parameters in the header, respectively.
 
 ```
 Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;

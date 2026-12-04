@@ -1,10 +1,14 @@
+---
+description: "Step-by-step guide to buying Rangebound and Trend products in the Earn protocol."
+---
+
 # Earn
 
 Go to [Earn](https://dapp.sofa.org/products/customize?project=Earn)
 
-## **Rangebound**
+## Rangebound
 
-### **Step 1: Selecting Your Product**
+### Step 1: Selecting Your Product
 
 → Navigate to the Protocol tab and click on Earn.
 → Choose the **Rangebound** structured product.
@@ -13,21 +17,21 @@ Go to [Earn](https://dapp.sofa.org/products/customize?project=Earn)
 
 → Select one of the Top Pick Trades listed for your chosen asset.
 
-![](../../static/Rw2ObN8mhoHykWx7xJduHjstsag.png)
+![Step 1: Selecting Your Product](../../static/Rw2ObN8mhoHykWx7xJduHjstsag.png)
 
-### **Step 2: Reviewing Trade Details**
+### Step 2: Reviewing Trade Details
 
 → A popup will display all relevant trade information, including Settlement Date, Lower and Upper Barriers, Base Yield, Base+ RCH, Potential Yield, and the potential outcomes under various scenarios.
 
 → Enter your desired amount in USDT in the **Deposit Amount** box
-→ click** Deposit**
+→ click **Deposit**
 → your wallet will pop up a confirmation window.
 
-![](../../static/OobQbfpSpokzqBxylDYuQFgZsTf.png)
+![Step 2: Reviewing Trade Details](../../static/OobQbfpSpokzqBxylDYuQFgZsTf.png)
 
 **If you wish to customize any details, proceed to Step 3.**
 
-### **Step 3: Customizing Your Trade **
+### Step 3: Customizing Your Trade
 
 → Click on the **Customize** icon either from the Earn homepage or from the product details page mentioned in Step 2
 
@@ -42,9 +46,9 @@ and click **Request For Quote.**
 
 → After setting the parameters, click **Deposit** to proceed.
 
-![](../../static/W9VVbd93fo8OaYxz699uGa3bsDd.png)
+![Step 3: Customizing Your Trade](../../static/W9VVbd93fo8OaYxz699uGa3bsDd.png)
 
-### **Step 4: Confirming Your Trade**
+### Step 4: Confirming Your Trade
 
 When prompted, engage with the following windows for trade confirmation:
 
@@ -53,25 +57,25 @@ When prompted, engage with the following windows for trade confirmation:
 
 ✅ Ensure both actions are completed to successfully carry out your trade.
 
-![](../../static/Qbdbb1dHgo6wCVx0SYeuN4Dhsyc.png)
+![Step 4: Confirming Your Trade](../../static/Qbdbb1dHgo6wCVx0SYeuN4Dhsyc.png)
 
-![](../../static/D6g0bGMRroELTZxO0JruvNvFsBc.png)
+![Step 4: Confirming Your Trade](../../static/D6g0bGMRroELTZxO0JruvNvFsBc.png)
 
-### **Step 5: Trade Execution**
+### Step 5: Trade Execution
 
 → Congratulations! Your transaction has been successfully submitted on-chain. ✅
 
-![](../../static/GHHVbPI0royh5RxSOxHuYgtBsOe.png)
+![Step 5: Trade Execution](../../static/GHHVbPI0royh5RxSOxHuYgtBsOe.png)
 
-### **Step 6: Monitoring Your Position**
+### Step 6: Monitoring Your Position
 
 → Access the **Position** tab to view your trade details post trade-execution.
 
-![](../../static/AgV8bAYbVotrzBxs0uauHKnOszg.png)
+![Step 6: Monitoring Your Position](../../static/AgV8bAYbVotrzBxs0uauHKnOszg.png)
 
-![](../../static/GDLhboxXDoQ7VGxjZAgupxnYsKc.png)
+![Step 6: Monitoring Your Position](../../static/GDLhboxXDoQ7VGxjZAgupxnYsKc.png)
 
-### **Step 7: Claiming Your Payouts**
+### Step 7: Claiming Your Payouts
 
 → On settlement (expiry) date, go to the **Position** tab, open your trade ticket, and click **Claim** to receive your payouts.
 
@@ -79,9 +83,9 @@ When prompted, engage with the following windows for trade confirmation:
 
 For Earn products (secured), all deposited amounts will be staked in the Aave protocol to generate passive returns. Moreover, a portion of the Aave returns will be retained as Base Yield, and the remaining part will be deployed to option strategies to generate potential Upside returns.
 
-## **Bull Trend**
+## Bull Trend
 
-### **Step 1: Selecting Your Product**
+### Step 1: Selecting Your Product
 
 → Navigate to the Protocol tab and click on Earn.
 
@@ -91,21 +95,21 @@ For Earn products (secured), all deposited amounts will be staked in the Aave pr
 
 → Select one of the Top Pick Trades listed for your chosen asset.
 
-![](../../static/Zxlnb2K2zoiuyoxjKAyu2Ocpskc.png)
+![Step 1: Selecting Your Product](../../static/Zxlnb2K2zoiuyoxjKAyu2Ocpskc.png)
 
-### **Step 2: Reviewing Trade Details**
+### Step 2: Reviewing Trade Details
 
 → A popup will display all relevant trade information, including Settlement Date, Lower and Upper Strikes, Base Yield, Base+ RCH, Potential Yield, and the potential outcomes under various scenarios.
 
 → Enter your desired amount in USDT in the **Deposit Amount** box
-→ click** Deposit**
+→ click **Deposit**
 → your wallet will pop up a confirmation window.
 
 **If you wish to customize any details, proceed to Step 3.**
 
-![](../../static/L1XkbcRFMoFBeoxcW6nu2bLmscb.png)
+![Step 2: Reviewing Trade Details](../../static/L1XkbcRFMoFBeoxcW6nu2bLmscb.png)
 
-### **Step 3: Customizing Your Trade **
+### Step 3: Customizing Your Trade
 
 → Click on the **Customize** icon either from the Earn homepage or from the product details page mentioned in Step 2
 
@@ -119,9 +123,9 @@ and click **Request For Quote.**
 
 → After setting the parameters, click **Deposit** to proceed
 
-![](../../static/WbHdbcj6foI3QTx0BmZuBQGSsAf.png)
+![Step 3: Customizing Your Trade](../../static/WbHdbcj6foI3QTx0BmZuBQGSsAf.png)
 
-### **Step 4: Confirming Your Trade**
+### Step 4: Confirming Your Trade
 
 When prompted, engage with the following windows for trade confirmation:
 
@@ -130,25 +134,25 @@ When prompted, engage with the following windows for trade confirmation:
 
 ✅ Ensure both actions are completed to successfully carry out your trade.
 
-![](../../static/YqE3bsFF8o6RKGxGrDwu5to0s5b.png)
+![Step 4: Confirming Your Trade](../../static/YqE3bsFF8o6RKGxGrDwu5to0s5b.png)
 
-![](../../static/EncvbtyNco9nngxnLflu0Q0asdf.png)
+![Step 4: Confirming Your Trade](../../static/EncvbtyNco9nngxnLflu0Q0asdf.png)
 
-### **Step 5: Trade Execution**
+### Step 5: Trade Execution
 
 → Congratulations! Your transaction has been successfully submitted on-chain. ✅
 
-![](../../static/WsV9bT399ooDd4xMrjDuScz9seb.png)
+![Step 5: Trade Execution](../../static/WsV9bT399ooDd4xMrjDuScz9seb.png)
 
-### **Step 6: Monitoring Your Position**
+### Step 6: Monitoring Your Position
 
 → Access the **Position** tab to view your trade details post trade-execution.
 
-![](../../static/TkaKbxeE6o9ifxxNLtiuoqbTsSe.png)
+![Step 6: Monitoring Your Position](../../static/TkaKbxeE6o9ifxxNLtiuoqbTsSe.png)
 
-![](../../static/AGc2bUsKqoZMMexoBPPuTZnqsVb.png)
+![Step 6: Monitoring Your Position](../../static/AGc2bUsKqoZMMexoBPPuTZnqsVb.png)
 
-### **Step 7: Claiming Your Payouts**
+### Step 7: Claiming Your Payouts
 
 → On settlement (expiry) date, go to the **Position** tab, open your trade ticket, and click **Claim** to receive your payouts.
 
@@ -156,7 +160,7 @@ When prompted, engage with the following windows for trade confirmation:
 
 >For Earn products (secured), all deposited amounts will be staked in the Aave protocol to generate passive returns. Moreover, a portion of the Aave returns will be retained as Base Yield, and the remaining part will be deployed to option strategies to generate potential Upside returns.
 
-## **Bear Trend**
+## Bear Trend
 
 Follows the same steps as outlined for the Bull Trend product
 

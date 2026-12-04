@@ -16,3 +16,6 @@ translate-*.js
 .env
 
 _book/
+
+# Per-language copies of styles/website.css, written by scripts/prebuild.mjs
+/*/styles/

@@ -1,14 +1,8 @@
 {
     "title": "SOFA.org Documentation",
     "author": "SOFA.org",
-    "structure" : {
-    },
     "styles": {
-        "website": "styles/website.css",
-        "ebook": "styles/ebook.css",
-        "pdf": "styles/pdf.css",
-        "mobi": "styles/mobi.css",
-        "epub": "styles/epub.css"
+        "website": "styles/website.css"
     },
     "plugins": [
         "katex",
@@ -16,7 +10,8 @@
         "-search",
         "search-plus",
         "back-to-top-button",
-        "chapter-fold"
+        "chapter-fold",
+        "intopic-toc"
     ],
     "pluginsConfig": {
         "fontsettings": {
@@ -27,12 +22,48 @@
         "chapter-fold": {},
         "katex": {
             "delimiters": [
-                { "left": "$$", "right": "$$", "display": true },
-                { "left": "\\[", "right": "\\]", "display": true },
-                { "left": "\\(", "right": "\\)", "display": false },
-                { "left": "$", "right": "$", "display": false }
+                {
+                    "left": "$$",
+                    "right": "$$",
+                    "display": true
+                },
+                {
+                    "left": "\\[",
+                    "right": "\\]",
+                    "display": true
+                },
+                {
+                    "left": "\\(",
+                    "right": "\\)",
+                    "display": false
+                },
+                {
+                    "left": "$",
+                    "right": "$",
+                    "display": false
+                }
             ]
         },
-        "search-plus": {}
-    }
+        "search-plus": {},
+        "intopic-toc": {
+            "selector": ".markdown-section h2, .markdown-section h3",
+            "mode": "nested",
+            "maxDepth": 2,
+            "isCollapsed": false,
+            "isScrollspyActive": true,
+            "visible": true,
+            "label": {
+                "en": "On this page",
+                "zh": "本页内容",
+                "zh-tw": "本頁內容",
+                "ja": "このページの内容",
+                "ko": "이 페이지의 내용",
+                "ru": "На этой странице",
+                "fr": "Sur cette page",
+                "de": "Auf dieser Seite",
+                "ar": "في هذه الصفحة"
+            }
+        }
+    },
+    "description": "Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."
 }

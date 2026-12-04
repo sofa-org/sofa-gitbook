@@ -1,10 +1,14 @@
+---
+description: "在 Earn 协议中购买区间和趋势产品的分步指南。"
+---
+
 # 收益
 
 前往 [收益](https://dapp.sofa.org/products/customize?project=Earn)
 
-## **区间限价**
+## 区间限价
 
-### **步骤 1：选择您的产品**
+### 步骤 1：选择您的产品
 
 → 导航到协议选项卡并点击收益。  
 → 选择**区间限价**结构化产品。
@@ -13,9 +17,9 @@
 
 → 选择您所选资产的**热门推荐交易**之一。
 
-![](../../static/Rw2ObN8mhoHykWx7xJduHjstsag.png)
+![步骤 1：选择您的产品](../../static/Rw2ObN8mhoHykWx7xJduHjstsag.png)
 
-### **步骤 2：查看交易详情**
+### 步骤 2：查看交易详情
 
 → 弹出窗口将显示所有相关的交易信息，包括结算日期、下限和上限、基础收益、基础+ RCH、潜在收益以及在各种情境下的潜在结果。
 
@@ -23,11 +27,11 @@
 → 点击**存款**  
 → 您的钱包将弹出一个确认窗口。
 
-![](../../static/OobQbfpSpokzqBxylDYuQFgZsTf.png)
+![步骤 2：查看交易详情](../../static/OobQbfpSpokzqBxylDYuQFgZsTf.png)
 
 **如果您希望自定义任何细节，请继续执行步骤 3。**
 
-### **步骤 3：自定义您的交易**
+### 步骤 3：自定义您的交易
 
 → 点击**自定义**图标，可以从收益主页或步骤 2 中提到的产品详情页进入。
 
@@ -42,9 +46,9 @@
 
 → 设置参数后，点击 **存款** 继续。
 
-![](../../static/W9VVbd93fo8OaYxz699uGa3bsDd.png)
+![步骤 3：自定义您的交易](../../static/W9VVbd93fo8OaYxz699uGa3bsDd.png)
 
-### **步骤 4：确认您的交易**
+### 步骤 4：确认您的交易
 
 当出现提示时，与以下窗口交互以确认交易：
 
@@ -53,25 +57,25 @@
 
 ✅ 确保完成这两个操作以成功进行交易。
 
-![](../../static/Qbdbb1dHgo6wCVx0SYeuN4Dhsyc.png)
+![步骤 4：确认您的交易](../../static/Qbdbb1dHgo6wCVx0SYeuN4Dhsyc.png)
 
-![](../../static/D6g0bGMRroELTZxO0JruvNvFsBc.png)
+![步骤 4：确认您的交易](../../static/D6g0bGMRroELTZxO0JruvNvFsBc.png)
 
-### **步骤 5：交易执行**
+### 步骤 5：交易执行
 
 → 恭喜！您的交易已成功提交到链上。✅
 
-![](../../static/GHHVbPI0royh5RxSOxHuYgtBsOe.png)
+![步骤 5：交易执行](../../static/GHHVbPI0royh5RxSOxHuYgtBsOe.png)
 
-### **步骤 6：监控您的仓位**
+### 步骤 6：监控您的仓位
 
 → 访问 **仓位** 标签以查看交易执行后的交易详情。
 
-![](../../static/AgV8bAYbVotrzBxs0uauHKnOszg.png)
+![步骤 6：监控您的仓位](../../static/AgV8bAYbVotrzBxs0uauHKnOszg.png)
 
-![](../../static/GDLhboxXDoQ7VGxjZAgupxnYsKc.png)
+![步骤 6：监控您的仓位](../../static/GDLhboxXDoQ7VGxjZAgupxnYsKc.png)
 
-### **步骤 7：领取您的收益**
+### 步骤 7：领取您的收益
 
 → 在结算（到期）日期，前往 **仓位** 标签，打开您的交易单并点击 **领取** 以接收您的收益。
 
@@ -79,9 +83,9 @@
 
 对于 Earn 产品（有担保），所有存入的金额将被质押在 Aave 协议中以产生被动收益。此外，Aave 收益的一部分将被保留作为基础收益，其余部分将用于期权策略以产生潜在的上行收益。
 
-## **牛市趋势**
+## 牛市趋势
 
-### **步骤 1：选择您的产品**
+### 步骤 1：选择您的产品
 
 → 导航到协议选项卡并点击赚取。
 
@@ -91,9 +95,9 @@
 
 → 选择为您选择的资产列出的热门交易之一。
 
-![](../../static/Zxlnb2K2zoiuyoxjKAyu2Ocpskc.png)
+![步骤 1：选择您的产品](../../static/Zxlnb2K2zoiuyoxjKAyu2Ocpskc.png)
 
-### **步骤 2：查看交易详情**
+### 步骤 2：查看交易详情
 
 → 弹出窗口将显示所有相关的交易信息，包括结算日期、下限和上限价格、基础收益、基础+ RCH、潜在收益以及在各种情景下的潜在结果。
 
@@ -103,9 +107,9 @@
 
 **如果您希望自定义任何细节，请继续到步骤 3。**
 
-![](../../static/L1XkbcRFMoFBeoxcW6nu2bLmscb.png)
+![步骤 2：查看交易详情](../../static/L1XkbcRFMoFBeoxcW6nu2bLmscb.png)
 
-### **步骤 3：自定义您的交易**
+### 步骤 3：自定义您的交易
 
 → 点击 **自定义** 图标，可以从赚取主页或步骤 2 中提到的产品详情页面进入。
 
@@ -119,9 +123,9 @@
 
 → 设置参数后，点击 **存款** 继续
 
-![](../../static/WbHdbcj6foI3QTx0BmZuBQGSsAf.png)
+![步骤 3：自定义您的交易](../../static/WbHdbcj6foI3QTx0BmZuBQGSsAf.png)
 
-### **步骤 4：确认您的交易**
+### 步骤 4：确认您的交易
 
 在提示时，与以下窗口交互以确认交易：
 
@@ -130,25 +134,25 @@
 
 ✅ 确保完成这两个操作以成功进行交易。
 
-![](../../static/YqE3bsFF8o6RKGxGrDwu5to0s5b.png)
+![步骤 4：确认您的交易](../../static/YqE3bsFF8o6RKGxGrDwu5to0s5b.png)
 
-![](../../static/EncvbtyNco9nngxnLflu0Q0asdf.png)
+![步骤 4：确认您的交易](../../static/EncvbtyNco9nngxnLflu0Q0asdf.png)
 
-### **步骤 5：交易执行**
+### 步骤 5：交易执行
 
 → 恭喜！您的交易已成功提交到链上。✅
 
-![](../../static/WsV9bT399ooDd4xMrjDuScz9seb.png)
+![步骤 5：交易执行](../../static/WsV9bT399ooDd4xMrjDuScz9seb.png)
 
-### **步骤 6：监控您的仓位**
+### 步骤 6：监控您的仓位
 
 → 访问**仓位**选项卡以查看交易执行后的交易详情。
 
-![](../../static/TkaKbxeE6o9ifxxNLtiuoqbTsSe.png)
+![步骤 6：监控您的仓位](../../static/TkaKbxeE6o9ifxxNLtiuoqbTsSe.png)
 
-![](../../static/AGc2bUsKqoZMMexoBPPuTZnqsVb.png)
+![步骤 6：监控您的仓位](../../static/AGc2bUsKqoZMMexoBPPuTZnqsVb.png)
 
-### **步骤 7：领取您的收益**
+### 步骤 7：领取您的收益
 
 → 在结算（到期）日，进入**仓位**选项卡，打开您的交易票据，并点击**领取**以接收您的收益。
 
@@ -156,6 +160,6 @@
 
 >对于 Earn 产品（有保障），所有存入的金额将被质押在 Aave 协议中以产生被动收益。此外，Aave 收益的一部分将保留为基础收益，其余部分将用于期权策略以产生潜在的上行收益。
 
-## **熊市趋势**
+## 熊市趋势
 
 遵循与牛市趋势产品相同的步骤。

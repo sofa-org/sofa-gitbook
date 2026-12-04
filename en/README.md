@@ -1,8 +1,12 @@
-![](../../static/1.png)
+---
+description: "SOFA.org is a decentralized, non-profit organization focused on advancing the DeFi ecosystem."
+---
+
+![SOFA](../static/1.png)
 
 # SOFA.org Overview
 
-## **What is SOFA.org?**
+## What is SOFA.org?
 
 [SOFA.org](https://www.sofa.org) is a **decentralized, non-profit organization** focused on advancing the DeFi ecosystem. Our modus operandi is to promote the highest DeFi standards, support high-quality projects, and promote adoption of blockchain technologies across mainstream finance.
 
@@ -14,7 +18,7 @@
 
 🛡 Industry Standards: Establish best practices for protocol safety and capital efficiency.
 
-## **🗳 $SOFA Governance Token **
+## $SOFA Governance Token
 
 $SOFA is the governance token that allows **holders to participate in the decision-making process** for the SOFA.org ecosystem.
 
@@ -24,35 +28,35 @@ SOFA.org has amassed an all-star cast of founding members and project partners t
 
 **_DAO Members and Supporting Members as of Early May 2024_**
 
-![](../../static/partners.jpg)
+![$SOFA Governance Token](../static/partners.jpg)
 
-## **What is SOFA.org building?**
+## What is SOFA.org building?
 
 SOFA.org will build and support protocol projects that will bolster DeFi's growth as an integral infrastructure of conventional finance.
 
-The inaugural project will focus on providing a transparent, scalable, and decentralized clearing solution handling crypto structured products on-chain.  Users will be able to purchase a variety of structured products from a limitless number of market makers on our open dAPP to earn attractive yields, with executed transactions automatically settled via our standardized vaults to remove all counterparty risks.
+The inaugural project will focus on providing a transparent, scalable, and decentralized clearing solution handling crypto structured products on-chain. Users will be able to purchase a variety of structured products from a limitless number of market makers on our open dAPP to earn attractive yields, with executed transactions automatically settled via our standardized vaults to remove all counterparty risks.
 
-Furthermore, platform users are directly rewarded through the native utility token $RCH, a fixed supply deflationary token which can only be earned via protocol usage.  Finally, to ensure incentive-alignment, all protocol earnings will be recycled to burn $RCH tokens daily, decreasing total float and accruing all profits to our user-token holders over the long-run.
+Furthermore, platform users are directly rewarded through the native utility token $RCH, a fixed supply deflationary token which can only be earned via protocol usage. Finally, to ensure incentive-alignment, all protocol earnings will be recycled to burn $RCH tokens daily, decreasing total float and accruing all profits to our user-token holders over the long-run.
 
-![](../../static/draw1.png)
+![What is SOFA.org building?](../static/draw1.png)
 
-## **🤑 $RCH Utility Token**
+## $RCH Utility Token
 
 $RCH is the core utility token within the SOFA ecosystem. It is designed to reward users for transacting within the ecosystem and participating in its growth.
 
-$RCH has a total supply of 37 million tokens, with 25 million (~67%) pre-minted and locked in a Uniswap liquidity pool. The remaining 12mm (33%) are earmarked to be airdropped to protocol users and supporters.  The long-term deflationary design ensures that the token value appreciates hand-in-hand with rising transaction volumes.
+$RCH has a total supply of 37 million tokens, with 25 million (~67%) pre-minted and locked in a Uniswap liquidity pool. The remaining 12mm (33%) are earmarked to be airdropped to protocol users and supporters. The long-term deflationary design ensures that the token value appreciates hand-in-hand with rising transaction volumes.
 
-## **🚀 EARN WITH US**
+## EARN WITH US
 
-![](../../static/draw2.png)
+![EARN WITH US](../static/draw2.png)
 
-$SOFA tokens can be **earned through contributions to the community and participation in governance activities**. Users can also burn $RCH to get $SOFA.
+$SOFA tokens can be earned through contributions to the community and participation in governance activities. Users can also burn $RCH to get $SOFA.
 
-Remember, users earn $RCH through daily airdrops based on their transaction volume,** allowing active users to earn substantial airdrops, **on top of the potential yield they receive from purchasing structured products.**
+Remember, users earn $RCH through daily airdrops based on their transaction volume, allowing active users to earn substantial airdrops, on top of the potential yield they receive from purchasing structured products.
 
-![](../../static/Wu3Qb2plXomo5oxBdZ6uNAg9sEj.png)
+![EARN WITH US](../static/Wu3Qb2plXomo5oxBdZ6uNAg9sEj.png)
 
-### 🗣 Broker Referral Program (dApp)
+### Broker Referral Program (dApp)
 
 We recognize that there is strength in numbers, so we have designed a broker referral reward mechanism aimed at enabling the accessibility and infrastructure of the SOFA ecosystem.
 

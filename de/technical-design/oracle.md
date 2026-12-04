@@ -4,8 +4,6 @@ In der Welt der Kryptowährungen und DeFi ist es **entscheidend, off-chain Daten
 
 Der **ChainLink** Orakelservice, bekannt für seinen hohen Grad an Dezentralisierung, Zuverlässigkeit und Anpassungsfähigkeit, wurde als SOFAs primäres Mittel zum Zugriff auf off-chain Daten ausgewählt. Darüber hinaus hat die Nutzung von ChainLink-Preisdaten den **zusätzlichen Vorteil, das Protokoll gegen 'Flash Loan Angriffe' zu schützen**, während die **Quelle der Datenfeeds von renommierten Handelsplattformen wie Coinbase stammen wird**, um die Integrität der Daten zu gewährleisten.
 
-![](../../static/chainlink.png)
-
 SOFA nutzt [APRO Oracle](https://www.apro.com), um unsere Vermögenswerte auf mehreren Chains zu schützen. Die Unterstützung und der Schutz durch **APRO Oracle** ermöglichen es uns, die Stabilität und Sicherheit unserer On-Chain-Vermögenswerte aufrechtzuerhalten. Für weitere Informationen verweisen wir auf die [APRO Oracle-Dokumentation](https://docs.apro.com/en).
 
 ![](../../static/apro.jpg)
