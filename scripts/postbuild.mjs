@@ -1,5 +1,5 @@
 // Runs after `honkit build`: keeps old URLs working and writes the custom domain file.
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, rmSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 
 const OUT = '_book';
@@ -47,6 +47,10 @@ for (const line of readFileSync('scripts/legacy-redirects.txt', 'utf8').split('\
   if (!existsSync(join(OUT, targetFile))) throw new Error(`legacy-redirects.txt: target "${to}" is not in the build`);
   writeRedirect(from, to);
 }
+
+// HonKit copies these into the output. The deploy step commits the output with git, and the copied
+// .gitignore would make it skip the per-language stylesheets, so drop both.
+for (const name of ['.gitignore', '.bookignore']) rmSync(join(OUT, name), { force: true });
 
 // The theme links these two icon paths from every page; replace its defaults with the SOFA icon.
 copyFileSync('static/brand/favicon.ico', join(OUT, 'gitbook', 'images', 'favicon.ico'));
