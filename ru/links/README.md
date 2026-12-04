@@ -1,3 +1,7 @@
+---
+description: "Официальные сайты, социальные каналы и ресурсы SOFA.org."
+---
+
 # Ссылки
 
 - [Официальный сайт](https://www.sofa.org)
@@ -16,10 +20,10 @@
   - [Code4rena(Zenith)](https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20%28May%202024%29.pdf)
   - [Peckshield](https://github.com/peckshield/publications/blob/master/audit_reports/PeckShield-Audit-Report-Sofa-v1.0.pdf)
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
-  - [Автоматизированный процесс, проверенный Code4rena(Zenith)](https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf)
-  - [Автоматизированный процесс 2.0, проверенный Code4rena(Zenith)](https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf)
-  - [Автоматизированный процесс 2.0 и двойная валюта, проверенные yAudit](https://reports.electisec.com/reports/01-2025-Sofa-Protocol)
-- Анализ Dune
+  - [Automator, проверенный Code4rena(Zenith)](https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf)
+  - [Automator2.0, проверенный Code4rena(Zenith)](https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf)
+  - [Automator2.0 и Dual Currency, проверенные yAudit](https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol)
+- Аналитика Dune
   - [Дашборд SOFA.org](https://dune.com/sofaorg/sofaorg-dashboard)
   - [Дашборд SOFA@chinpaca](https://dune.com/chinpaca/sofa-dashboard)
   - [RCH Burn Only@shing3e](https://dune.com/shing3e/rch-burn-only)

@@ -1,3 +1,7 @@
+---
+description: "SOFA.org accorde une grande importance à la sécurité des utilisateurs et à la robustesse de la plateforme. Nous reconnaissons que les risques de sécurité et les vulnérabilités existeront toujours, peu importe…"
+---
+
 # Programme de Récompense pour les Bugs
 
 SOFA.org accorde une grande importance à la sécurité des utilisateurs et à la robustesse de la plateforme. Nous reconnaissons que les risques de sécurité et les vulnérabilités existeront toujours, peu importe à quel point le système semble 'sécurisé'. Ainsi, pour encourager les membres de la communauté à contribuer ensemble à nos efforts de sécurité, nous avons lancé un programme de récompense pour les bugs. Ce programme est conçu pour récompenser les hackers éthiques qui détectent et signalent des risques de sécurité potentiels au sein de notre écosystème.
@@ -22,3 +26,4 @@ Le montant de la récompense est basé sur la gravité de la vulnérabilité, g�
 - **Veuillez Respecter Toutes les Règles Pertinentes** : Lors de votre participation aux tests, veuillez respecter toutes les lois et règles applicables.
 
 Nous espérons qu'à travers ce programme de récompense pour les bugs, nous pourrons travailler ensemble avec la communauté pour renforcer efficacement la sécurité et l'intégrité de l'écosystème SOFA.org. Nous sommes impatients d'interagir avec des chercheurs en sécurité et des experts de la communauté pour aider à découvrir et à corriger les vulnérabilités potentielles, menant à un écosystème DeFi plus fort, plus sûr et plus fiable pour le plaisir de tous.
+

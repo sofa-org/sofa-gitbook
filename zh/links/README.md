@@ -22,7 +22,7 @@ description: "SOFA.org 的官方网站、社交渠道和资源。"
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
   - [Automator 由 Code4rena(Zenith) 审计](https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf)
   - [Automator2.0 由 Code4rena(Zenith) 审计](https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf)
-  - [Automator2.0 & 双币种 由 yAudit 审计](https://reports.electisec.com/reports/01-2025-Sofa-Protocol)
+  - [Automator2.0 & 双币种 由 yAudit 审计](https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol)
 - Dune 分析
   - [SOFA.org 仪表板](https://dune.com/sofaorg/sofaorg-dashboard)
   - [SOFA 仪表板@chinpaca](https://dune.com/chinpaca/sofa-dashboard)

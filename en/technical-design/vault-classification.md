@@ -14,9 +14,9 @@ Example Vault Taxonomy at SOFA Launch
 
 ## Available Products at Launch
 
-As our inaugural proof-of-concept, we will initially focus on three popular product structures called **'Rangebound' and 'Trend'**. Furthermore, all of these products are available in either Earn or Surge protocols. Moreover, additional product types will be continually added based on user demand and ecosystem feedback.
+As our inaugural proof-of-concept, we will initially focus on two popular product structures called **'Rangebound' and 'Trend'**. Furthermore, all of these products are available in either Earn or Surge protocols. Moreover, additional product types will be continually added based on user demand and ecosystem feedback.
 
-## Rangebond Products
+## Rangebound Products
 
 ### Product Overview
 
@@ -44,7 +44,7 @@ As an example, if a user is bullish on BTC and predicts that in the next seven d
 
 The product might be suitable for depositors who believe that an asset will see a strong reaction to a specific economic event, but is also concerned about the risk of a price decline should they be wrong in their market prognosis.
 
-For example, the user might desire to speculate on BTC prices on the next FOMC decision, the having event, or the next ETF approval announcement. This strategy is appropriate for users holding a strong market conviction into these important but risky events, and wants to remain disciplined in managing downside losses should his/her view turn out to be wrong.
+For example, the user might desire to speculate on BTC prices on the next FOMC decision, the halving event, or the next ETF approval announcement. This strategy is appropriate for users holding a strong market conviction into these important but risky events, and wants to remain disciplined in managing downside losses should his/her view turn out to be wrong.
 
 ## Shark Fin (For Later)
 

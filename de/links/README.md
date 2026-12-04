@@ -1,3 +1,7 @@
+---
+description: "Offizielle Websites, soziale Kanäle und Ressourcen von SOFA.org."
+---
+
 # Links
 
 - [Offizielle Website](https://www.sofa.org)
@@ -18,7 +22,7 @@
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
   - [Automator von Code4rena(Zenith) geprüft](https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf)
   - [Automator2.0 von Code4rena(Zenith) geprüft](https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf)
-  - [Automator2.0 & Dual Currency von yAudit geprüft](https://reports.electisec.com/reports/01-2025-Sofa-Protocol)
+  - [Automator2.0 & Dual Currency von yAudit geprüft](https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol)
 - Dune Analyse
   - [SOFA.org Dashboard](https://dune.com/sofaorg/sofaorg-dashboard)
   - [SOFA Dashboard@chinpaca](https://dune.com/chinpaca/sofa-dashboard)

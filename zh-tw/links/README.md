@@ -1,10 +1,14 @@
+---
+description: "SOFA.org 的官方網站、社群頻道與資源。"
+---
+
 # 連結
 
 - [官方網站](https://www.sofa.org)
-  - [SOFA 賺取](https://earn.sofa.org/products)
-  - [SOFA 激增](https://surge.sofa.org/products)
+  - [SOFA Earn](https://dapp.sofa.org/products/customize?project=Earn)
+  - [SOFA Surge](https://dapp.sofa.org/products/customize?project=Surge)
   - [SOFA 雙幣](https://dapp.sofa.org/products/customize?project=Dual)
-  - [SOFA 自動化理財](https://dapp.sofa.org/products?project=Automator)
+  - [SOFA Automator](https://dapp.sofa.org/products?project=Automator)
 - [Twitter](https://x.com/SOFAorgDAO) 
 - [Discord](https://discord.gg/sofaorg) 
 - [Telegram](http://t.me/SOFAorg) 
@@ -18,7 +22,7 @@
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
   - [由 Code4rena(Zenith) 審計的 Automator](https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf)
   - [由 Code4rena(Zenith) 審計的 Automator2.0](https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf)
-  - [由 yAudit 審計的 Automator2.0 & 雙幣](https://reports.electisec.com/reports/01-2025-Sofa-Protocol)
+  - [由 yAudit 審計的 Automator2.0 與雙幣](https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol)
 - Dune 分析
   - [SOFA.org 儀表板](https://dune.com/sofaorg/sofaorg-dashboard)
   - [SOFA 儀表板@chinpaca](https://dune.com/chinpaca/sofa-dashboard)

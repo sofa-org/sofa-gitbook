@@ -26,7 +26,7 @@ description: "SOFA 产品如何在到期时通过 ChainLink Automation 完成链
 
 ### _区间限制_
 
-- $$Payoff{maker}=\begin{cases}X, HighSettlePrice\geq HighStrikePrice\vee LowSettlePrice\leq LowStrikePrice\\  0, HighSettlePrice<HisghStrikePrice\wedge LowSettlePrice>LowStrikePrice\end{cases}$$
+- $$Payoff{maker}=\begin{cases}X, HighSettlePrice\geq HighStrikePrice\vee LowSettlePrice\leq LowStrikePrice\\  0, HighSettlePrice<HighStrikePrice\wedge LowSettlePrice>LowStrikePrice\end{cases}$$
 - $$Payoff {user}=X - Payoff {maker}$$
 
 ### _智能趋势_
@@ -34,7 +34,7 @@ description: "SOFA 产品如何在到期时通过 ChainLink Automation 完成链
 #### _牛市趋势_
 
 - $$Payoff{maker}=\begin{cases}0, SettlePrice\geq HighStrikePrice\\
-X\times\frac{HighStrikePrice-SettlePrice}{HighStrikePrice-LowStrikePrice},LowSettlePrice<SettlePrice<HighStrikePrice\\
+X\times\frac{HighStrikePrice-SettlePrice}{HighStrikePrice-LowStrikePrice},LowStrikePrice<SettlePrice<HighStrikePrice\\
 X, SettlePrice\leq LowStrikePrice\end{cases}$$
 
 - $$Payoff {user}=X - Payoff {maker}$$

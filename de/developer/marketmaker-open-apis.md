@@ -1,3 +1,7 @@
+---
+description: "Unsere RFQ-Plattform erfordert Partner-Signaturen zur Genehmigung von Anfragen, gefolgt von einem Verifizierungsverfahren."
+---
+
 # Offene APIs für Market Maker
 
 ## Spezifikation
@@ -38,31 +42,31 @@ Unsere RFQ-Plattform erfordert Partner-Signaturen zur Genehmigung von Anfragen, 
 
 Der Signaturstring besteht aus fünf Zeilen, von denen jede einen Parameter darstellt. Jede Zeile endet mit einem Semikolon, einschließlich der letzten Zeile. Der gültige Zeitstempel und der Anfrage-Nonce werden aus den Parametern `H-Timestamp` und `H-Nonce` im Header entnommen.
 
-```
-Zeitstempel;NonceStr;HTTP_METHOD();URI();RequestBody;
+```text
+Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 ```
 
 #### Ausfüllen der Signatur
 
 Verwenden Sie den `SecretKey`, um `StringToSign` mit `HMAC-SHA256` zu verschlüsseln.
 
-```
-StringToSign = Zeitstempel + ";" + NonceStr + ";" + GROSSBUCHSTABEN(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
+```text
+StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
 Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign ) );
 ```
 
 #### Einstellen der HTTP-Header
 
-Die Anfrage überträgt die Signatur über den `HTTP Authorization`-Header. Der `Authorization-Header` besteht aus zwei Teilen: **Authentifizierungstyp** und **Signaturinformationen**.
+Die Anfrage überträgt die Signatur über den `HTTP Authorization`-Header. Der `Authorization header` besteht aus zwei Teilen: **Authentifizierungstyp** und **Signaturinformationen**.
 
-```
-Authorization: Authentifizierungstyp Signaturinformationen
+```http
+Authorization: AuthenticationType SignatureInformation
 ```
 
 1. Authentifizierungstyp: `[mm_id]-hmac-sha256`
 2. Signaturinformationen: `Signature`
 
-```
+```http
 Authorization: [mm_id]-hmac-sha256 Signature
 ```
 
@@ -72,13 +76,13 @@ _Hinweis:_
 - Der `RequestBody`, der für die Signatur verwendet wird, muss mit dem Inhalt des Anfragekörpers übereinstimmen.
 - Bei GET- und DELETE-Anfragen sollte die `URI` die Anfrageparameter enthalten (z. B. /api/v1/result?orderId=123).
   - Wenn es keinen Anfragekörper gibt (häufig bei GET-Anfragen), sollte der Anfragekörper ein leerer String ("") sein.
-- Der gültige Zeitstempel (H-Zeitstempel) wird vom Anforderer bestimmt; Anfragen, die über den gültigen Zeitstempel hinausgehen, werden vom RFQ-Server abgelehnt.
+- Der gültige Zeitstempel (H-Timestamp) wird vom Anforderer bestimmt; Anfragen, die über den gültigen Zeitstempel hinausgehen, werden vom RFQ-Server abgelehnt.
 
 ## RFQ
 
 ### DNT RFQ-Angebot bereitstellen
 
-```
+```http
 GET rfq/dnt/quote
 ```
 
@@ -93,7 +97,7 @@ GET rfq/dnt/quote
 | upperBarrier            | true     | number | Obere Barriere                                                   |
 | depositAmount           | true     | number | Einzahlung                                                        |
 | premiumAmount           | true     | number | Prämie                                                           |
-| protectedFundingAmount  | false    | number | Geschütztes Interesse (null bei RISKY)                           |
+| protectedFundingAmount  | false    | number | Geschützte Zinsen (null bei RISKY)                            |
 | deadline                | true     | long   | Angebotsfrist, z.B. 1672387200                                   |
 | takerWallet             | false    | string | Taker-Wallet-Adresse                                             |
 | anchorPricesDecimal     | true     | long   |                                                                   |
@@ -120,7 +124,7 @@ GET rfq/dnt/quote
 | totalCollateral            | string       |                                    |
 | collateralAtRisk           | string       | E18                                |
 | makerBalanceThreshold      | string       |                                    |
-| deadline                   | long         | Frist für das Angebotstimestamp    |
+| deadline                   | long         | Zeitstempel der Angebotsfrist      |
 | makerWallet                | string       |                                    |
 | signature                  | string       | .                                   |
 
@@ -133,7 +137,7 @@ Hinweis:
 
 Anforderungs-URL
 
-```
+```http
 rfq/dnt/quote
 ```
 
@@ -157,14 +161,13 @@ Parameter
 ```
 ### Bereitstellung des Bull/Bear Trend RFQ Angebots
 
-```
-
+```http
 GET rfq/smart-trend/quote
 ```
 
 **Parameter**
 
-| Name                   | erforderlich | Typ    | Beschreibung                                                       |
+| name                   | required     | type   | description                                                        |
 | ---------------------- | ----------- | ------ | ----------------------------------------------------------------- |
 | vault                  | true        | string | Vault-Adresse                                                     |
 | chainId                | true        | int    | Chain-ID                                                          |
@@ -174,7 +177,7 @@ GET rfq/smart-trend/quote
 | upperStrike            | true        | number | Obere Barriere                                                   |
 | depositAmount          | true        | number | Einzahlung                                                        |
 | premiumAmount          | true        | number | Prämie                                                           |
-| protectedFundingAmount | false       | number | Geschütztes Interesse (null bei RISKY)                           |
+| protectedFundingAmount | false       | number | Geschützte Zinsen (null bei RISKY)                            |
 | deadline               | true        | long   | Angebotsfrist, z.B. 1672387200                                   |
 | takerWallet            | false       | string | Taker-Wallet-Adresse                                             |
 | anchorPricesDecimal    | true        | long   |                                                                   |
@@ -190,7 +193,7 @@ GET rfq/smart-trend/quote
 
 **Antwort**
 
-| Name              | Typ          | Beschreibung                        |
+| name              | type         | description                         |
 | ----------------- | ------------ | ---------------------------------- |
 | timestamp         | long         | Angebotszeitstempel                |
 | vault             | string       |                                    |
@@ -217,13 +220,13 @@ Hinweis:
 
 ### Bereitstellen eines Dual RFQ Angebots
 
-```
+```http
 GET rfq/dual/quote
 ```
 
 **Parameter**
 
-| name                    | required | type   | Beschreibung                                                      |
+| name                    | required | type   | description                                                       |
 | ----------------------- | -------- | ------ | ----------------------------------------------------------------- |
 | vault                   | true     | string | Vault-Adresse                                                     |
 | chainId                 | true     | int    | Chain-ID                                                          |
@@ -278,7 +281,7 @@ GET rfq/dual/quote
 **Erforderliche Funktionen**：
 
 - $$premiumAmount = collateralAtRisk - makerCollateral$$
-- $$depositAmount = totalCollater - makerCollateral$$
+- $$depositAmount = totalCollateral - makerCollateral$$
 - $$bookingQuantity = collateralAtRisk$$
 - $$projectedFundingAmount = projectedFundingAPY * (expDateTime - refDateTime) / 365$$
 - $$Tenor = (expDateTime - refDateTime) / 365$$

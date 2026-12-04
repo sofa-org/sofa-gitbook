@@ -1,12 +1,16 @@
+---
+description: "Questions fréquentes sur SOFA.org, les protocoles SOFA, les produits structurés, les frais et les jetons  et ."
+---
+
 # FAQ SOFA
 
 ## Contexte
 
-### 1. Quelle est la déclaration de mission de [SOFA.org](https://www.sofa.org/) ?
+### 1. Quelle est la déclaration de mission de SOFA.org ?
 
 [SOFA.org](https://www.sofa.org/) est une **organisation décentralisée à but non lucratif** axée sur l'avancement de l'écosystème DeFi. Notre modus operandi est de promouvoir les normes DeFi les plus élevées, de soutenir des projets de haute qualité et de favoriser l'adoption des technologies blockchain dans la finance traditionnelle.
 
-### 2. Que cherche exactement à construire [SOFA.org](https://www.sofa.org/) ?
+### 2. Que cherche exactement à construire SOFA.org ?
 
 Nous essayons de développer un cadre de règlement de couche de base pour gérer le règlement de tous les actifs financiers sur la chaîne. Nos protocoles de destination se concentreront sur les produits structurés crypto en tant que classe d'actifs.
 
@@ -27,7 +31,7 @@ Les protocoles SOFA initiaux ont passé un audit complet de la chaîne avec Peck
   - [Code4rena](https://code4rena.com/reports/2024-05-sofa-pro-league)
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
 
-### 6. [SOFA.org](https://www.sofa.org/) est-elle un teneur de marché ?
+### 6. SOFA.org est-elle un teneur de marché ?
 
 Non, nous sommes des constructeurs d'infrastructure et de protocoles, tout simplement.
 
@@ -38,7 +42,6 @@ En quelque sorte, mais pas tout à fait à l'échelle de notre ambition.
 Il existe certainement d'autres protocoles qui promettent des structures à haut rendement utilisant des époques de dépôt et d'autres méthodologies passives. Nous adoptons une approche significativement différente de la plupart en ce moment :
 
 - SOFA n'est pas un teneur de marché. Nous sommes simplement les constructeurs de protocoles. Nous ne prenons ni ne gérons les actifs des utilisateurs. Tous les flux de dépôt sont gérés par le contrat intelligent et les coffres sur la chaîne.
-
 - Les prix sont établis selon le style 'RFQ' (Request for Quote) avec des teneurs de marché externes, plutôt que des époques fixes arbitraires.
 - Les utilisateurs ont une pleine discrétion sur leurs paramètres de produit, le moment de la transaction et la décision finale d'exécution.
 - Les protocoles SOFA sont inclusifs et accueillent tous les teneurs de marché externes.
@@ -54,9 +57,9 @@ De plus, beaucoup d'entre nous sont également des perturbateurs naturels avec l
 
 ### 9. Documentation pour développeurs / Git-hub ?
 
-Veuillez consulter [https://docs.sofa.org/en/developer/](https://docs.sofa.org/en/developer/) et [https://github.com/sofa-org/sofa-protocol](https://github.com/sofa-org/sofa-protocol)
+Veuillez consulter [https://docs.sofa.org/fr/developer/](https://docs.sofa.org/fr/developer/) et [https://github.com/sofa-org/sofa-protocol](https://github.com/sofa-org/sofa-protocol)
 
-### Explication du protocole
+## Explication du protocole
 
 ### 10. Quel est le cas d'utilisation du protocole ?
 
@@ -70,7 +73,7 @@ Plus important encore, les utilisateurs du protocole sont fortement récompensé
 
 ### 12. Comment les protocoles SOFA gagnent-ils de l'argent ?
 
-Frais de règlement. Veuillez consulter [https://docs.sofa.org/en/technical-design/fees.html](https://docs.sofa.org/en/technical-design/fees.html)
+Frais de règlement. Veuillez consulter [https://docs.sofa.org/fr/technical-design/fees.html](https://docs.sofa.org/fr/technical-design/fees.html)
 
 Le protocole facture aux utilisateurs des frais de base (basés sur leur prime d'option) pour l'utilisation de notre dApp pour l'exécution et des contrats intelligents pour le règlement. Le protocole perçoit des frais supplémentaires si (et seulement si) l'utilisateur 'gagne' d'un résultat supplémentaire.
 
@@ -108,7 +111,7 @@ De notre poche. Les dépenses de développement initiales ont été financées p
 
 ### 18. D'accord, très bien. À quoi sert ce jeton $RCH ?
 
-Veuillez consulter [https://docs.sofa.org/en/tokenomics/](https://docs.sofa.org/en/tokenomics/)
+Veuillez consulter [https://docs.sofa.org/fr/tokenomics/](https://docs.sofa.org/fr/tokenomics/)
 
 $RCH est notre jeton utilitaire. Offre déflationniste fixe, 67 % frappés le jour 1 sur Uniswap, 33 % seront airdropés exclusivement aux utilisateurs selon un calendrier quotidien fixe sur une longue période.
 
@@ -120,13 +123,13 @@ L'idée du jeton utilitaire est de récompenser nos utilisateurs et les détente
 - Plus de $RCH, plus de _rendement excédentaire_ sur nos produits structurés, les rendant plus attractifs.
 - Plus d'achats, la boucle vertueuse se répète.
 
-**Naturellement, l'offre de $RCH est déflationniste à long terme tant que les volumes de rachat du protocole dépassent nos émissions quotidiennes d'airdrops.**
+Naturellement, l'offre de $RCH est déflationniste à long terme tant que les volumes de rachat du protocole dépassent nos émissions quotidiennes d'airdrops.
 
-**Dit autrement, le succès à long terme de notre token dépend de l'utilisation accumulée des protocoles SOFA sur le long terme.** Ça semble assez juste, non ?
+Dit autrement, le succès à long terme de notre token dépend de l'utilisation accumulée des protocoles SOFA sur le long terme. Ça semble assez juste, non ?
 
 ### 19. Hé, j'ai en fait lu vos documents. Quel est ce système de Double Token ?
 
-Veuillez consulter [https://docs.sofa.org/en/tokenomics/](https://docs.sofa.org/en/tokenomics/)
+Veuillez consulter [https://docs.sofa.org/fr/tokenomics/](https://docs.sofa.org/fr/tokenomics/)
 
 $RCH récompense nos utilisateurs et hodlers à long terme grâce aux revenus du protocole qui sont recyclés pour brûler les pièces. Effectivement, nous accumulons tous les revenus du protocole directement pour nos utilisateurs finaux et détenteurs de tokens en augmentant la rareté des tokens restants.
 
@@ -134,7 +137,7 @@ $SOFA est notre token de gouvernance qui aura son propre TGE plus tard (dans moi
 
 ### 20. Sur quoi les tokens de gouvernance peuvent-ils voter ?
 
-Veuillez consulter [https://docs.sofa.org/en/tokenomics/](https://docs.sofa.org/en/tokenomics/)
+Veuillez consulter [https://docs.sofa.org/fr/tokenomics/](https://docs.sofa.org/fr/tokenomics/)
 
 _Une liste d'exemples mais non exhaustive des mesures de vote comprend :_
 
@@ -165,10 +168,11 @@ Non, vraiment. L'allocation quotidienne d'airdrop est répartie en fonction d'un
 
 Veuillez vous concentrer sur l'achat du bon produit avec le profil de risque qui correspond à vos besoins !
 
-Pour plus de détails sur les calculs, veuillez consulter [https://docs.sofa.org/en/tokenomics/](https://docs.sofa.org/en/tokenomics/)
+Pour plus de détails sur les calculs, veuillez consulter [https://docs.sofa.org/fr/tokenomics/](https://docs.sofa.org/fr/tokenomics/)
 
 ### 23. Inscription sur les échanges ?
 
 Le $RCH a été lancé équitablement sur Uniswap sans aucune discussion préalable sur une inscription en CEX. Cela dit, un certain nombre de CEX ont commencé à lister le $RCH volontairement de leur propre volonté. Veuillez consulter le site de Coingecko pour une liste complète des marchés actuels :
 
 [https://www.coingecko.com/en/coins/rch-token](https://www.coingecko.com/en/coins/rch-token)
+

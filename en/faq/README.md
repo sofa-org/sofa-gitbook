@@ -6,11 +6,11 @@ description: "Frequently asked questions about SOFA.org, the SOFA protocols, str
 
 ## Background
 
-### 1. What is [SOFA.org](https://www.sofa.org/)'s mission statement?
+### 1. What is SOFA.org's mission statement?
 
 [SOFA.org](https://www.sofa.org/) is a **decentralized, non-profit organization** focused on advancing the DeFi ecosystem. Our modus operandi is to promote the highest DeFi standards, support high-quality projects, and promote adoption of blockchain technologies across mainstream finance.
 
-### 2. What exactly is [SOFA.org](https://www.sofa.org/) trying to build?
+### 2. What exactly is SOFA.org trying to build?
 
 We are trying to develop a base-layer, settlement framework to handle the settlement of all financial assets on-chain. Our landing protocols will focus on crypto Structured Products as an asset class.
 
@@ -31,7 +31,7 @@ The initial SOFA protocols have passed a full chain audit with Peckshield, Code4
   - [Code4rena](https://code4rena.com/reports/2024-05-sofa-pro-league)
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
 
-### 6. Is [SOFA.org](https://www.sofa.org/) a market maker?
+### 6. Is SOFA.org a market maker?
 
 No, we are infrastructure and protocol builders, pure and simple.
 
@@ -59,7 +59,7 @@ Furthermore, many of us are also natural disrupters with a desire to shake-up th
 
 Please see [https://docs.sofa.org/en/developer/](https://docs.sofa.org/en/developer/) and [https://github.com/sofa-org/sofa-protocol](https://github.com/sofa-org/sofa-protocol)
 
-### Protocol Explanation
+## Protocol Explanation
 
 ### 10. What's the protocol use-case?
 

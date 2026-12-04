@@ -1,3 +1,7 @@
+---
+description: "SOFA.org legt großen Wert auf die Sicherheit der Benutzer und die Robustheit der Plattform. Wir erkennen an, dass Sicherheitsrisiken und Schwachstellen immer existieren werden, egal…"
+---
+
 # Bug Bounty Programm
 
 SOFA.org legt großen Wert auf die Sicherheit der Benutzer und die Robustheit der Plattform. Wir erkennen an, dass Sicherheitsrisiken und Schwachstellen immer existieren werden, egal wie „sicher“ das System erscheint. Um die Mitglieder der Gemeinschaft zu ermutigen, gemeinsam zu unseren Sicherheitsbemühungen beizutragen, haben wir ein Bug Bounty-Programm ins Leben gerufen. Dieses Programm ist darauf ausgelegt, weiße Hacker zu belohnen, die potenzielle Sicherheitsrisiken in unserem Ökosystem entdecken und melden.
@@ -22,3 +26,4 @@ Die Höhe der Belohnung basiert auf der Schwere der Schwachstelle, die typischer
 - **Bitte halten Sie sich an alle relevanten Regeln**: Halten Sie sich beim Testen bitte an alle geltenden Gesetze und Regeln.
 
 Wir hoffen, dass wir durch dieses Bug Bounty-Programm gemeinsam mit der Gemeinschaft die Sicherheit und Integrität des SOFA.org-Ökosystems effektiv stärken können. Wir freuen uns darauf, mit Sicherheitsforschern und Experten der Gemeinschaft zu interagieren, um potenzielle Schwachstellen zu entdecken und zu beheben, was zu einem stärkeren, sichereren und zuverlässigeren DeFi-Ökosystem führt, das jeder genießen kann.
+

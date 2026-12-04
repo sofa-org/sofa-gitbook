@@ -1,4 +1,8 @@
-# 市場做市商開放 API
+---
+description: "我們的 RFQ 平台要求合作夥伴簽名以批准請求，隨後進行驗證程序。"
+---
+
+# 做市商開放 API
 
 ## 規範
 
@@ -38,7 +42,7 @@
 
 簽名字符串由五行組成，每行代表一個參數。每行以分號結束，包括最後一行。有效時間戳和請求隨機數分別取自標頭中的 `H-Timestamp` 和 `H-Nonce` 參數。
 
-```
+```text
 Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 ```
 
@@ -46,27 +50,27 @@ Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 
 使用 `SecretKey` 來加密 `StringToSign`，使用 `HMAC-SHA256`。
 
-```
+```text
 StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
 Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign ) );
 ```
 
 #### 設置 HTTP 標頭
 
-請求通過 `HTTP Authorization` 標頭傳輸簽名。`Authorization header` 由兩部分組成：**認證類型** 和 **簽名信息**。
+請求通過 `HTTP Authorization` 標頭傳輸簽名。`Authorization header` 由兩部分組成：**認證類型**和**簽名信息**。
 
-```
+```http
 Authorization: AuthenticationType SignatureInformation
 ```
 
-1. 認證類型: `[mm_id]-hmac-sha256`
-2. 簽名信息: `Signature`
+1. 認證類型：`[mm_id]-hmac-sha256`
+2. 簽名信息：`Signature`
 
-```
+```http
 Authorization: [mm_id]-hmac-sha256 Signature
 ```
 
-_注意:_
+_注意：_
 
 - 請求方法應為大寫。
 - 用於簽名的 `RequestBody` 必須與請求的正文內容匹配。
@@ -78,7 +82,7 @@ _注意:_
 
 ### 提供 DNT RFQ 報價
 
-```
+```http
 GET rfq/dnt/quote
 ```
 
@@ -86,7 +90,7 @@ GET rfq/dnt/quote
 
 | 名稱                    | 必需   | 類型   | 描述                                                             |
 | ----------------------- | ------ | ------ | ---------------------------------------------------------------- |
-| vault                   | true   | string | 保管庫地址                                                       |
+| vault                   | true   | string | 保險庫地址                                                       |
 | chainId                 | true   | int    | 鏈 ID                                                            |
 | expiry                  | true   | long   | 到期時間，以秒為單位的時間戳，例如：1672387200                   |
 | lowerBarrier            | true   | number | 下限                                                             |
@@ -133,7 +137,7 @@ GET rfq/dnt/quote
 
 請求 URL
 
-```
+```http
 rfq/dnt/quote
 ```
 
@@ -157,7 +161,7 @@ rfq/dnt/quote
 ```
 ### 提供牛/熊趨勢 RFQ 報價
 
-```
+```http
 GET rfq/smart-trend/quote
 ```
 
@@ -165,7 +169,7 @@ GET rfq/smart-trend/quote
 
 | 名稱                    | 必需   | 類型   | 描述                                                             |
 | ----------------------- | ------ | ------ | ---------------------------------------------------------------- |
-| vault                   | true   | string | 保管庫地址                                                       |
+| vault                   | true   | string | 保險庫地址                                                       |
 | chainId                 | true   | int    | 鏈 ID                                                            |
 | expiry                  | true   | long   | 到期時間，以秒為單位的時間戳，例如：1672387200                   |
 | direction               | true   | string | BULLISH / BEARISH                                               |
@@ -214,9 +218,9 @@ GET rfq/smart-trend/quote
 - $$totalCollateral = depositAmount + makerCollateral$$
 - $$anchorPrices = [lowerStrike, upperStrike]$$
 
-### 提供雙重 RFQ 報價
+### 提供雙幣 RFQ 報價
 
-```
+```http
 GET rfq/dual/quote
 ```
 
@@ -224,7 +228,7 @@ GET rfq/dual/quote
 
 | 名稱                    | 必需   | 類型   | 描述                                                             |
 | ----------------------- | ------ | ------ | ---------------------------------------------------------------- |
-| vault                   | true   | string | 保管庫地址                                                       |
+| vault                   | true   | string | 保險庫地址                                                       |
 | chainId                 | true   | int    | 鏈 ID                                                            |
 | expiry                  | true   | long   | 到期時間，以秒為單位的時間戳，例如：1672387200                   |
 | strike                  | true   | number | 行權價                                                          |
@@ -277,7 +281,7 @@ GET rfq/dual/quote
 **所需功能**：
 
 - $$premiumAmount = collateralAtRisk - makerCollateral$$
-- $$depositAmount = totalCollater - makerCollateral$$
+- $$depositAmount = totalCollateral - makerCollateral$$
 - $$bookingQuantity = collateralAtRisk$$
 - $$projectedFundingAmount = projectedFundingAPY * (expDateTime - refDateTime) / 365$$
 - $$Tenor = (expDateTime - refDateTime) / 365$$

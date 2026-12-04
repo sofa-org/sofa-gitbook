@@ -22,7 +22,7 @@ There are no tests or linter. Validation means `npm run check` plus a clean `npm
 ## Structure
 
 - `LANGS.md` lists the languages; each language folder (`en/`, `zh/`, `zh-tw/`, `ko/`, `ja/`, `ru/`, `fr/`, `de/`, `ar/`) is a complete book with its own `SUMMARY.md` and `README.md` (landing page) and the same file layout.
-- **`en/` is the source of truth.** Write changes there first. `zh/` is kept in step by hand; the other languages are translations that can lag, so say which languages a change covers.
+- **`en/` is the source of truth.** Write changes there first. All nine languages were brought in line with English on 2026-12-04 and mirror it block for block; translate a change into every language in the same change, or say which languages it leaves behind. Code blocks, formulas, addresses, API field names and product names (Earn, Surge, Automator…) stay in English in every language; links to `docs.sofa.org` point at the page's own language.
 - `SUMMARY.md` is the only navigation source for a language. A page not linked there is not in the sidebar; when adding, renaming, or moving a page, update that language's `SUMMARY.md` in the same change.
 - Each section is a folder whose `README.md` is the section page, with sub-pages as sibling `.md` files.
 - All images live in the single root `static/` folder, referenced as `../static/x.png` from a language root page and `../../static/x.png` from a section page. Many filenames are opaque hashes from an earlier export; keep them.
@@ -33,8 +33,10 @@ There are no tests or linter. Validation means `npm run check` plus a clean `npm
 
 - `styles/website.css` is the one stylesheet. In a multilingual book HonKit only loads it from inside each language folder, so `scripts/prebuild.mjs` copies it to `<lang>/styles/` before every build or serve. Those copies are gitignored and re-included for the build by the `!/*/styles/` lines in `.bookignore`; edit only the root file.
 - `scripts/postbuild.mjs` also replaces the theme's favicon with `static/brand/favicon.*`.
-- `scripts/check-content.mjs` enforces: balanced code fences and resolvable `SUMMARY.md` links in every language; in `en/` and `zh/`, no bold inside headings, alt text on every image, and local images that exist.
-- `en/` and `zh/` pages start with YAML front matter `description:`, which becomes the page's meta description. Headings and `SUMMARY.md` titles carry no emoji or bold. Write multiplication as `×` in prose and tables, since a spaced `*` pair turns into italics. In `zh/`, put a space between Chinese and Latin letters or digits.
+- `scripts/check-content.mjs` enforces, in every language: the same set of pages as `en/`, balanced code fences, resolvable `SUMMARY.md` links, no bold inside headings, alt text on every image, and local images that exist.
+- Pages start with YAML front matter `description:`, which becomes the page's meta description. Headings and `SUMMARY.md` titles carry no emoji or bold. Write multiplication as `×` in prose and tables, since a spaced `*` pair turns into italics. In `zh/`, put a space between Chinese and Latin letters or digits.
+- `developer/dapp-open-apis.md` is an overview that links to three sub-pages (`dapp-open-apis-dnt.md`, `-smart-trend.md`, `-generic.md`).
+- `zh/_i18n/zh.json` supplies Simplified Chinese interface strings; without it the theme falls back to Traditional for `zh`.
 - The `intopic-toc` plugin builds the "On this page" list from `h2`/`h3`, so keep heading levels in order.
 
 ## Publishing

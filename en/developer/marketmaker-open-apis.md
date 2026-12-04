@@ -28,7 +28,7 @@ description: "Our RFQ platform requires partner signatures to approve requests, 
 
 #### Response
 
-| name    | type    | ramark             |
+| name    | type    | remark             |
 | ------- | ------- | ------------------ |
 | code    | integer | [Body]Error code   |
 | message | string  | [Body]Error reason |
@@ -42,7 +42,7 @@ Our RFQ platform requires partner signatures to approve requests, followed by a 
 
 The signature string consists of five lines, each representing a parameter. Each line ends with a semicolon, including the last line. The valid timestamp and the request nonce are taken from the `H-Timestamp` and `H-Nonce` parameters in the header, respectively.
 
-```
+```text
 Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 ```
 
@@ -50,7 +50,7 @@ Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 
 Use the `SecretKey` to encrypt `StringToSign` using `HMAC-SHA256`.
 
-```
+```text
 StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
 Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign ) );
 ```
@@ -59,14 +59,14 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 
 The request transmits the signature through the `HTTP Authorization` header. The `Authorization header` comprises of two parts: **authentication type** and **signature information**.
 
-```
+```http
 Authorization: AuthenticationType SignatureInformation
 ```
 
 1. Authentication Type: `[mm_id]-hmac-sha256`
 2. Signature Information: `Signature`
 
-```
+```http
 Authorization: [mm_id]-hmac-sha256 Signature
 ```
 
@@ -82,7 +82,7 @@ _Note:_
 
 ### Provide DNT RFQ Quote
 
-```
+```http
 GET rfq/dnt/quote
 ```
 
@@ -137,7 +137,7 @@ Note:
 
 Request URL
 
-```
+```http
 rfq/dnt/quote
 ```
 
@@ -161,7 +161,7 @@ Parameters
 ```
 ### Provide Bull/Bear Trend RFQ Quote
 
-```
+```http
 GET rfq/smart-trend/quote
 ```
 
@@ -220,7 +220,7 @@ Note:
 
 ### Provide Dual RFQ Quote
 
-```
+```http
 GET rfq/dual/quote
 ```
 
@@ -281,7 +281,7 @@ GET rfq/dual/quote
 **Required Functions**：
 
 - $$premiumAmount = collateralAtRisk - makerCollateral$$
-- $$depositAmount = totalCollater - makerCollateral$$
+- $$depositAmount = totalCollateral - makerCollateral$$
 - $$bookingQuantity = collateralAtRisk$$
 - $$projectedFundingAmount = projectedFundingAPY * (expDateTime - refDateTime) / 365$$
 - $$Tenor = (expDateTime - refDateTime) / 365$$

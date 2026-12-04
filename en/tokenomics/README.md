@@ -76,7 +76,7 @@ For **Earn based products**, given that the option premium will be funded by the
 | Surge                   | The Entire Purchased Amount                                                           | The entire purchase is spent as an option premium to speculate on high upsides.                                |
 | Automator               | Min(takerCollateral, makerCollateral) of mintProducts                                 | takerCollateral = totalCollateral - makerCollateral                                                            |
 | Dual(CRV)               | makerCollateral                                                                       |                                                                                                                |
-| Dual(RCH, USDT, crvUSD) | Yields from RCH Staking, AAVE, crvSUD Staking / tradingFeeRate                        |                                                                                                                |
+| Dual(RCH, USDT, crvUSD) | Yields from RCH Staking, AAVE, crvUSD Staking / tradingFeeRate                        |                                                                                                                |
 
 Moreover, as an attempt to incentivize activities across both protocols, we have included a **Vault Weight** at the end of the formula:
 

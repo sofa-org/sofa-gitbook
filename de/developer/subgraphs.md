@@ -1,11 +1,15 @@
+---
+description: "Wir unterstützen die Entwicklung effizienter und reaktionsschneller Anwendungen, indem wir den Zugriff auf Echtzeit- und präzise Blockchain-Daten über das Indexierungsprotokoll von The…"
+---
+
 # Subgraphs
 
 Wir unterstützen die Entwicklung effizienter und reaktionsschneller Anwendungen, indem wir den Zugriff auf Echtzeit- und präzise Blockchain-Daten über das Indexierungsprotokoll von [The Graph](https://thegraph.com/) bereitstellen. Subgraphs sind ein leistungsstarkes Werkzeug, das es uns ermöglicht, Daten, die auf Ethereum gespeichert sind, zu indexieren und diese Daten über GraphQL abzufragen.
 
 Hier ist, wie Sie benutzerdefinierte Subgraphs nutzen können, um verwandte Daten innerhalb des Protokolls abzufragen.
 
-| Subgraph                | Abfrage-URL                                  |
-|-------------------------|----------------------------------------------|
+| Subgraph                | Abfrage-URL                                |
+|-------------------------|--------------------------------------------|
 | SOFA Mainnet            | https://gateway.thegraph.com/api/your-api-key/subgraphs/id/5Po2c7F3DiGty1pCRpsDF9yURbpapiWXmkw9ckbafLqe |
 | SOFA Arbitrum           | https://gateway.thegraph.com/api/your-api-key/subgraphs/id/HcQUG7TbdiSUpsNd4QxJ54iAHvD4TjmkUxsTfkgFdhmC |
 | SOFA BSC                | https://gateway.thegraph.com/api/your-api-key/subgraphs/id/88UgiNTsJjJ15V1GXTRnUxJBza3ZsrYZyUdAiVuRwQbX |
@@ -14,7 +18,7 @@ Hier ist, wie Sie benutzerdefinierte Subgraphs nutzen können, um verwandte Date
 | SOFA Automator Mainnet  | https://gateway.thegraph.com/api/your-api-key/subgraphs/id/Ao7xxFupmSqH8imXCCLKK8KJnBwkMrTrkGtFfP78Mqr |
 | SOFA Automator Arbitrum | https://gateway.thegraph.com/api/your-api-key/subgraphs/id/7DKnoe1Hqek8BWrmMFKJF6RfNTH9z8th7yHqM7MCYjCt |
 
-## Zugriff auf Unseren Subgraph
+## Zugriff auf unseren Subgraph
 
 Wir haben spezifische Subgraphs für die Daten des Protokolls erstellt. Diese Subgraphs enthalten verschiedene Entitäten, die von der Blockchain indexiert wurden, wie Transaktionen, Konten und spezifische Ereignisse, die mit unseren DeFi-Produkten verbunden sind. Sie können Daten im Subgraph über die folgenden Schritte abfragen:
 
@@ -30,7 +34,7 @@ Das Schema beschreibt die Entitäten innerhalb des Subgraphs und die Arten von A
 
 Basierend auf dem Schema können Sie beginnen, GraphQL-Abfragen zu schreiben, um Daten aus dem Subgraph abzufragen. GraphQL ermöglicht sehr spezifische Abfragen, bei denen nur die Felder angefordert werden, an denen Sie interessiert sind. Zum Beispiel, wenn Sie detaillierte Informationen zu jeder Transaktion abfragen möchten, könnten Sie eine Abfrage wie diese schreiben:
 
-```
+```graphql
 {
   transactions(first: 5) {
     vault
@@ -61,7 +65,7 @@ Senden Sie Ihre Abfrageanfrage mit einem beliebigen HTTP-Client, der GraphQL unt
 
 Ein Beispielcode mit curl sieht wie folgt aus:
 
-```
+```bash
 curl -X POST -H "Content-Type: application/json" --data '{"query": "{ transactions(first: 5) { id vault totalCollateral minter timestamp } }"}'  https://api.studio.thegraph.com/query/77961/sofa-mainnet/version/latest
 ```
 
@@ -76,4 +80,5 @@ Nachdem Ihre Abfrageanfrage gesendet wurde, gibt der GraphQL-Dienst die Antwort 
 - **Verwenden Sie Abfragevariablen**: Wenn Sie häufig Abfragen mit derselben Struktur, aber mit unterschiedlichen Parametern durchführen müssen, kann die Verwendung von Abfragevariablen es einfacher machen, Ihre Abfragen wiederzuverwenden.
 - **Fehlerbehandlung**: Neben normalen Antworten kann GraphQL auch Fehlerinformationen zurückgeben. Stellen Sie sicher, dass Ihr Client-Code diese Situationen elegant handhaben kann.
 
-Indem Sie die obigen Schritte befolgen, können Sie The Graph effektiv nutzen, um Daten zum SOFA-Protokoll abzufragen und Ihre Entwicklungsprojekte zu unterstützen. Bitte beziehen Sie sich auf den Rest unserer Entwicklermokumentation und auf Ressourcen zu Subgraphen für weitere Informationen.
+Indem Sie die obigen Schritte befolgen, können Sie The Graph effektiv nutzen, um Daten zum SOFA-Protokoll abzufragen und Ihre Entwicklungsprojekte zu unterstützen. Bitte beziehen Sie sich auf den Rest unserer Entwicklerdokumentation und auf Ressourcen zu Subgraphen für weitere Informationen.
+

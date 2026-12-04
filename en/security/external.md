@@ -28,8 +28,8 @@ As much as we have endeavoured to design the SOFA protocols to be 'risk-free', w
 
 
 5. **Blockchain Systemic Risks**
-    - The initial SOFA protocol will be initially deployed on Etherum and EVM compatible blockchains, and is naturally reliant on their Proof-of-Staking frameworks
-    - An unfamothable compromise in blockchain security or other hacks would jeopardize the integrity of all DeFi protocols, including SOFA.
+    - The initial SOFA protocol will be initially deployed on Ethereum and EVM compatible blockchains, and is naturally reliant on their Proof-of-Staking frameworks
+    - An unfathomable compromise in blockchain security or other hacks would jeopardize the integrity of all DeFi protocols, including SOFA.
 
 
 6. **Smart Contract Code Integrity**

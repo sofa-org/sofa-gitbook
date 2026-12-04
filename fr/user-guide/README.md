@@ -1,26 +1,30 @@
+---
+description: "Premiers pas avec la dApp SOFA : connectez un portefeuille, puis choisissez un produit Earn ou Surge."
+---
+
 # Guide de l'utilisateur
 
 ## Préparez votre portefeuille
 
-Si vous n'avez pas installé le portefeuille Web3, veuillez utiliser un navigateur qui prend en charge les plug-ins, comme Chrome ou Firefox, pour installer les portefeuilles que nous supportons.
+Si vous n'avez pas installé de portefeuille Web3, veuillez utiliser un navigateur qui prend en charge les plug-ins, comme Chrome ou Firefox, pour installer les portefeuilles que nous prenons en charge.
 
-![](../../static/X26obcTsxo9MvXxLWr1uQh1psFg.png)
+![Préparez votre portefeuille](../../static/X26obcTsxo9MvXxLWr1uQh1psFg.png)
 
-Une fois votre portefeuille prêt, naviguez directement vers l'[**APPLICATION SOFA**](https://earn.sofa.org/products) et connectez votre portefeuille. SOFA est disponible à la fois sur Ethereum et Arbitrum.
+Une fois votre portefeuille prêt, rendez-vous directement sur l'[**APPLICATION SOFA**](https://earn.sofa.org/products) et connectez votre portefeuille. SOFA est disponible à la fois sur Ethereum et Arbitrum.
 
-## Commencez un trade sur les Protocoles Earn et Surge 📢
+## Commencez un trade sur les Protocoles Earn et Surge
 
-### 1. Définissez vos préférences de risque ✅
+### 1. Définissez vos préférences de risque
 
-#### **Protocole Earn**
+#### Protocole Earn
 
 Conçu pour les déposants averses au risque recherchant la protection maximale de leur capital.
 
-#### **Protocole Surge**
+#### Protocole Surge
 
 Destiné à ceux qui recherchent des rendements élevés, le Protocole Surge est idéal si vous êtes prêt à accepter des risques plus élevés pour des récompenses potentiellement plus importantes.
 
-### 2. Profitez de votre connaissance du marché ✅
+### 2. Profitez de votre connaissance du marché
 
 Choisissez parmi trois produits structurés sous chaque protocole, chacun adapté à différentes conditions de marché :
 
@@ -36,4 +40,5 @@ Le produit est idéal pour les utilisateurs anticipant une trajectoire de march�
 
 Le produit est parfaitement adapté aux utilisateurs qui anticipent une trajectoire de marché à la baisse constante. Si vous êtes pessimiste quant aux perspectives du marché, la Tendance baissière est spécifiquement conçue pour correspondre à votre vision !
 
-**Maintenant, sélectionnez et tradez le produit qui correspond à vos appétits de risque et à votre vision du marché avec SOFA !**
+Maintenant, sélectionnez et tradez le produit qui correspond à votre appétit pour le risque et à votre vision du marché avec SOFA !
+

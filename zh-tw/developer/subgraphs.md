@@ -1,3 +1,7 @@
+---
+description: "我們透過使用 The Graph 的索引協議，提供即時且準確的區塊鏈數據訪問，支持高效且響應迅速的應用程式開發…"
+---
+
 # 子圖
 
 我們透過使用 [The Graph](https://thegraph.com/) 的索引協議，提供即時且準確的區塊鏈數據訪問，支持高效且響應迅速的應用程式開發。子圖是一個強大的工具，允許我們索引存儲在以太坊上的數據，並通過 GraphQL 查詢這些數據。
@@ -30,7 +34,7 @@
 
 根據架構，您可以開始編寫 GraphQL 查詢以從子圖中查詢數據。GraphQL 允許非常具體的查詢，只請求您感興趣的字段。例如，如果您想查詢每筆交易的詳細信息，您可能會編寫如下查詢：
 
-```
+```graphql
 {
   transactions(first: 5) {
     vault
@@ -61,7 +65,7 @@
 
 使用 curl 的示例代碼如下：
 
-```
+```bash
 curl -X POST -H "Content-Type: application/json" --data '{"query": "{ transactions(first: 5) { id vault totalCollateral minter timestamp } }"}'  https://api.studio.thegraph.com/query/77961/sofa-mainnet/version/latest
 ```
 
@@ -77,3 +81,4 @@ curl -X POST -H "Content-Type: application/json" --data '{"query": "{ transactio
 - **處理錯誤**：除了正常響應外，GraphQL 還可以返回錯誤信息。確保您的客戶端代碼能夠優雅地處理這些情況。
 
 通過遵循上述步驟，您可以有效地使用 The Graph 查詢 SOFA 協議上的數據，以支持您的開發項目。請參閱我們的開發者文檔和子圖相關資源以獲取更多信息。
+

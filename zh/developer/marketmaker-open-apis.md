@@ -42,7 +42,7 @@ description: "我们的 RFQ 平台要求合作伙伴签名以批准请求，随�
 
 签名字符串由五行组成，每行代表一个参数。每行以分号结束，包括最后一行。有效时间戳和请求随机数分别取自头部的`H-Timestamp`和`H-Nonce`参数。
 
-```
+```text
 Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 ```
 
@@ -50,7 +50,7 @@ Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 
 使用 `SecretKey` 通过 `HMAC-SHA256` 加密 `StringToSign`。
 
-```
+```text
 StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
 Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign ) );
 ```
@@ -59,14 +59,14 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 
 请求通过 `HTTP Authorization` 头传递签名。`Authorization header` 由两个部分组成：**认证类型** 和 **签名信息**。
 
-```
+```http
 Authorization: AuthenticationType SignatureInformation
 ```
 
 1. 认证类型: `[mm_id]-hmac-sha256`
 2. 签名信息: `Signature`
 
-```
+```http
 Authorization: [mm_id]-hmac-sha256 Signature
 ```
 
@@ -82,7 +82,7 @@ _注意:_
 
 ### 提供 DNT RFQ 报价
 
-```
+```http
 GET rfq/dnt/quote
 ```
 
@@ -137,7 +137,7 @@ GET rfq/dnt/quote
 
 请求 URL
 
-```
+```http
 rfq/dnt/quote
 ```
 
@@ -161,8 +161,7 @@ rfq/dnt/quote
 ```
 ### 提供牛市/熊市趋势 RFQ 报价
 
-```
-
+```http
 GET rfq/smart-trend/quote
 ```
 
@@ -223,7 +222,7 @@ GET rfq/smart-trend/quote
 
 ### 提供双重 RFQ 报价
 
-```
+```http
 GET rfq/dual/quote
 ```
 
@@ -284,7 +283,7 @@ GET rfq/dual/quote
 **必需的功能**：
 
 - $$premiumAmount = collateralAtRisk - makerCollateral$$
-- $$depositAmount = totalCollater - makerCollateral$$
+- $$depositAmount = totalCollateral - makerCollateral$$
 
 - $$bookingQuantity = collateralAtRisk$$
 - $$projectedFundingAmount = projectedFundingAPY * (expDateTime - refDateTime) / 365$$

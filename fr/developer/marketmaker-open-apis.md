@@ -1,3 +1,7 @@
+---
+description: "Notre plateforme RFQ exige des signatures de partenaires pour approuver les demandes, suivies d'une procédure de vérification."
+---
+
 # APIs ouvertes pour le Market Maker
 
 ## Spécification
@@ -15,20 +19,20 @@
 #### Demande
 
 | nom          | type   | remarque                                               |
-| ------------ | ------ | ------------------------------------------------------ |
-| H-Request-Id | string | [En-tête]ID de demande, unique                         |
-| H-Api-Key    | string | [En-tête]Clé API                                      |
-| H-Timestamp  | long   | [En-tête]Horodatage valide, par exemple, 1672387200000 |
-| H-Nonce      | string | [En-tête]Chaîne aléatoire                             |
-| Authorization| string | [En-tête]Signature, par exemple : [mm_id]-hmac-sha256 signature |
+| ------------- | ------ | ------------------------------------------------------- |
+| H-Request-Id  | string | [En-tête]ID de demande, unique |
+| H-Api-Key     | string | [En-tête]Clé API |
+| H-Timestamp   | long   | [En-tête]Horodatage valide, par exemple, 1672387200000 |
+| H-Nonce       | string | [En-tête]Chaîne aléatoire |
+| Authorization | string | [En-tête]Signature, par exemple : [mm_id]-hmac-sha256 signature |
 
 #### Réponse
 
 | nom     | type    | remarque             |
-| ------- | ------- | --------------------- |
-| code    | integer | [Corps]Code d'erreur  |
+| ------- | ------- | ------------------ |
+| code    | integer | [Corps]Code d'erreur |
 | message | string  | [Corps]Raison de l'erreur |
-| value   | T       | [Corps]Résultat       |
+| value   | T       | [Corps]Résultat |
 
 ### Génération de la signature
 
@@ -38,7 +42,7 @@ Notre plateforme RFQ nécessite des signatures de partenaires pour approuver les
 
 La chaîne de signature se compose de cinq lignes, chacune représentant un paramètre. Chaque ligne se termine par un point-virgule, y compris la dernière ligne. L'horodatage valide et le nonce de la demande sont pris respectivement des paramètres `H-Timestamp` et `H-Nonce` dans l'en-tête.
 
-```
+```text
 Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 ```
 
@@ -46,7 +50,7 @@ Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
 
 Utilisez la `SecretKey` pour chiffrer `StringToSign` en utilisant `HMAC-SHA256`.
 
-```
+```text
 StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
 Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign ) );
 ```
@@ -55,14 +59,14 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 
 La requête transmet la signature via l'en-tête `HTTP Authorization`. L'`Authorization header` se compose de deux parties : **type d'authentification** et **informations de signature**.
 
-```
+```http
 Authorization: AuthenticationType SignatureInformation
 ```
 
 1. Type d'authentification : `[mm_id]-hmac-sha256`
 2. Informations de signature : `Signature`
 
-```
+```http
 Authorization: [mm_id]-hmac-sha256 Signature
 ```
 
@@ -78,7 +82,7 @@ _Remarque :_
 
 ### Fournir un devis RFQ DNT
 
-```
+```http
 GET rfq/dnt/quote
 ```
 
@@ -86,43 +90,43 @@ GET rfq/dnt/quote
 
 | nom                     | requis   | type   | description                                                       |
 | ----------------------- | -------- | ------ | ----------------------------------------------------------------- |
-| vault                   | vrai     | string | Adresse du coffre                                                  |
-| chainId                 | vrai     | int    | ID de la chaîne                                                   |
-| expiry                  | vrai     | long   | Temps d'expiration en secondes timestamp, par exemple, 1672387200 |
-| lowerBarrier            | vrai     | number | Barrière inférieure                                               |
-| upperBarrier            | vrai     | number | Barrière supérieure                                               |
-| depositAmount           | vrai     | number | Dépôt                                                           |
-| premiumAmount           | vrai     | number | Prime                                                            |
-| protectedFundingAmount  | faux     | number | Intérêt protégé (null lorsque RISQUÉ)                            |
-| deadline                | vrai     | long   | Date limite de l'offre, par exemple, 1672387200                 |
-| takerWallet             | faux     | string | Adresse du portefeuille du preneur                                |
-| anchorPricesDecimal     | vrai     | long   |                                                                   |
-| makerCollateralDecimal  | vrai     | long   |                                                                   |
-| collateralAtRiskDecimal | vrai     | long   |                                                                   |
-| totalCollateralDecimal  | vrai     | long   |                                                                   |
-| underlyingPair          | vrai     | string | Paire sous-jacente, par exemple BTC-USDT                         |
-| trackingSource          | vrai     | string | Les sources de données sont utilisées pour suivre la valeur sous-jacente, par exemple DERIBIT |
-| depositCoin             | vrai     | string | Monnaie / Pièce de la prime payée pour souscrire DNT             |
-| tradingFeeRate          | vrai     | number |                                                                   |
-| settlementFeeRate       | vrai     | number |                                                                   |
-| riskType                | vrai     | string | Type : PROTÉGÉ, RISQUÉ                                           |
+| vault                   | true     | string | Adresse du coffre |
+| chainId                 | true     | int    | ID de la chaîne |
+| expiry                  | true     | long   | Temps d'expiration en secondes timestamp, par exemple, 1672387200 |
+| lowerBarrier            | true     | number | Barrière inférieure |
+| upperBarrier            | true     | number | Barrière supérieure |
+| depositAmount           | true     | number | Dépôt |
+| premiumAmount           | true     | number | Prime |
+| protectedFundingAmount  | false    | number | Intérêt protégé (null lorsque RISKY) |
+| deadline                | true     | long   | Date limite de l'offre, par exemple, 1672387200 |
+| takerWallet             | false    | string | Adresse du portefeuille du preneur |
+| anchorPricesDecimal     | true     | long   |                                                                   |
+| makerCollateralDecimal  | true     | long   |                                                                   |
+| collateralAtRiskDecimal | true     | long   |                                                                   |
+| totalCollateralDecimal  | true     | long   |                                                                   |
+| underlyingPair          | true     | string | Paire sous-jacente, par exemple BTC-USDT |
+| trackingSource          | true     | string | Les sources de données sont utilisées pour suivre la valeur sous-jacente, par exemple DERIBIT |
+| depositCoin             | true     | string | Monnaie / Pièce de la prime payée pour souscrire DNT |
+| tradingFeeRate          | true     | number |                                                                   |
+| settlementFeeRate       | true     | number |                                                                   |
+| riskType                | true     | string | Type : PROTECTED, RISKY |
 
 **Réponse**
 
 | nom                       | type         | description                        |
 | -------------------------- | ------------ | ---------------------------------- |
-| timestamp                  | long         | Horodatage de l'offre              |
+| timestamp                  | long         | Horodatage de l'offre |
 | vault                      | string       |                                    |
 | chainId                    | int          |                                    |
 | expiry                     | long         | Horodatage d'expiration, par exemple, 1672387200 |
-| anchorPrices               | list[string] | 20000000000,30000000000            |
+| anchorPrices               | list[string] | 20000000000,30000000000 |
 | makerCollateral            | string       |                                    |
 | totalCollateral            | string       |                                    |
-| collateralAtRisk           | chaîne       | E18                                |
-| makerBalanceThreshold      | chaîne       |                                    |
-| deadline                   | long         | Horodatage de la date limite de citation |
-| makerWallet                | chaîne       |                                    |
-| signature                  | chaîne       | .                                   |
+| collateralAtRisk           | string       | E18 |
+| makerBalanceThreshold      | string       |                                    |
+| deadline                   | long         | Horodatage de la date limite de cotation |
+| makerWallet                | string       |                                    |
+| signature                  | string       | . |
 
 Note :
 
@@ -133,7 +137,7 @@ Note :
 
 URL de la demande
 
-```
+```http
 rfq/dnt/quote
 ```
 
@@ -155,54 +159,53 @@ Paramètres
     "signature":"dsdkksdsksdk"
 }
 ```
-### Fournir une citation RFQ de tendance haussière/baissière
+### Fournir un devis RFQ Bull/Bear Trend
 
-```
-
+```http
 GET rfq/smart-trend/quote
 ```
 
 **Paramètres**
 
 | nom                    | requis   | type   | description                                                       |
-| ---------------------- | -------- | ------ | ----------------------------------------------------------------- |
-| vault                  | vrai     | string | Adresse du coffre                                                  |
-| chainId                | vrai     | int    | ID de la chaîne                                                   |
-| expiry                 | vrai     | long   | Temps d'expiration en secondes timestamp, par exemple, 1672387200 |
-| direction              | vrai     | string | BAISSIER / HAUSSIER                                              |
-| lowerStrike            | vrai     | number | Barrière inférieure                                              |
-| upperStrike            | vrai     | number | Barrière supérieure                                              |
-| depositAmount          | vrai     | number | Dépôt                                                          |
-| premiumAmount          | vrai     | number | Prime                                                           |
-| protectedFundingAmount | faux     | number | Intérêt protégé (null lorsque RISQUÉ)                           |
-| deadline               | vrai     | long   | Date limite de l'offre, par exemple, 1672387200                |
-| takerWallet            | faux     | string | Adresse du portefeuille du preneur                               |
-| anchorPricesDecimal    | vrai     | long   |                                                                 |
-| makerCollateralDecimal | vrai     | long   |                                                                 |
-| collateralAtRiskDecimal| vrai     | long   |                                                                 |
-| totalCollateralDecimal | vrai     | long   |                                                                 |
-| underlyingPair         | vrai     | string | Paire sous-jacente, par exemple BTC-USDT                        |
-| trackingSource         | vrai     | string | Les sources de données sont utilisées pour suivre la valeur sous-jacente, par exemple DERIBIT |
-| tradingFeeRate         | vrai     | number |                                                                 |
-| settlementFeeRate      | vrai     | number |                                                                 |
-| depositCoin            | vrai     | string | Monnaie / Pièce de la prime payée pour souscrire à Smart Trend  |
-| riskType               | vrai     | string | Type : PROTÉGÉ, RISQUÉ                                          |
+| ----------------------- | -------- | ------ | ----------------------------------------------------------------- |
+| vault                   | true     | string | Adresse du coffre |
+| chainId                 | true     | int    | ID de la chaîne |
+| expiry                  | true     | long   | Temps d'expiration en secondes timestamp, par exemple, 1672387200 |
+| direction               | true     | string | BULLISH / BEARISH |
+| lowerStrike             | true     | number | Barrière inférieure |
+| upperStrike             | true     | number | Barrière supérieure |
+| depositAmount           | true     | number | Dépôt |
+| premiumAmount           | true     | number | Prime |
+| protectedFundingAmount  | false    | number | Intérêt protégé (null lorsque RISKY) |
+| deadline                | true     | long   | Date limite de l'offre, par exemple, 1672387200 |
+| takerWallet             | false    | string | Adresse du portefeuille du preneur |
+| anchorPricesDecimal     | true     | long   |                                                                   |
+| makerCollateralDecimal  | true     | long   |                                                                   |
+| collateralAtRiskDecimal | true     | long   |                                                                   |
+| totalCollateralDecimal  | true     | long   |                                                                   |
+| underlyingPair          | true     | string | Paire sous-jacente, par exemple BTC-USDT |
+| trackingSource          | true     | string | Les sources de données sont utilisées pour suivre la valeur sous-jacente, par exemple DERIBIT |
+| tradingFeeRate          | true     | number |                                                                   |
+| settlementFeeRate       | true     | number |                                                                   |
+| depositCoin             | true     | string | Monnaie / Pièce de la prime payée pour souscrire à Smart Trend |
+| riskType                | true     | string | Type : PROTECTED, RISKY |
 
 **Réponse**
 
 | nom              | type         | description                        |
 | ---------------- | ------------ | ---------------------------------- |
-| timestamp        | long         | Horodatage de l'offre              |
+| timestamp        | long         | Horodatage de l'offre |
 | vault            | string       |                                    |
 | chainId          | int          |                                    |
 | expiry           | long         | Horodatage d'expiration, par exemple, 1672387200 |
-| anchorPrices     | liste[string] | 20000000000,30000000000            |
+| anchorPrices     | list[string] | 20000000000,30000000000 |
 | makerCollateral  | string       |                                    |
 | totalCollateral  | string       |                                    |
-| collateralAtRisk | string       | E18                                |
-| deadline         | long         | Horodatage de la date limite       |
+| collateralAtRisk | string       | E18 |
+| deadline         | long         | Horodatage de la date limite |
 | makerWallet      | string       |                                    |
-| signature        | string       | .                                   |
+| signature        | string       | . |
 
 Note:
 
@@ -215,70 +218,70 @@ Note:
 - $$totalCollateral = depositAmount + makerCollateral$$
 - $$anchorPrices = [lowerStrike, upperStrike]$$
 
-### Fournir un devis RFQ double
+### Fournir un devis RFQ Dual
 
-```
+```http
 GET rfq/dual/quote
 ```
 
 **Paramètres**
 
 | nom                    | requis   | type   | description                                                       |
-| ---------------------- | -------- | ------ | ----------------------------------------------------------------- |
-| vault                  | vrai     | string | Adresse du coffre                                                 |
-| chainId                | vrai     | int    | ID de la chaîne                                                  |
-| expiry                 | vrai     | long   | Temps d'expiration en secondes, par exemple, 1672387200         |
-| strike                 | vrai     | number | Prix d'exercice                                                  |
-| type                   | vrai     | string | CALL ou PUT                                                     |
-| depositAmount          | vrai     | number | Dépôt                                                           |
-| deadline               | vrai     | long   | Date limite du devis, par exemple, 1672387200                   |
-| refDateTime            | vrai     | long   | Temps de la demande actuelle                                     |
-| takerWallet            | faux     | string | Adresse du portefeuille du preneur                               |
-| anchorPriceDecimal     | vrai     | long   |                                                                 |
-| makerCollateralDecimal | vrai     | long   |                                                                 |
-| totalCollateralDecimal | vrai     | long   |                                                                 |
-| underlyingPair         | vrai     | string | Paire sous-jacente, par exemple BTC-USDT                        |
-| trackingSource         | vrai     | string | Les sources de données utilisées pour suivre la valeur sous-jacente, par exemple DERIBIT |
-| depositCoin             | true     | string | Devise / Monnaie du premium payé pour souscrire au Dual             |
+| ----------------------- | -------- | ------ | ----------------------------------------------------------------- |
+| vault                   | true     | string | Adresse du coffre |
+| chainId                 | true     | int    | ID de la chaîne |
+| expiry                  | true     | long   | Temps d'expiration en secondes, par exemple, 1672387200 |
+| strike                  | true     | number | Prix d'exercice |
+| type                    | true     | string | CALL ou PUT |
+| depositAmount           | true     | number | Dépôt |
+| deadline                | true     | long   | Date limite du devis, par exemple, 1672387200 |
+| refDateTime             | true     | long   | Temps de la demande actuelle |
+| takerWallet             | false    | string | Adresse du portefeuille du preneur |
+| anchorPriceDecimal      | true     | long   |                                                                   |
+| makerCollateralDecimal  | true     | long   |                                                                   |
+| totalCollateralDecimal  | true     | long   |                                                                   |
+| underlyingPair          | true     | string | Paire sous-jacente, par exemple BTC-USDT |
+| trackingSource          | true     | string | Les sources de données utilisées pour suivre la valeur sous-jacente, par exemple DERIBIT |
+| depositCoin             | true     | string | Devise / Monnaie du premium payé pour souscrire au Dual |
 | depositCoinTokenAddress | true     | string |                                                                   |
 | depositCoinTokenDecimal | true     | long   |                                                                   |
-| tradingFeeRate          | true     | number | .                                                                  |
+| tradingFeeRate          | true     | number | . |
 
-**Response**
+**Réponse**
 
-| name             | type         | description                        |
+| nom              | type         | description                        |
 | ---------------- | ------------ | ---------------------------------- |
-| timestamp        | long         | Horodatage de la citation          |
+| timestamp        | long         | Horodatage de la cotation |
 | vault            | string       |                                    |
 | chainId          | int          |                                    |
 | expiry           | long         | Horodatage d'expiration, par ex., 1672387200 |
-| anchorPrice      | string       | 20000000000                        |
+| anchorPrice      | string       | 20000000000 |
 | makerCollateral  | string       |                                    |
 | totalCollateral  | string       |                                    |
-| deadline         | long         | Horodatage de la date limite de la citation |
+| deadline         | long         | Horodatage de la date limite de la cotation |
 | makerWallet      | string       |                                    |
-| signature        | string       | .                                   |
+| signature        | string       | . |
 
 ## Annexe
 
 | Code | Message                                                          |
 | ---- | ---------------------------------------------------------------- |
-| 1000 | erreur système.                                                 |
-| 2001 | erreur de signature.                                            |
-| 2002 | erreur de paramètre.                                           |
-| 3001 | Les informations demandées n'existent pas.                     |
-| 3002 | Le montant du dépôt est en dehors de _depositRange_.          |
-| 3003 | La limite maximale des souscriptions est atteinte.             |
+| 1000 | erreur système. |
+| 2001 | erreur de signature. |
+| 2002 | erreur de paramètre. |
+| 3001 | Les informations demandées n'existent pas. |
+| 3002 | Le montant du dépôt est en dehors de _depositRange_. |
+| 3003 | La limite maximale des souscriptions est atteinte. |
 | 3004 | La souscription a échoué en raison d'une trop grande différence dans premiumAmount. |
-| 3005 | La citation a échoué.                                          |
-| 3006 | Service temporairement indisponible.                           |
-| 3007 | Limite de taux d'API dépassée. Essayez de ralentir.           |
-| 3100 | Échec de la création de la commande.                          |
+| 3005 | La cotation a échoué. |
+| 3006 | Service temporairement indisponible. |
+| 3007 | Limite de taux d'API dépassée. Essayez de ralentir. |
+| 3100 | Échec de la création de la commande. |
 
 **Fonctions requises**：
 
 - $$premiumAmount = collateralAtRisk - makerCollateral$$
-- $$depositAmount = totalCollater - makerCollateral$$
+- $$depositAmount = totalCollateral - makerCollateral$$
 - $$bookingQuantity = collateralAtRisk$$
 - $$projectedFundingAmount = projectedFundingAPY * (expDateTime - refDateTime) / 365$$
 - $$Tenor = (expDateTime - refDateTime) / 365$$

@@ -1,3 +1,7 @@
+---
+description: "Nous soutenons le développement d'applications efficaces et réactives en fournissant un accès en temps réel et précis aux données de la blockchain grâce à l'utilisation de The…"
+---
+
 # Sous-graphes
 
 Nous soutenons le développement d'applications efficaces et réactives en fournissant un accès en temps réel et précis aux données de la blockchain grâce à l'utilisation du protocole d'indexation de [The Graph](https://thegraph.com/). Les sous-graphes sont un outil puissant qui nous permet d'indexer les données stockées sur Ethereum et de les interroger via GraphQL.
@@ -30,7 +34,7 @@ Le schéma décrit les entités au sein du sous-graphe et les types de requêtes
 
 En fonction du schéma, vous pouvez commencer à écrire des requêtes GraphQL pour interroger des données à partir du sous-graphe. GraphQL permet des requêtes très spécifiques, demandant uniquement les champs qui vous intéressent. Par exemple, si vous souhaitez interroger des informations détaillées pour chaque transaction, vous pourriez écrire une requête comme celle-ci :
 
-```
+```graphql
 {
   transactions(first: 5) {
     vault
@@ -61,7 +65,7 @@ Envoyez votre demande de requête en utilisant n'importe quel client HTTP qui pr
 
 Un exemple de code utilisant curl est le suivant :
 
-```
+```bash
 curl -X POST -H "Content-Type: application/json" --data '{"query": "{ transactions(first: 5) { id vault totalCollateral minter timestamp } }"}'  https://api.studio.thegraph.com/query/77961/sofa-mainnet/version/latest
 ```
 
@@ -77,3 +81,4 @@ Après l'envoi de votre demande de requête, le service GraphQL renverra la rép
 - **Gérez les Erreurs** : En plus des réponses normales, GraphQL peut également renvoyer des informations d'erreur. Assurez-vous que votre code client peut gérer ces situations de manière élégante.
 
 En suivant les étapes ci-dessus, vous pouvez utiliser efficacement The Graph pour interroger des données sur le protocole SOFA afin de soutenir vos projets de développement. Veuillez consulter le reste de notre documentation pour les développeurs et les ressources liées aux Subgraphs pour plus d'informations.
+
