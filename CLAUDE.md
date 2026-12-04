@@ -1,0 +1,51 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this repo is
+
+Source for the public SOFA documentation at https://docs.sofa.org/ (remote: `sofa-org/sofa-gitbook`). It is a multilingual [HonKit](https://github.com/honkit/honkit) book (the maintained fork of legacy GitBook): Markdown content plus `book.json`. There is no application code.
+
+It also carries machine-readable contract address lists in `static/*.json`, which are data with external readers, not docs.
+
+## Commands
+
+```bash
+npm install
+npm run check    # validate static/*.json (scripts/check-data.mjs)
+npm run serve    # preview at http://localhost:4000
+npm run build    # honkit build into _book/ (gitignored), then scripts/postbuild.mjs
+```
+
+There are no tests or linter. Validation means `npm run check` plus a clean `npm run build`.
+
+## Structure
+
+- `LANGS.md` lists the languages; each language folder (`en/`, `zh/`, `zh-tw/`, `ko/`, `ja/`, `ru/`, `fr/`, `de/`, `ar/`) is a complete book with its own `SUMMARY.md` and `README.md` (landing page) and the same file layout.
+- **`en/` is the source of truth.** Write changes there first. `zh/` is kept in step by hand; the other languages are translations that can lag, so say which languages a change covers.
+- `SUMMARY.md` is the only navigation source for a language. A page not linked there is not in the sidebar; when adding, renaming, or moving a page, update that language's `SUMMARY.md` in the same change.
+- Each section is a folder whose `README.md` is the section page, with sub-pages as sibling `.md` files.
+- All images live in the single root `static/` folder, referenced as `../static/x.png` from a language root page and `../../static/x.png` from a section page. Many filenames are opaque hashes from an earlier export; keep them.
+- Formulas use `$$…$$` and are rendered by the `katex` plugin.
+- The root `README.md` is the GitHub readme only. `.bookignore` keeps it, `CLAUDE.md`, `package.json`, `scripts/` and `.github/` out of the published site; its entries are root-anchored (`/README.md`) because an unanchored `README.md` would also drop every language's landing page.
+
+## Publishing
+
+- `.github/workflows/deploy.yml` runs on every push to `main`: check, build, then replace the whole `gh-pages` branch with `_book/`. `gh-pages` is build output; never edit it by hand.
+- `.github/workflows/ci.yml` runs check and build on pull requests.
+- `scripts/postbuild.mjs` writes `CNAME` and redirect stubs so old URLs keep working: root-level English paths (`/tokenomics/` → `/en/tokenomics/`), removed languages (`/la/…`), and the pre-2025 paths in `scripts/legacy-redirects.txt`. When a page is renamed or removed, add a line there.
+
+## `static/*.json`: contract address data
+
+DefiLlama adapters fetch these from `raw.githubusercontent.com/sofa-org/sofa-gitbook/main/static/…`, so a push to `main` is live immediately. Keep paths, key names and nesting stable, and only add or change addresses the user supplies.
+
+- `vaults.json` (TVL adapter): per chain, `vaults`, `aVaults`, and on Ethereum `crvtokens`, `crvUSDVaults`, `dualVaults`. `crvtokens` pairs index-by-index with `crvUSDVaults`, so repeated entries there are intended.
+- `contracts_tokens_for_defillama_fees.json` (fees adapter) and `contracts_tokens_for_defillama_premium.json` (options adapter): a top-level `tokens` map (chain → symbol → token address) plus chain → product → collateral token → address list. The two files use different product names (`smt`/`earn_smt`/`automator*` vs `smarttrend`/`lev_earn`/`lev_dnt`).
+- `contracts_for_defillama_fees.json`, `contracts_for_defillama_premium.json`, `staking.json`: older variants; no reader was found in the three DefiLlama adapters checked on 2026-12-04.
+
+`developer/contracts.md` lists the same contracts for readers, grouped by chain. The same address can be a different contract on another chain, so compare per chain.
+
+## Content rules
+
+- Airdrop rules in `tokenomics/README.md` describe what the airdrop job currently does. The sell retention section deliberately has no rule history table.
+- Fee descriptions are per product type (`technical-design/fees.md`); do not state a single fee rate as universal.
