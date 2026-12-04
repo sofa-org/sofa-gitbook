@@ -6,7 +6,7 @@
         <title>Vault Classification · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="HonKit 6.1.4">
+        <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
         
@@ -293,6 +293,19 @@
             
                     
                     Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    Dual Currency
             
                 </a>
             
@@ -591,6 +604,99 @@
 <p>Said in another way, the Shark Fin product <strong>adopts a more conservative view on market volatility by sacrificing more upside on a large market move, in return for more aggressive profits within the lower price boundaries</strong>.</p>
 <p>As example, let's say an user is bullish on BTC, but holds a high conviction that it will not breach a certain upper bound at some strong technical resistance level.  In such a scenario, the user can choose to buy a Bullish Shark Fin product with a payoff profile as per the diagram below.  At product settlement, the user will receive a return ranging from (A) to (A+B) depending on where spot BTC is; however, unlike in Trend products, note that the return <em>drops</em> to (A+C) upon a breach of the upper price barrier, offering a trade-off in exchange for more aggressive profits in the preceding range.</p>
 <p><img src="../../static/LaiabPyJAokoogxs2luuq7hsslb.png" alt=""></img></p>
+<h2 id="vault-contract-reference">Vault Contract Reference</h2>
+<p>The table below maps the vault contracts in the <a href="https://github.com/sofa-org/sofa-protocol" target="_blank">sofa-protocol</a> repository to the products they serve.  Deployed addresses are listed under <a href="../developer/contracts.html">Deployment Contracts</a>.</p>
+<table>
+<thead>
+<tr>
+<th><strong>Contract</strong></th>
+<th><strong>Product</strong></th>
+<th><strong>Deposit Token</strong></th>
+<th><strong>Where the Deposit Sits</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SmartTrendVault</code>, <code>DNTVault</code></td>
+<td>Surge (Trend, Rangebound)</td>
+<td>USDT, $RCH and other plain tokens</td>
+<td>Held in the vault</td>
+</tr>
+<tr>
+<td><code>AAVESmartTrendVault</code>, <code>AAVEDNTVault</code></td>
+<td>Earn (Trend, Rangebound)</td>
+<td>USDT, USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHSmartTrendVault</code>, <code>StETHDNTVault</code></td>
+<td>Earn (Trend, Rangebound)</td>
+<td>stETH</td>
+<td>Held as stETH</td>
+</tr>
+<tr>
+<td><code>RCHSmartTrendVault</code>, <code>RCHDNTVault</code></td>
+<td>SOFA Earn (Trend, Rangebound)</td>
+<td>$RCH</td>
+<td>$RCH staking</td>
+</tr>
+<tr>
+<td><code>CrvUSDSmartTrendVault</code></td>
+<td>Earn (Trend)</td>
+<td>crvUSD</td>
+<td>Curve savings (scrvUSD)</td>
+</tr>
+<tr>
+<td><code>SUSDaSmartTrendVault</code></td>
+<td>Earn (Trend)</td>
+<td>sUSDa</td>
+<td>Held as sUSDa</td>
+</tr>
+<tr>
+<td><code>LeverageSmartTrendVault</code>, <code>LeverageDNTVault</code></td>
+<td>Leverage Earn (Trend, Rangebound)</td>
+<td>USDT, USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHLeverageSmartTrendVault</code>, <code>StETHLeverageDNTVault</code></td>
+<td>Leverage Earn (Trend, Rangebound)</td>
+<td>stETH</td>
+<td>Held as stETH</td>
+</tr>
+<tr>
+<td><code>RebaseSmartTrendVault</code></td>
+<td>Earn (Trend) for rebasing tokens</td>
+<td>rtCIC and similar</td>
+<td>Held as the rebasing token</td>
+</tr>
+<tr>
+<td><code>DualVault</code></td>
+<td>Dual Currency</td>
+<td>CRV</td>
+<td>Held in the vault</td>
+</tr>
+<tr>
+<td><code>AAVEDualVault</code>, <code>CrvUSDDualVault</code>, <code>RCHDualVault</code></td>
+<td>Dual Currency</td>
+<td>USDT, crvUSD, $RCH</td>
+<td>Aave, Curve savings, $RCH staking</td>
+</tr>
+<tr>
+<td><code>SimpleSmartTrendVault</code>, <code>RebaseSmartTrendVault</code> (Automator versions)</td>
+<td>Trend vaults that Automators trade through</td>
+<td>scrvUSD, aUSDT, aUSDC</td>
+<td>Held as the yield-bearing token</td>
+</tr>
+<tr>
+<td><code>Automator</code>, <code>CrvUSDAutomator</code>, <code>AutomatorFactory</code> and its base contracts</td>
+<td>Automator</td>
+<td>USDT, USDC, crvUSD, $RCH, stETH</td>
+<td>Aave, Curve savings, $RCH staking or stETH, depending on the Automator</td>
+</tr>
+</tbody>
+</table>
+<p>Trend vaults use the <code>SmartBull</code> and <code>SmartBear</code> strategies, and Rangebound vaults use the <code>DNT</code> strategy.</p>
 
                                 
                                 </section>
@@ -634,7 +740,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Vault Classification","level":"1.6.1","depth":2,"next":{"title":"Defining Your Risk Preference","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"Technical Design","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"Vault Classification","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"Defining Your Risk Preference","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"Oracle Construction","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"On-Chain Settlement Considerations","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"Protocol Fees","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"en","gitbook":"*"},"file":{"path":"technical-design/vault-classification.md","mtime":"2025-10-28T02:07:37.290Z","type":"markdown"},"gitbook":{"version":"6.1.4","time":"2025-10-28T02:07:41.907Z"},"basePath":"..","book":{"language":"en"}});
+            gitbook.page.hasChanged({"page":{"title":"Vault Classification","level":"1.6.1","depth":2,"next":{"title":"Defining Your Risk Preference","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"Technical Design","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"Vault Classification","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"Defining Your Risk Preference","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"Oracle Construction","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"On-Chain Settlement Considerations","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"Protocol Fees","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"Dual Currency","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"en","gitbook":"*"},"file":{"path":"technical-design/vault-classification.md","mtime":"2026-12-04T08:34:12.602Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:34:24.750Z"},"basePath":"..","book":{"language":"en"}});
         });
     </script>
 </div>

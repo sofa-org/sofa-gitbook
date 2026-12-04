@@ -6,7 +6,7 @@
         <title>保险库分类 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="HonKit 6.1.4">
+        <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
         
@@ -293,6 +293,19 @@
             
                     
                     自动化器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    双币投资
             
                 </a>
             
@@ -592,6 +605,99 @@
 <p>换句话说，鲨鱼鳍产品<strong>通过牺牲大幅市场波动的更多上行空间，来换取在较低价格区间内更为激进的利润，从而采取更保守的市场波动性观点</strong>。</p>
 <p>例如，假设某用户看涨BTC，但坚信其不会突破某个强技术阻力位的上限。在这种情况下，用户可以选择购买一个看涨鲨鱼鳍产品，其收益曲线如下面的图表所示。在产品结算时，用户将根据现货BTC的位置获得从(A)到(A+B)的回报；然而，与趋势产品不同的是，注意到在突破上限价格障碍后，回报会<em>下降</em>到(A+C)，这提供了一种在先前区间内获得更激进利润的权衡。</p>
 <p><img src="../../static/LaiabPyJAokoogxs2luuq7hsslb.png" alt=""></img></p>
+<h2 id="金库合约对照表">金库合约对照表</h2>
+<p>下表列出 <a href="https://github.com/sofa-org/sofa-protocol" target="_blank">sofa-protocol</a> 仓库中的金库合约与对应产品。已部署地址见<a href="../developer/contracts.html">部署合约</a>。</p>
+<table>
+<thead>
+<tr>
+<th><strong>合约</strong></th>
+<th><strong>产品</strong></th>
+<th><strong>存入代币</strong></th>
+<th><strong>存款存放位置</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SmartTrendVault</code>、<code>DNTVault</code></td>
+<td>Surge（趋势、区间）</td>
+<td>USDT、$RCH 等普通代币</td>
+<td>留在金库中</td>
+</tr>
+<tr>
+<td><code>AAVESmartTrendVault</code>、<code>AAVEDNTVault</code></td>
+<td>Earn（趋势、区间）</td>
+<td>USDT、USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHSmartTrendVault</code>、<code>StETHDNTVault</code></td>
+<td>Earn（趋势、区间）</td>
+<td>stETH</td>
+<td>以 stETH 持有</td>
+</tr>
+<tr>
+<td><code>RCHSmartTrendVault</code>、<code>RCHDNTVault</code></td>
+<td>SOFA Earn（趋势、区间）</td>
+<td>$RCH</td>
+<td>$RCH 质押</td>
+</tr>
+<tr>
+<td><code>CrvUSDSmartTrendVault</code></td>
+<td>Earn（趋势）</td>
+<td>crvUSD</td>
+<td>Curve 储蓄（scrvUSD）</td>
+</tr>
+<tr>
+<td><code>SUSDaSmartTrendVault</code></td>
+<td>Earn（趋势）</td>
+<td>sUSDa</td>
+<td>以 sUSDa 持有</td>
+</tr>
+<tr>
+<td><code>LeverageSmartTrendVault</code>、<code>LeverageDNTVault</code></td>
+<td>Leverage Earn（趋势、区间）</td>
+<td>USDT、USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHLeverageSmartTrendVault</code>、<code>StETHLeverageDNTVault</code></td>
+<td>Leverage Earn（趋势、区间）</td>
+<td>stETH</td>
+<td>以 stETH 持有</td>
+</tr>
+<tr>
+<td><code>RebaseSmartTrendVault</code></td>
+<td>面向 rebase 代币的 Earn（趋势）</td>
+<td>rtCIC 等</td>
+<td>以该 rebase 代币持有</td>
+</tr>
+<tr>
+<td><code>DualVault</code></td>
+<td>双币投资</td>
+<td>CRV</td>
+<td>留在金库中</td>
+</tr>
+<tr>
+<td><code>AAVEDualVault</code>、<code>CrvUSDDualVault</code>、<code>RCHDualVault</code></td>
+<td>双币投资</td>
+<td>USDT、crvUSD、$RCH</td>
+<td>Aave、Curve 储蓄、$RCH 质押</td>
+</tr>
+<tr>
+<td><code>SimpleSmartTrendVault</code>、<code>RebaseSmartTrendVault</code>（Automator 版本）</td>
+<td>供 Automator 交易使用的趋势金库</td>
+<td>scrvUSD、aUSDT、aUSDC</td>
+<td>以生息代币持有</td>
+</tr>
+<tr>
+<td><code>Automator</code>、<code>CrvUSDAutomator</code>、<code>AutomatorFactory</code> 及其基础合约</td>
+<td>Automator</td>
+<td>USDT、USDC、crvUSD、$RCH、stETH</td>
+<td>视 Automator 而定：Aave、Curve 储蓄、$RCH 质押或 stETH</td>
+</tr>
+</tbody>
+</table>
+<p>趋势金库使用 <code>SmartBull</code> 和 <code>SmartBear</code> 策略，区间金库使用 <code>DNT</code> 策略。</p>
 
                                 
                                 </section>
@@ -635,7 +741,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"保险库分类","level":"1.6.1","depth":2,"next":{"title":"定义您的风险偏好","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"技术设计","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"保险库分类","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"定义您的风险偏好","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"预言机构建","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"链上结算考虑","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"协议费用","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"自动化器","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*"},"file":{"path":"technical-design/vault-classification.md","mtime":"2025-10-28T02:07:37.341Z","type":"markdown"},"gitbook":{"version":"6.1.4","time":"2025-10-28T02:07:41.907Z"},"basePath":"..","book":{"language":"zh"}});
+            gitbook.page.hasChanged({"page":{"title":"保险库分类","level":"1.6.1","depth":2,"next":{"title":"定义您的风险偏好","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"技术设计","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"保险库分类","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"定义您的风险偏好","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"预言机构建","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"链上结算考虑","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"协议费用","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"自动化器","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"双币投资","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*"},"file":{"path":"technical-design/vault-classification.md","mtime":"2026-12-04T08:34:12.697Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:34:24.750Z"},"basePath":"..","book":{"language":"zh"}});
         });
     </script>
 </div>

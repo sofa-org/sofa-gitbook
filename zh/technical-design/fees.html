@@ -6,7 +6,7 @@
         <title>协议费用 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="HonKit 6.1.4">
+        <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
         
@@ -300,6 +300,19 @@
             
         </li>
     
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    双币投资
+            
+                </a>
+            
+
+            
+        </li>
+    
 
             </ul>
             
@@ -567,10 +580,53 @@
 <p>在 SOFA，我们致力于创建一个公平透明的金融生态系统，让用户能够以民主的方式从做市商那里购买各种结构化产品，价格透明且公平。此外，<strong>作为一个完全去中心化的项目，我们希望确保任何协议收益主要与我们的基础用户共享</strong>，确保完全的激励一致性，而不是向特殊利益群体提供特权支付。因此，我们设计了一系列费用结构，<strong>采用“公平启动”的代币经济学，以确保适当的价值积累并支持平台的长期寿命</strong>。在 SOFA 内不会有风险投资的短期获利或退出流动性抛售。</p>
 <h2 id="协议费用">协议费用</h2>
 <blockquote>
-<p>💰 SOFA 将收取用户期权溢价的 15% 作为基础交易费。此外，如果用户获得“赢得”支付，将对总的毛收益支付收取额外的 5% 结算费。</p>
+<p>💰 对于 Earn 和 Surge 产品，SOFA 将收取用户期权溢价的 15% 作为基础交易费。此外，如果用户获得“赢得”支付，将对总的毛收益支付收取额外的 5% 结算费。</p>
 </blockquote>
+<p>费用因产品类型而异。交易费率和结算费率是存储在链上的协议参数：每个金库都从它指向的费用收集合约读取费率，因此可以调用金库 <code>feeCollector</code> 上的 <code>tradingFeeRate()</code> 和 <code>settlementFeeRate()</code> 查询当前值。不同金库组的费率可能不同。</p>
+<table>
+<thead>
+<tr>
+<th><strong>产品</strong></th>
+<th><strong>开仓时收取</strong></th>
+<th><strong>结算时收取</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Surge</td>
+<td>交易费率 × 用户的购买金额（即期权溢价）</td>
+<td>结算费率 × 用户的毛收益</td>
+</tr>
+<tr>
+<td>Earn</td>
+<td>交易费率 × 由存款出资的期权溢价（承担风险的金额，扣除做市商抵押品）</td>
+<td>结算费率 × 期权收益；受保护的本金及其基础收益不收费</td>
+</tr>
+<tr>
+<td>Leverage Earn</td>
+<td>点差费：本金 × 杠杆倍数 × 点差费率 × 距到期时间。该费用从用户预付的借款成本中扣除，借款成本的其余部分用作期权溢价。不收交易费</td>
+<td>无</td>
+</tr>
+<tr>
+<td>双币（CRV）</td>
+<td>无</td>
+<td>交易费率 × 该头寸的溢价比例 × 实际收到的金额，以实际支付的代币计</td>
+</tr>
+<tr>
+<td>双币（USDT、crvUSD、RCH）</td>
+<td>无</td>
+<td>不从用户收益中扣除。锁定存款产生的收益（Aave、Curve 储蓄或 $RCH 质押）作为协议费用收取</td>
+</tr>
+<tr>
+<td>Automator</td>
+<td>无</td>
+<td>交易费率 × 每个已结算头寸的利润，另加 Optivisor 自设的费用（见 <a href="automator.html">Automator</a>）</td>
+</tr>
+</tbody>
+</table>
+<p>供 Automator 交易使用的金库本身不收取交易费和结算费，改为适用上面的 Automator 层面费用。</p>
 <h2 id="费用计算">费用计算</h2>
-<p>为确保完全透明，请参阅以下示例，了解我们协议中费用和收益的计算方式。</p>
+<p>为确保完全透明，请参阅以下示例，了解 Earn 产品的费用和收益计算方式。</p>
 <p><strong>定义：</strong></p>
 <p><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>P</mi><mi>r</mi><mi>e</mi><mi>m</mi><mi>i</mi><mi>u</mi><mi>m</mi><mo>=</mo><mi>N</mi><mi>o</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi><mi>a</mi><msub><mi>l</mi><mrow><mi>D</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi></mrow></msub><mo>∗</mo><mo>(</mo><mn>1</mn><mo>+</mo><mi>A</mi><mi>A</mi><mi>V</mi><msub><mi>E</mi><mrow><mn>1</mn><mi>M</mi><mi>o</mi><mi>n</mi><mi>t</mi><mi>h</mi><mi>A</mi><mi>v</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>g</mi><mi>e</mi></mrow></msub><mo>−</mo><mi>B</mi><mi>a</mi><mi>s</mi><mi>e</mi><mi>Y</mi><mi>i</mi><mi>e</mi><mi>l</mi><mi>d</mi><msup><mo>)</mo><mrow><mi>F</mi><mi>u</mi><mi>l</mi><mi>l</mi><mi>D</mi><mi>a</mi><mi>y</mi><mi>s</mi><mi mathvariant="normal">/</mi><mn>3</mn><mn>6</mn><mn>5</mn></mrow></msup><mo>−</mo><mi>N</mi><mi>o</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi><mi>a</mi><msub><mi>l</mi><mrow><mi>D</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">Premium = Notional_{Deposit} * (1 + AAVE_{1MonthAverage} - BaseYield)^{Full Days/365} - Notional_{Deposit}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.8879999999999999em;"></span><span class="strut bottom" style="height:1.174108em;vertical-align:-0.286108em;"></span><span class="base textstyle uncramped"><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit">m</span><span class="mord mathit">i</span><span class="mord mathit">u</span><span class="mord mathit">m</span><span class="mrel">=</span><span class="mord mathit" style="margin-right:0.10903em;">N</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">i</span><span class="mord mathit">o</span><span class="mord mathit">n</span><span class="mord mathit">a</span><span class="mord"><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="msupsub"><span class="vlist"><span style="top:0.15em;margin-right:0.05em;margin-left:-0.01968em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle cramped mtight"><span class="mord scriptstyle cramped mtight"><span class="mord mathit mtight" style="margin-right:0.02778em;">D</span><span class="mord mathit mtight">e</span><span class="mord mathit mtight">p</span><span class="mord mathit mtight">o</span><span class="mord mathit mtight">s</span><span class="mord mathit mtight">i</span><span class="mord mathit mtight">t</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span><span class="mbin">∗</span><span class="mopen">(</span><span class="mord mathrm">1</span><span class="mbin">+</span><span class="mord mathit">A</span><span class="mord mathit">A</span><span class="mord mathit" style="margin-right:0.22222em;">V</span><span class="mord"><span class="mord mathit" style="margin-right:0.05764em;">E</span><span class="msupsub"><span class="vlist"><span style="top:0.15em;margin-right:0.05em;margin-left:-0.05764em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle cramped mtight"><span class="mord scriptstyle cramped mtight"><span class="mord mathrm mtight">1</span><span class="mord mathit mtight" style="margin-right:0.10903em;">M</span><span class="mord mathit mtight">o</span><span class="mord mathit mtight">n</span><span class="mord mathit mtight">t</span><span class="mord mathit mtight">h</span><span class="mord mathit mtight">A</span><span class="mord mathit mtight" style="margin-right:0.03588em;">v</span><span class="mord mathit mtight">e</span><span class="mord mathit mtight" style="margin-right:0.02778em;">r</span><span class="mord mathit mtight">a</span><span class="mord mathit mtight" style="margin-right:0.03588em;">g</span><span class="mord mathit mtight">e</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.05017em;">B</span><span class="mord mathit">a</span><span class="mord mathit">s</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.22222em;">Y</span><span class="mord mathit">i</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">d</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist"><span style="top:-0.363em;margin-right:0.05em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle uncramped mtight"><span class="mord scriptstyle uncramped mtight"><span class="mord mathit mtight" style="margin-right:0.13889em;">F</span><span class="mord mathit mtight">u</span><span class="mord mathit mtight" style="margin-right:0.01968em;">l</span><span class="mord mathit mtight" style="margin-right:0.01968em;">l</span><span class="mord mathit mtight" style="margin-right:0.02778em;">D</span><span class="mord mathit mtight">a</span><span class="mord mathit mtight" style="margin-right:0.03588em;">y</span><span class="mord mathit mtight">s</span><span class="mord mathrm mtight">/</span><span class="mord mathrm mtight">3</span><span class="mord mathrm mtight">6</span><span class="mord mathrm mtight">5</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.10903em;">N</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">i</span><span class="mord mathit">o</span><span class="mord mathit">n</span><span class="mord mathit">a</span><span class="mord"><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="msupsub"><span class="vlist"><span style="top:0.15em;margin-right:0.05em;margin-left:-0.01968em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle cramped mtight"><span class="mord scriptstyle cramped mtight"><span class="mord mathit mtight" style="margin-right:0.02778em;">D</span><span class="mord mathit mtight">e</span><span class="mord mathit mtight">p</span><span class="mord mathit mtight">o</span><span class="mord mathit mtight">s</span><span class="mord mathit mtight">i</span><span class="mord mathit mtight">t</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span></span></span></span></p>
 <p><em>MM's Collateral = 做市商的保险库锁定抵押品</em></p>
@@ -640,7 +696,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"协议费用","level":"1.6.5","depth":2,"next":{"title":"自动化器","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"previous":{"title":"链上结算考虑","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*"},"file":{"path":"technical-design/fees.md","mtime":"2025-10-28T02:07:37.340Z","type":"markdown"},"gitbook":{"version":"6.1.4","time":"2025-10-28T02:07:41.907Z"},"basePath":"..","book":{"language":"zh"}});
+            gitbook.page.hasChanged({"page":{"title":"协议费用","level":"1.6.5","depth":2,"next":{"title":"自动化器","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"previous":{"title":"链上结算考虑","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold"],"styles":{"website":"styles/website.css","ebook":"styles/ebook.css","pdf":"styles/pdf.css","mobi":"styles/mobi.css","epub":"styles/epub.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh","gitbook":"*"},"file":{"path":"technical-design/fees.md","mtime":"2026-12-04T08:34:12.697Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T08:34:24.750Z"},"basePath":"..","book":{"language":"zh"}});
         });
     </script>
 </div>
