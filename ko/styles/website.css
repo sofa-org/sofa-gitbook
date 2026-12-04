@@ -1,0 +1,355 @@
+/*
+ * SOFA documentation theme, layered on the default HonKit theme.
+ * Colours follow the sofa.org dApp: black text, green accent.
+ * The reader's Sepia and Night themes (font settings menu) keep the theme's own colours.
+ */
+
+.book {
+    --sofa-text: #1f2328;
+    --sofa-muted: #59636e;
+    --sofa-accent: #44c476;
+    --sofa-link: #15803d;
+    --sofa-link-hover: #0f5f2d;
+    --sofa-border: rgba(0, 0, 0, 0.12);
+    --sofa-surface: #f6f8fa;
+}
+
+.book.color-theme-1 {
+    --sofa-text: inherit;
+    --sofa-muted: inherit;
+    --sofa-link: #8a5a00;
+    --sofa-link-hover: #5f3e00;
+    --sofa-border: rgba(0, 0, 0, 0.15);
+    --sofa-surface: rgba(0, 0, 0, 0.04);
+}
+
+.book.color-theme-2 {
+    --sofa-text: inherit;
+    --sofa-muted: inherit;
+    --sofa-link: #6fdc9b;
+    --sofa-link-hover: #a5ecc1;
+    --sofa-border: rgba(255, 255, 255, 0.18);
+    --sofa-surface: rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- Text ---------- */
+
+.book.font-family-1,
+.book-summary,
+.book-langs-index {
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
+        "Microsoft YaHei", "Noto Sans CJK SC", "Apple SD Gothic Neo", "Noto Sans Arabic", Helvetica, Arial,
+        sans-serif;
+}
+
+.page-inner {
+    max-width: 780px;
+    padding: 24px 20px 64px;
+}
+
+.markdown-section {
+    color: var(--sofa-text);
+    line-height: 1.75;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+.markdown-section p,
+.markdown-section ul,
+.markdown-section ol,
+.markdown-section blockquote,
+.markdown-section table,
+.markdown-section pre {
+    margin: 0 0 1.15em;
+}
+
+.markdown-section li + li {
+    margin-top: 0.3em;
+}
+
+.markdown-section strong {
+    font-weight: 600;
+}
+
+html[lang="ar"] .markdown-section {
+    direction: rtl;
+    text-align: right;
+}
+
+html[lang="ar"] .markdown-section pre,
+html[lang="ar"] .markdown-section code,
+html[lang="ar"] .markdown-section table {
+    direction: ltr;
+    text-align: left;
+}
+
+/* ---------- Headings ---------- */
+
+.markdown-section h1,
+.markdown-section h2,
+.markdown-section h3,
+.markdown-section h4,
+.markdown-section h5,
+.markdown-section h6 {
+    color: var(--sofa-text);
+    font-weight: 650;
+    line-height: 1.3;
+    margin: 1.8em 0 0.6em;
+}
+
+.markdown-section h1 {
+    font-size: 2em;
+    margin-top: 0;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid var(--sofa-border);
+}
+
+.markdown-section h2 {
+    font-size: 1.5em;
+    padding-bottom: 0.25em;
+    border-bottom: 1px solid var(--sofa-border);
+}
+
+.markdown-section h3 {
+    font-size: 1.2em;
+}
+
+.markdown-section h4,
+.markdown-section h5,
+.markdown-section h6 {
+    font-size: 1em;
+}
+
+/* ---------- Links ---------- */
+
+.markdown-section a {
+    color: var(--sofa-link);
+    text-decoration: underline;
+    text-decoration-color: rgba(21, 128, 61, 0.35);
+    text-underline-offset: 0.18em;
+}
+
+.markdown-section a:hover {
+    color: var(--sofa-link-hover);
+    text-decoration-color: currentColor;
+}
+
+/* ---------- Callouts (blockquotes hold the key formulas and notes) ---------- */
+
+.markdown-section blockquote {
+    padding: 0.75em 1em;
+    color: var(--sofa-text);
+    background: var(--sofa-surface);
+    border-left: 4px solid var(--sofa-accent);
+    border-radius: 0 6px 6px 0;
+}
+
+.markdown-section blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+/* ---------- Images ---------- */
+
+.markdown-section img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1.5em auto;
+    border-radius: 6px;
+}
+
+/* ---------- Tables ---------- */
+
+.markdown-section table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.92em;
+    line-height: 1.5;
+    -webkit-overflow-scrolling: touch;
+}
+
+.markdown-section table th,
+.markdown-section table td {
+    padding: 8px 12px;
+    border: 1px solid var(--sofa-border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.markdown-section table th {
+    font-weight: 600;
+    background: var(--sofa-surface);
+    white-space: nowrap;
+}
+
+.markdown-section table tr:nth-child(2n) {
+    background: transparent;
+}
+
+.markdown-section table tbody tr:nth-child(2n) td {
+    background: var(--sofa-surface);
+}
+
+/* ---------- Code ---------- */
+
+.markdown-section code,
+.markdown-section pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+.markdown-section code {
+    padding: 0.15em 0.35em;
+    font-size: 0.88em;
+    background: var(--sofa-surface);
+    border-radius: 4px;
+}
+
+.markdown-section pre {
+    padding: 14px 16px;
+    font-size: 0.88em;
+    line-height: 1.55;
+    background: var(--sofa-surface);
+    border: 1px solid var(--sofa-border);
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+.markdown-section pre code {
+    padding: 0;
+    font-size: inherit;
+    background: none;
+}
+
+/* ---------- Formulas ---------- */
+
+.markdown-section .katex-display {
+    margin: 1.2em 0;
+    padding: 4px 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+/* ---------- Sidebar ---------- */
+
+.book-summary ul.summary li a,
+.book-summary ul.summary li span {
+    padding: 8px 15px;
+    line-height: 1.4;
+}
+
+.book-summary ul.summary li.active > a {
+    color: var(--sofa-link);
+    font-weight: 600;
+}
+
+.book-summary ul.summary li a:hover {
+    color: var(--sofa-link);
+}
+
+/* Hide the "Published with HonKit" entry and the divider above it. */
+.book-summary ul.summary li a.gitbook-link,
+.book-summary ul.summary li.divider:nth-last-child(2) {
+    display: none;
+}
+
+/* ---------- Language chooser (site root) ---------- */
+
+.book-langs-index {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 32px 16px;
+    box-sizing: border-box;
+    color: #1f2328;
+    background: #f6f8fa;
+}
+
+.book-langs-index .inner {
+    width: 100%;
+    max-width: 560px;
+    padding: 32px;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
+}
+
+.book-langs-index .inner h3 {
+    margin: 0 0 20px;
+    font-size: 1.25em;
+    font-weight: 650;
+    text-align: center;
+}
+
+.book-langs-index .inner h3::before {
+    content: "SOFA.org Documentation";
+    display: block;
+    margin-bottom: 6px;
+    font-size: 1.3em;
+}
+
+.book-langs-index .inner .languages {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    list-style: none;
+}
+
+.book-langs-index .inner .languages::before,
+.book-langs-index .inner .languages::after {
+    display: none;
+}
+
+.book-langs-index .inner .languages li {
+    float: none;
+    width: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.book-langs-index .inner .languages li a {
+    display: block;
+    padding: 12px 14px;
+    color: #1f2328;
+    font-size: 1em;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+}
+
+.book-langs-index .inner .languages li a:hover {
+    color: #15803d;
+    border-color: #44c476;
+    background: #f1fbf5;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 600px) {
+    .page-inner {
+        padding: 16px 14px 48px;
+    }
+
+    .markdown-section h1 {
+        font-size: 1.6em;
+    }
+
+    .markdown-section h2 {
+        font-size: 1.3em;
+    }
+
+    .markdown-section table th {
+        white-space: normal;
+    }
+
+    .book-langs-index .inner {
+        padding: 24px 18px;
+    }
+}
