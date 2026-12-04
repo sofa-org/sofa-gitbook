@@ -56,3 +56,25 @@ Rangebound 产品是一种基于价格边界的结构化产品。**如果在到�
 例如，假设某用户看涨BTC，但坚信其不会突破某个强技术阻力位的上限。在这种情况下，用户可以选择购买一个看涨鲨鱼鳍产品，其收益曲线如下面的图表所示。在产品结算时，用户将根据现货BTC的位置获得从(A)到(A+B)的回报；然而，与趋势产品不同的是，注意到在突破上限价格障碍后，回报会_下降_到(A+C)，这提供了一种在先前区间内获得更激进利润的权衡。
 
 ![](../../static/LaiabPyJAokoogxs2luuq7hsslb.png)
+
+## 金库合约对照表
+
+下表列出 [sofa-protocol](https://github.com/sofa-org/sofa-protocol) 仓库中的金库合约与对应产品。已部署地址见[部署合约](../developer/contracts.md)。
+
+| **合约** | **产品** | **存入代币** | **存款存放位置** |
+| -------- | -------- | ------------ | ---------------- |
+| `SmartTrendVault`、`DNTVault` | Surge（趋势、区间） | USDT、$RCH 等普通代币 | 留在金库中 |
+| `AAVESmartTrendVault`、`AAVEDNTVault` | Earn（趋势、区间） | USDT、USDC | Aave |
+| `StETHSmartTrendVault`、`StETHDNTVault` | Earn（趋势、区间） | stETH | 以 stETH 持有 |
+| `RCHSmartTrendVault`、`RCHDNTVault` | SOFA Earn（趋势、区间） | $RCH | $RCH 质押 |
+| `CrvUSDSmartTrendVault` | Earn（趋势） | crvUSD | Curve 储蓄（scrvUSD） |
+| `SUSDaSmartTrendVault` | Earn（趋势） | sUSDa | 以 sUSDa 持有 |
+| `LeverageSmartTrendVault`、`LeverageDNTVault` | Leverage Earn（趋势、区间） | USDT、USDC | Aave |
+| `StETHLeverageSmartTrendVault`、`StETHLeverageDNTVault` | Leverage Earn（趋势、区间） | stETH | 以 stETH 持有 |
+| `RebaseSmartTrendVault` | 面向 rebase 代币的 Earn（趋势） | rtCIC 等 | 以该 rebase 代币持有 |
+| `DualVault` | 双币投资 | CRV | 留在金库中 |
+| `AAVEDualVault`、`CrvUSDDualVault`、`RCHDualVault` | 双币投资 | USDT、crvUSD、$RCH | Aave、Curve 储蓄、$RCH 质押 |
+| `SimpleSmartTrendVault`、`RebaseSmartTrendVault`（Automator 版本） | 供 Automator 交易使用的趋势金库 | scrvUSD、aUSDT、aUSDC | 以生息代币持有 |
+| `Automator`、`CrvUSDAutomator`、`AutomatorFactory` 及其基础合约 | Automator | USDT、USDC、crvUSD、$RCH、stETH | 视 Automator 而定：Aave、Curve 储蓄、$RCH 质押或 stETH |
+
+趋势金库使用 `SmartBull` 和 `SmartBear` 策略，区间金库使用 `DNT` 策略。

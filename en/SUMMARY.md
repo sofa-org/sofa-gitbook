@@ -15,6 +15,7 @@
   * [On-Chain Settlement Considerations](technical-design/settlement.md)
   * [Protocol Fees](technical-design/fees.md)
   * [Automator](technical-design/automator.md)
+  * [Dual Currency](technical-design/dual.md)
 * [Security](security/README.md)
   * [Bug Bounty Program](security/bug-bounty.md)
   * [Governance Framework](security/governance.md)

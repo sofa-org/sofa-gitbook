@@ -54,3 +54,24 @@ As example, let's say an user is bullish on BTC, but holds a high conviction tha
 
 ![](../../static/LaiabPyJAokoogxs2luuq7hsslb.png)
 
+## Vault Contract Reference
+
+The table below maps the vault contracts in the [sofa-protocol](https://github.com/sofa-org/sofa-protocol) repository to the products they serve.  Deployed addresses are listed under [Deployment Contracts](../developer/contracts.md).
+
+| **Contract** | **Product** | **Deposit Token** | **Where the Deposit Sits** |
+| ------------ | ----------- | ----------------- | -------------------------- |
+| `SmartTrendVault`, `DNTVault` | Surge (Trend, Rangebound) | USDT, $RCH and other plain tokens | Held in the vault |
+| `AAVESmartTrendVault`, `AAVEDNTVault` | Earn (Trend, Rangebound) | USDT, USDC | Aave |
+| `StETHSmartTrendVault`, `StETHDNTVault` | Earn (Trend, Rangebound) | stETH | Held as stETH |
+| `RCHSmartTrendVault`, `RCHDNTVault` | SOFA Earn (Trend, Rangebound) | $RCH | $RCH staking |
+| `CrvUSDSmartTrendVault` | Earn (Trend) | crvUSD | Curve savings (scrvUSD) |
+| `SUSDaSmartTrendVault` | Earn (Trend) | sUSDa | Held as sUSDa |
+| `LeverageSmartTrendVault`, `LeverageDNTVault` | Leverage Earn (Trend, Rangebound) | USDT, USDC | Aave |
+| `StETHLeverageSmartTrendVault`, `StETHLeverageDNTVault` | Leverage Earn (Trend, Rangebound) | stETH | Held as stETH |
+| `RebaseSmartTrendVault` | Earn (Trend) for rebasing tokens | rtCIC and similar | Held as the rebasing token |
+| `DualVault` | Dual Currency | CRV | Held in the vault |
+| `AAVEDualVault`, `CrvUSDDualVault`, `RCHDualVault` | Dual Currency | USDT, crvUSD, $RCH | Aave, Curve savings, $RCH staking |
+| `SimpleSmartTrendVault`, `RebaseSmartTrendVault` (Automator versions) | Trend vaults that Automators trade through | scrvUSD, aUSDT, aUSDC | Held as the yield-bearing token |
+| `Automator`, `CrvUSDAutomator`, `AutomatorFactory` and its base contracts | Automator | USDT, USDC, crvUSD, $RCH, stETH | Aave, Curve savings, $RCH staking or stETH, depending on the Automator |
+
+Trend vaults use the `SmartBull` and `SmartBear` strategies, and Rangebound vaults use the `DNT` strategy.

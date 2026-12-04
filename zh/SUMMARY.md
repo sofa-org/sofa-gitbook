@@ -15,6 +15,7 @@
   * [链上结算考虑](technical-design/settlement.md)
   * [协议费用](technical-design/fees.md)
   * [自动化器](technical-design/automator.md)
+  * [双币投资](technical-design/dual.md)
 * [安全性](security/README.md)
   * [漏洞赏金计划](security/bug-bounty.md)
   * [治理框架](security/governance.md)

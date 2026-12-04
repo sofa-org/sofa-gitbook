@@ -56,7 +56,7 @@ Initially, **12,500 of $RCH tokens will be airdropped daily over the first 180 d
 
 **The best way to obtain $RCH is to transact** and execute transactions with the SOFA ecosystem.  A set amount of $RCH will be airdropped daily to our protocol users, with **received rewards to be split pro-rata based on the user's transaction volumes on the day**.
 
-> 💰 RCH = (User Executed Premium (on the day) * [Vault Weight]) / Total Vault Weighted Premium Handled by SOFA (on the day) * 95% (dApp Access)
+> 💰 RCH = (User Executed Premium (on the day) * [Vault Weight] * [Sell Retention Multiplier]) / Total Vault Weighted Premium Handled by SOFA (on the day) * 95% (dApp Access)
 
 > 💰 Total Vault Weighted Premium = (Total Earn Premium * Earn Weight) + (Total Surge Premium * Surge Weight)
 
@@ -83,7 +83,34 @@ Before 2025/02/18 8:00 UTC, they are set to **15** for Earn, **15** for Leverage
 After that, they are set to **min(days to expiry, 20)** for Earn, **min(days to expiry, 20)** for Leverage Earn, **1** for Surge, **2** for RCH Surge, **abs(0.5 - takerCollateral / (takerCollateral + makerCollateral)) / 0.5 * 2** for Automator and **2** for Dual.
 
 
-**15%** of the Automator airdrop will be charged to RCH Deployer for RCH burning purposes.  Finally, a final **95%** universal adjustment factor is applied to account for the airdrop haircut paid to the [dApp broker](../INTRO.md).
+**25%** of the weighted volume from Automator Surge trades is credited to the RCH Deployer for RCH burning purposes.  Finally, **5%** of each trade's weighted volume is credited to the referring [dApp broker](../README.md) and the remaining **95%** to the trader; a trade made without a referrer keeps 100%.
+
+Weighted volume is counted on Ethereum, Arbitrum, BNB Chain and Polygon.  Trades on Sei are not included under the current rules.
+
+### Sell Retention Multiplier
+
+Wallets that hold on to the $RCH they were airdropped earn a higher weight.  After the vault weights and splits above are applied, each wallet's weighted volume for the day is multiplied by:
+
+> 💰 Multiplier = 1 + Retained Ratio
+
+> 💰 Retained Ratio = max(0, ($RCH airdropped in the last 15 days − $RCH sold in the last 15 days) / $RCH airdropped in the last 15 days)
+
+- A wallet that sold none of its recent airdrops gets a multiplier of **2**; a wallet that sold all of them gets **1**.  Wallets with no airdrops in the window are treated as fully retained (**2**).
+- The 15-day window ends at 16:00 UTC on the day the batch closes and does not include the airdrop of that day.
+- **What counts as a sale:** $RCH sent out of the wallet that reaches one of the two $RCH liquidity pools, directly or through intermediate addresses, within the window:
+  - Uniswap V3 RCH/WETH pool: `0xc39e83fe4e412a885c0577c08eb53bdb6548004a`
+  - Curve RCH/crvUSD pool: `0x017433c8be1ce841d2d1b9bffd577a6b74cf302c`
+- **What does not count:** $RCH deposited into SOFA $RCH vaults (Surge, SOFA Earn and Dual), into $RCH staking, or burned.
+- The same multiplier is applied to each depositor's share of an Automator's weighted volume.
+
+**Rule history** (dates are airdrop batch dates; a batch covers the 24 hours starting 08:00 UTC on that date):
+
+| **Batch Date** | **Rule** |
+| -------------- | -------- |
+| 2025-04-24 to 2025-12-17 | One protocol-wide factor applied equally to every wallet, which leaves each wallet's share unchanged |
+| 2025-12-18 to 2026-06-16 | Earlier bonus rules; the per-wallet multiplier was not yet in effect |
+| From 2026-06-17 | Per-wallet multiplier as described above |
+| From late July 2026 | Per-wallet multiplier also applied to Automator depositors |
 
 As SOFA grows and additional protocols come in, you can appreciate how important this variable will be in driving TVL, and this is going to be one of the vital parameters that can be voted on by our $SOFA governance token holders.
 
@@ -98,6 +125,8 @@ _Note: The system captures daily snapshots. $RCH tokens are available for claim 
 - Each transaction in the associated Vault (Mint/Burn/Harvest) triggers interest settlement, resulting in compounding rewards, so the yield exceeds 5%. 
 
 - SOFA Earn rewards will be distributed daily through airdrops.
+
+- The interest is funded from the daily airdrop schedule: **2,000 $RCH per day** is set aside for SOFA Earn interest, and the rest of the day's scheduled airdrop is split pro-rata by weighted volume.
 
 ## 🤝 **Meet $SOFA: The Governance Token**
 

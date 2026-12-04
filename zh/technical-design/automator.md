@@ -57,7 +57,7 @@ Automator 涉及三个关键参与者：**用户**、**Optivisors** 和 **做市
 
 协议对 Automators 产生的利润收取 15% 的服务费。如果没有产生利润，则不收取服务费。
 
-Optivisors 在创建 Automator 时也可以设定管理费。此费用仅适用于利润，但在亏损期间记录为负债。**Optivisor 只有在 Automator 的累计利润转为正数时，才能再次收取管理费。**
+Optivisors 在创建 Automator 时也可以设定最高 15% 的管理费。此费用仅适用于利润，但在亏损期间记录为负债。**Optivisor 只有在 Automator 的累计利润转为正数时，才能再次收取管理费。**
 
 ### C. 如何成为 Optivisor 并创建 Automator？
 

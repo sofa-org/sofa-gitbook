@@ -21,7 +21,7 @@ SOFA 的智能合約承載著平台的核心功能，遵循「**簡單即更安�
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
   - [Automator 經 Code4rena(Zenith) 審計](https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf)
   - [Automator2.0 經 Code4rena(Zenith) 審計](https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf)
-  - [Automator2.0 & 雙幣種經 yAudit 審計](https://reports.electisec.com/reports/01-2025-Sofa-Protocol)
+  - [Automator2.0 & 雙幣種經 yAudit 審計](https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol)
 
 ## 24/7 異常活動監控
 

@@ -20,7 +20,7 @@ Trouvez nos rapports d'audit ici.
   - [SigmaPrime](https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf)
   - [Automator audité par Code4rena(Zenith)](https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf)
   - [Automator2.0 audité par Code4rena(Zenith)](https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf)
-  - [Automator2.0 & Dual Currency audité par yAudit](https://reports.electisec.com/reports/01-2025-Sofa-Protocol)
+  - [Automator2.0 & Dual Currency audité par yAudit](https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol)
 
 ## Surveillance 24/7 des Activités Anormales
 

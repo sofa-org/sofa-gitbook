@@ -4,11 +4,24 @@ At SOFA, we are committed to creating a fair and transparent financial ecosystem
 
 ## Protocol Fees
 
-> 💰 SOFA will collect 15% of the user's option premium as a base trading fee.  Furthermore, in the event of a 'winning' payout occurring for the user, a further 5% settlement fee will be charged against the total Gross Upside Payout.
+> 💰 For Earn and Surge products, SOFA collects 15% of the user's option premium as a base trading fee.  Furthermore, in the event of a 'winning' payout occurring for the user, a further 5% settlement fee will be charged against the total Gross Upside Payout.
+
+Fees depend on the product type.  The trading and settlement fee rates are protocol parameters stored on-chain: every vault reads them from the fee collector contract it points to, so the live values can be checked by calling `tradingFeeRate()` and `settlementFeeRate()` on the vault's `feeCollector`.  Rates can differ between vault groups.
+
+| **Product** | **Charged When the Position Is Opened** | **Charged at Settlement** |
+| ----------- | --------------------------------------- | ------------------------- |
+| Surge | Trading fee rate × the user's purchase amount (the option premium) | Settlement fee rate × the user's gross payout |
+| Earn | Trading fee rate × the option premium funded by the deposit (the amount put at risk, net of the market maker's collateral) | Settlement fee rate × the option payout; the protected principal and its base yield are not charged |
+| Leverage Earn | A spread fee: principal × leverage ratio × spread rate × time to expiry.  It is taken out of the borrowing cost the user pays up front; the rest of the borrowing cost funds the option premium.  No trading fee | None |
+| Dual (CRV) | None | Trading fee rate × the premium percentage of the position × the amount received, in whichever token is paid out |
+| Dual (USDT, crvUSD, RCH) | None | Nothing is deducted from the payout.  The yield the locked deposit earns (Aave, Curve savings or $RCH staking) is collected as the protocol fee |
+| Automator | None | Trading fee rate × the profit of each settled position, plus the Optivisor's own fee (see [Automator](automator.md)) |
+
+Vaults that Automators trade through do not charge trading or settlement fees themselves; the Automator-level fee above applies instead.
 
 ## Fee Calculations
 
-For full transparency, please see the following example of how fees and payoffs are calculated in our protocols.
+For full transparency, please see the following example of how fees and payoffs are calculated for an Earn product.
 
 **Definitions:**
 
