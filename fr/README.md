@@ -1,4 +1,4 @@
-![](../../static/1.png)
+![](../static/1.png)
 
 # Aperçu de SOFA.org
 
@@ -24,7 +24,7 @@ SOFA.org a rassemblé une équipe de membres fondateurs et de partenaires de pro
 
 **_Membres de la DAO et Membres de Soutien depuis début mai 2024_**
 
-![](../../static/partners.jpg)
+![](../static/partners.jpg)
 
 ## **Que construit SOFA.org ?**
 
@@ -34,7 +34,7 @@ Le projet inaugural se concentrera sur la fourniture d'une solution de compensat
 
 De plus, les utilisateurs de la plateforme sont directement récompensés par le jeton utilitaire natif $RCH, un jeton déflationniste à offre fixe qui ne peut être gagné que par l'utilisation du protocole. Enfin, pour garantir l'alignement des incitations, tous les bénéfices du protocole seront recyclés pour brûler des jetons $RCH quotidiennement, réduisant ainsi l'offre totale et accumulant tous les profits pour nos détenteurs de jetons-utilisateurs à long terme.
 
-![](../../static/draw1.png)
+![](../static/draw1.png)
 
 ## **🤑 Jeton Utilitaire $RCH**
 
@@ -44,13 +44,13 @@ $RCH a une offre totale de 37 millions de jetons, dont 25 millions (~67%) pré-m
 
 ## **🚀 GAGNEZ AVEC NOUS**
 
-![](../../static/draw2.png)
+![](../static/draw2.png)
 
 Les jetons $SOFA peuvent être **gagnés grâce aux contributions à la communauté et à la participation aux activités de gouvernance**. Les utilisateurs peuvent également brûler $RCH pour obtenir $SOFA.
 
 N'oubliez pas que les utilisateurs gagnent $RCH grâce à des airdrops quotidiens basés sur leur volume de transactions, **permettant aux utilisateurs actifs de recevoir des airdrops substantiels, **en plus du rendement potentiel qu'ils obtiennent en achetant des produits structurés.**
 
-![](../../static/Wu3Qb2plXomo5oxBdZ6uNAg9sEj.png)
+![](../static/Wu3Qb2plXomo5oxBdZ6uNAg9sEj.png)
 
 ### 🗣 Programme de Référence de Courtier (dApp)
 

@@ -1,22 +1,26 @@
+---
+description: "Step-by-step guide to buying Rangebound and Trend products in the Surge protocol."
+---
+
 # Surge
 
 Go to [Surge](https://dapp.sofa.org/products/customize?project=Surge)
 
-## **Rangebound**
+## Rangebound
 
-### **Step 1: Selecting Your Product**
+### Step 1: Selecting Your Product
 
 → Navigate to the Protocol tab and click on Surge.
 
-→ Choose the** Rangebound** structured product.
+→ Choose the **Rangebound** structured product.
 
 → Select the underlying asset you prefer—BTC or ETH.
 
 → Select one of the Top Pick Trades listed for your chosen asset.
 
-![](../../static/D5kEbfGCroUXUbxsASLuvX8asmh.png)
+![Step 1: Selecting Your Product](../../static/D5kEbfGCroUXUbxsASLuvX8asmh.png)
 
-### **Step 2: Setting Trade Details**
+### Step 2: Setting Trade Details
 
 → Quick Picks are displayed at the top for fast selection.
 
@@ -26,9 +30,9 @@ Go to [Surge](https://dapp.sofa.org/products/customize?project=Surge)
 
 → Review your selections and click **Purchase All Tickets** to proceed.
 
-![](../../static/K4nfbKWLQoD1tNxcYt5uVYs5ssd.png)
+![Step 2: Setting Trade Details](../../static/K4nfbKWLQoD1tNxcYt5uVYs5ssd.png)
 
-### **Step 3: Confirming Your Trade**
+### Step 3: Confirming Your Trade
 
 When prompted, engage with the following windows for trade confirmation:
 
@@ -37,27 +41,27 @@ When prompted, engage with the following windows for trade confirmation:
 
 ✅Ensure both actions are completed to successfully carry out your trade.
 
-![](../../static/MNn5b6amVo2vDqxlgGyuZEjEsic.png)
+![Step 3: Confirming Your Trade](../../static/MNn5b6amVo2vDqxlgGyuZEjEsic.png)
 
-![](../../static/NcKjbHhfVoXaJgxVOkPuX1Isswh.png)
+![Step 3: Confirming Your Trade](../../static/NcKjbHhfVoXaJgxVOkPuX1Isswh.png)
 
-### **Step 4: Trade Execution**
+### Step 4: Trade Execution
 
 → Congratulations! Your transaction has been successfully submitted on-chain. ✅
 
-![](../../static/JDidb7C0Go1YWLxacZ1umoO5sMg.png)
+![Step 4: Trade Execution](../../static/JDidb7C0Go1YWLxacZ1umoO5sMg.png)
 
-### **Step 5: Monitoring Your Position**
+### Step 5: Monitoring Your Position
 
 →Access the **Position** tab to view your trade details post trade-execution.
 
-![](../../static/ImXVbPatdoZlP1xbtoauuLXOsag.png)
+![Step 5: Monitoring Your Position](../../static/ImXVbPatdoZlP1xbtoauuLXOsag.png)
 
-### **Step 6: Claiming Your Payouts **
+### Step 6: Claiming Your Payouts
 
 → On settlement (expiry) date, go to the **Position** tab, open your trade ticket, and click **Claim** to receive your payouts.
 
-## **Bull Trend & Bear Trend**
+## Bull Trend & Bear Trend
 
 Follows the same steps as outlined for the Rangebound product.
 

@@ -1,3 +1,7 @@
+---
+description: "We support the development of efficient and responsive applications by providing real-time and accurate blockchain data access through the use of The…"
+---
+
 # Subgraphs
 
 We support the development of efficient and responsive applications by providing real-time and accurate blockchain data access through the use of [The Graph](https://thegraph.com/)'s indexing protocol. Subgraphs are a powerful tool that allows us to index data stored on Ethereum and query this data via GraphQL.
@@ -28,9 +32,9 @@ The schema describes the entities within the subgraph and the types of queries t
 
 ### Step 3: Write a GraphQL Query
 
-Based on the schema, you can start writing GraphQL queries to query data from the subgraph. GraphQL allows for very specific queries, requesting only the fields you are interested in.  For example, if you want to query detailed information for each transaction, you might write a query like this:
+Based on the schema, you can start writing GraphQL queries to query data from the subgraph. GraphQL allows for very specific queries, requesting only the fields you are interested in. For example, if you want to query detailed information for each transaction, you might write a query like this:
 
-```
+```graphql
 {
   transactions(first: 5) {
     vault
@@ -57,11 +61,11 @@ This will return transactions and their related details for the first five recor
 
 ### Step 4: Send the Query Request
 
-Send your query request using any HTTP client that supports GraphQL. You can use a command-line tool such as curl, or a library integrated into your application, like apollo-client.  Typically, the request is sent as a POST request to the endpoint URL.
+Send your query request using any HTTP client that supports GraphQL. You can use a command-line tool such as curl, or a library integrated into your application, like apollo-client. Typically, the request is sent as a POST request to the endpoint URL.
 
 An example code using curl is as follows:
 
-```
+```bash
 curl -X POST -H "Content-Type: application/json" --data '{"query": "{ transactions(first: 5) { id vault totalCollateral minter timestamp } }"}'  https://api.studio.thegraph.com/query/77961/sofa-mainnet/version/latest
 ```
 
@@ -73,8 +77,8 @@ After your query request is sent, the GraphQL service will return the response i
 
 ## Best Practices
 
-- **Use Query Variables**:  If you frequently need to perform queries of the same structure but with different parameters, using query variables can make it easier to reuse your queries.
-- **Handle Errors**:  In addition to normal responses, GraphQL can also return error information. Make sure your client code can gracefully handle these situations.
+- **Use Query Variables**: If you frequently need to perform queries of the same structure but with different parameters, using query variables can make it easier to reuse your queries.
+- **Handle Errors**: In addition to normal responses, GraphQL can also return error information. Make sure your client code can gracefully handle these situations.
 
-By following the above steps, you can effectively use The Graph to query data on the SOFA protocol to support your development projects.   Please refer to the rest of our developer documentation and Subgraph related resources for further information.
+By following the above steps, you can effectively use The Graph to query data on the SOFA protocol to support your development projects. Please refer to the rest of our developer documentation and Subgraph related resources for further information.
 

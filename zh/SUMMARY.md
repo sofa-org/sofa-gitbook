@@ -2,12 +2,12 @@
 
 * [SOFA.org 概览](README.md)
 * [创新下一波 DeFi](innovating/README.md)
-* [🌏 欢迎来到 SOFA 协议 🌏](protocols/README.md)
+* [欢迎来到 SOFA 协议](protocols/README.md)
 * [路线图](roadmap/README.md)
 * [用户指南](user-guide/README.md)
   * [赚取](user-guide/earn.md)
   * [激增](user-guide/surge.md)
-  * [领取您的 $RCH 奖励！🎁](user-guide/claim.md)
+  * [领取您的 $RCH 奖励！](user-guide/claim.md)
 * [技术设计](technical-design/README.md)
   * [保险库分类](technical-design/vault-classification.md)
   * [定义您的风险偏好](technical-design/risk-prefer.md)
@@ -31,4 +31,3 @@
   * [部署合约](developer/contracts.md)
   * [做市商入驻流程](developer/marketmaker-onboarding-process.md)
 * [链接](links/README.md)
-```

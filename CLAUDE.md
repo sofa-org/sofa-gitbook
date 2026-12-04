@@ -12,7 +12,7 @@ It also carries machine-readable contract address lists in `static/*.json`, whic
 
 ```bash
 npm install
-npm run check    # validate static/*.json (scripts/check-data.mjs)
+npm run check    # validate static/*.json (scripts/check-data.mjs) and the Markdown pages (scripts/check-content.mjs)
 npm run serve    # preview at http://localhost:4000
 npm run build    # honkit build into _book/ (gitignored), then scripts/postbuild.mjs
 ```
@@ -28,6 +28,14 @@ There are no tests or linter. Validation means `npm run check` plus a clean `npm
 - All images live in the single root `static/` folder, referenced as `../static/x.png` from a language root page and `../../static/x.png` from a section page. Many filenames are opaque hashes from an earlier export; keep them.
 - Formulas use `$$…$$` and are rendered by the `katex` plugin.
 - The root `README.md` is the GitHub readme only. `.bookignore` keeps it, `CLAUDE.md`, `package.json`, `scripts/` and `.github/` out of the published site; its entries are root-anchored (`/README.md`) because an unanchored `README.md` would also drop every language's landing page.
+
+## Styling and page conventions
+
+- `styles/website.css` is the one stylesheet. In a multilingual book HonKit only loads it from inside each language folder, so `scripts/prebuild.mjs` copies it to `<lang>/styles/` before every build or serve. Those copies are gitignored and re-included for the build by the `!/*/styles/` lines in `.bookignore`; edit only the root file.
+- `scripts/postbuild.mjs` also replaces the theme's favicon with `static/brand/favicon.*`.
+- `scripts/check-content.mjs` enforces: balanced code fences and resolvable `SUMMARY.md` links in every language; in `en/` and `zh/`, no bold inside headings, alt text on every image, and local images that exist.
+- `en/` and `zh/` pages start with YAML front matter `description:`, which becomes the page's meta description. Headings and `SUMMARY.md` titles carry no emoji or bold. Write multiplication as `×` in prose and tables, since a spaced `*` pair turns into italics. In `zh/`, put a space between Chinese and Latin letters or digits.
+- The `intopic-toc` plugin builds the "On this page" list from `h2`/`h3`, so keep heading levels in order.
 
 ## Publishing
 

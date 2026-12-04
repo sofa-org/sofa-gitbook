@@ -4,8 +4,6 @@
 
 以高度去中心化、可靠性和適應性著稱的**ChainLink**預言機服務已被選為SOFA獲取鏈外數據的主要方式。此外，使用ChainLink價格饋送還有**保護協議免受“閃電貸攻擊”的額外好處**，而**數據饋送的來源將來自Coinbase等知名交易平台**，以確保數據的神聖性。
 
-![](../../static/chainlink.png)
-
 SOFA利用[APRO Oracle](https://www.apro.com)來保護我們在多條鏈上的資產。來自**APRO Oracle**的支持和保護使我們能夠維持鏈上資產的穩定性和安全性。欲了解更多信息，請參閱[APRO Oracle文檔](https://docs.apro.com/en)。
 
 ![](../../static/apro.jpg)

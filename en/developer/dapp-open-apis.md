@@ -1,12 +1,16 @@
+---
+description: "Our existing dApp on sofa.org is a critical workflow feature and is the main way for users to interact with the SOFA protocols."
+---
+
 # DApp Open APIs
 
-Our existing dApp on sofa.org is a critical workflow feature and is the main way for users to interact with the SOFA protocols.  However, we encourage other developers to enable access and connect to SOFA via their own dApps as well to maximize our ecosystem growth.  We consider these to be our 'Broker' partners and encourage interested parties to contact the SOFA team for further API information.
+Our existing dApp on sofa.org is a critical workflow feature and is the main way for users to interact with the SOFA protocols. However, we encourage other developers to enable access and connect to SOFA via their own dApps as well to maximize our ecosystem growth. We consider these to be our 'Broker' partners and encourage interested parties to contact the SOFA team for further API information.
 
 ## DNT
 
 ### Recommended DNT RFQ list Inquiry
 
-```
+```http
 GET /rfq/dnt/recommended-list
 ```
 
@@ -110,7 +114,7 @@ GET rfq/dnt/recommended-list?vault=xxxxxx&chainId=1
   - Please do not pass the user's wallet address on a pure inquiry request.
   - A user's wallet address should be passed on only upon subscribing.
 
-```
+```http
 GET /rfq/dnt/quote
 ```
 
@@ -298,7 +302,7 @@ GET rfq/smart-trend/recommended-list?vault=xxxxxx
   - Please do not pass the user's wallet address on a pure inquiry request.
   - A user's wallet address should be passed on only upon subscribing.
 
-```
+```http
 GET /rfq/smart-trend/quote
 ```
 
@@ -438,7 +442,7 @@ POST rfq/remove
 
 **Request Example**
 
-```
+```json
 {  
 "rfqId":123456  
 }
@@ -472,7 +476,7 @@ POST rfq/trade
 
 **Request Example**
 
-```
+```json
 {
     "quotes": [
         {
@@ -510,7 +514,7 @@ GET rfq/strike-list
 
 **Request Example**
 
-```
+```json
 {  
 "indexPrice": 3750.8，  
 "forCcy": "WBTC",  
@@ -539,7 +543,7 @@ GET rfq/expiry-list
 
 **Request Example**
 
-```
+```json
 {  
 "vault": "XXXXXXXXXXXXXX",  
 "chainId": 1,  
@@ -579,7 +583,7 @@ GET rfq/aave-apy
 
 **Response Example**
 
-```
+```json
 {  
 "chainId": 1,  
 "ccy":"USDT",  
@@ -618,7 +622,7 @@ GET rfq/apy
 
 **Response Example**
 
-```
+```json
 {  
 "chainId": 1,  
 "ccy":"USDT",  
@@ -631,7 +635,7 @@ GET rfq/apy
 
 ### Get Wallet Positions
 
-```
+```http
 POST /rfq/position-list
 ```
 
@@ -687,7 +691,7 @@ Object
 
 **Response Example**
 
-```
+```json
 {
     "value": [{
         ...
@@ -697,7 +701,7 @@ Object
 
 ### Get Wallet Transactions
 
-```
+```http
 POST /rfq/transaction-list
 ```
 
@@ -749,7 +753,7 @@ Object
 
 **Response Example**
 
-```
+```json
 {
     "value": [{
         ...
@@ -772,7 +776,7 @@ POST rfq/position/conceal
 
 **Request Example**
 
-```
+```json
 {
     "positionIds": [
         "aaaa","bbbb"

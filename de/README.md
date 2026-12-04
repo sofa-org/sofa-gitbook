@@ -1,4 +1,4 @@
-![](../../static/1.png)
+![](../static/1.png)
 
 # SOFA.org Übersicht
 
@@ -24,7 +24,7 @@ SOFA.org hat eine erstklassige Besetzung von Gründungsmitgliedern und Projektpa
 
 **_DAO-Mitglieder und unterstützende Mitglieder Anfang Mai 2024_**
 
-![](../../static/partners.jpg)
+![](../static/partners.jpg)
 
 ## **Was baut SOFA.org?**
 
@@ -34,7 +34,7 @@ Das erste Projekt wird sich darauf konzentrieren, eine transparente, skalierbare
 
 Darüber hinaus werden Plattformbenutzer direkt durch den nativen Utility-Token $RCH belohnt, einen deflationären Token mit fester Versorgung, der nur durch die Nutzung des Protokolls verdient werden kann. Schließlich werden alle Protokollgewinne recycelt, um täglich $RCH-Token zu verbrennen, wodurch die Gesamtmenge verringert und alle Gewinne langfristig unseren Token-Inhabern zugutekommen.
 
-![](../../static/draw1.png)
+![](../static/draw1.png)
 
 ## **🤑 $RCH Utility-Token**
 
@@ -44,13 +44,13 @@ $RCH hat eine Gesamtmenge von 37 Millionen Tokens, von denen 25 Millionen (~67%)
 
 ## **🚀 VERDIENE MIT UNS**
 
-![](../../static/draw2.png)
+![](../static/draw2.png)
 
 $SOFA-Token können **durch Beiträge zur Gemeinschaft und Teilnahme an Governance-Aktivitäten verdient werden**. Benutzer können auch $RCH verbrennen, um $SOFA zu erhalten.
 
 Denken Sie daran, dass Benutzer $RCH durch tägliche Airdrops basierend auf ihrem Transaktionsvolumen verdienen, **was aktiven Benutzern ermöglicht, erhebliche Airdrops zu erhalten, **neben der potenziellen Rendite, die sie durch den Kauf strukturierter Produkte erhalten.**
 
-![](../../static/Wu3Qb2plXomo5oxBdZ6uNAg9sEj.png)
+![](../static/Wu3Qb2plXomo5oxBdZ6uNAg9sEj.png)
 
 ### 🗣 Broker-Referral-Programm (dApp)
 

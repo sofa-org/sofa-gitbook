@@ -1,3 +1,6 @@
+---
+description: "SOFA.org 的官方网站、社交渠道和资源。"
+---
 
 # 链接
 
@@ -24,4 +27,3 @@
   - [SOFA.org 仪表板](https://dune.com/sofaorg/sofaorg-dashboard)
   - [SOFA 仪表板@chinpaca](https://dune.com/chinpaca/sofa-dashboard)
   - [RCH 仅燃烧@shing3e](https://dune.com/shing3e/rch-burn-only)
-```

@@ -1,3 +1,7 @@
+---
+description: "How $SOFA Points are earned through trading, holding, $RCH burns and community activities."
+---
+
 # $SOFA Points
 
 ## Updates
@@ -94,6 +98,6 @@ For each 1 $RCH burned, 50 $SOFA Points will be awarded. When this part of $SOFA
 
 ## Community
 
-### Telegram Game Raffle: 
+### Telegram Game Raffle:
 
   - Participate in community events for rewards.

@@ -1,6 +1,10 @@
+---
+description: "As much as we have endeavoured to design the SOFA protocols to be 'risk-free', we are cognizant that unforeseen \"force majeure\" type of risks are always a…"
+---
+
 # External Contingencies & Risk Factors
 
-As much as we have endeavoured to design the SOFA protocols to be 'risk-free', we are cognizant that unforeseen "force majeure" type of risks are always a distant possibility.  Furthermore, every design decision naturally comes with some form of compromise as a trade-off, and we have tried our best to list out some expected and 'edge case' risk factors here below.
+As much as we have endeavoured to design the SOFA protocols to be 'risk-free', we are cognizant that unforeseen "force majeure" type of risks are always a distant possibility. Furthermore, every design decision naturally comes with some form of compromise as a trade-off, and we have tried our best to list out some expected and 'edge case' risk factors here below.
 
 1. **Unfavourable Payoff Outcomes & Variability**
     - For Surge-based products, if the actual asset price movement moves unfavourably against the terms of product (e.g. outside the barriers), there is a risk of losing the entire principal.
@@ -19,7 +23,7 @@ As much as we have endeavoured to design the SOFA protocols to be 'risk-free', w
 
 
 4. **Staking Yield Deficit**
-    - For most of the Earn-based products, the 'Base Yield' return and the embedded option premium is directly funded by the staking-income earned from Aave.  While the SOFA protocols will only use a _portion _of the expected income to fund the option premium as buffer, the product could still suffer from an income deficit should Aave yields collapse to say 0% as an unimaginable, 'black-swan' type of event.
+    - For most of the Earn-based products, the 'Base Yield' return and the embedded option premium is directly funded by the staking-income earned from Aave. While the SOFA protocols will only use a _portion _of the expected income to fund the option premium as buffer, the product could still suffer from an income deficit should Aave yields collapse to say 0% as an unimaginable, 'black-swan' type of event.
     - In that case, the deposit returned to the user could be very slightly less than what they put in, with the difference being attributable to the Aave yield short-fall.
 
 

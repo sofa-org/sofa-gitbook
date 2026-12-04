@@ -4,3 +4,6 @@
 /package-lock.json
 /scripts
 /.github
+# .gitignore hides the generated per-language stylesheet copies; the build still needs them.
+!/*/styles/
+!/*/styles/website.css

@@ -1,3 +1,7 @@
+---
+description: "Deployed SOFA contract addresses on Ethereum, Arbitrum, BNB Chain, Polygon and Sei."
+---
+
 # Contracts
 
 ## Mainnet
@@ -272,7 +276,7 @@
 |--------------------|--------------------------------------------|
 | FeeCollectorSimple | 0x6a7F97eD710A162cf5F1Eb8024e613FC9Ce9d563 |
 
-### USDT 
+### USDT
 
 | Name                              | Address                                    |
 |-----------------------------------|--------------------------------------------|
@@ -293,7 +297,7 @@
 |--------------------|--------------------------------------------|
 | FeeCollectorSimple | 0x6a7F97eD710A162cf5F1Eb8024e613FC9Ce9d563 |
 
-### sUSDa 
+### sUSDa
 
 | Name                           | Address                                    |
 |--------------------------------|--------------------------------------------|

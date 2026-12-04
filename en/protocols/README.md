@@ -1,8 +1,12 @@
-# 🌏 **Welcome To the SOFA Protocols **🌏
+---
+description: "In a nutshell, a Structured Product is a hybrid derivative that combines the features of multiple financial products into one."
+---
 
-## **🏗️ What’s A Structured Product? **
+# Welcome To the SOFA Protocols
 
-In a nutshell, a **Structured Product is a hybrid derivative that combines the features of multiple financial products into one.** Think of it as a financial smoothie. It blends different financial goodies (like bonds and options) into one tasty package. It offers protection and potential profits based on market conditions.
+## What’s A Structured Product?
+
+In a nutshell, a Structured Product is a hybrid derivative that combines the features of multiple financial products into one. Think of it as a financial smoothie. It blends different financial goodies (like bonds and options) into one tasty package. It offers protection and potential profits based on market conditions.
 
 **🤔 Why Should You Care?**
 
@@ -14,7 +18,7 @@ In a nutshell, a **Structured Product is a hybrid derivative that combines the f
 
 **▶️ High Yields:** Crypto’s volatility means potentially higher returns.
 
-## ⛓️ **Going On-Chain **
+## Going On-Chain
 
 In the traditional finance world, getting access to structured products is like navigating a maze filled with gatekeepers who care more about making money off you than helping you grow your savings. This process is opaque, expensive, and exclusive to the wealthy.
 
@@ -26,7 +30,7 @@ In the traditional finance world, getting access to structured products is like 
 
 The SOFA protocols will be launched on **Ethereum and other L1 EVM** blockchains to start.
 
-## 🔁 **How a Trade Works in the SOFA Protocols**
+## How a Trade Works in the SOFA Protocols
 
 **1️⃣ Market Prices:** Supporting market makers stream live prices for different products.
 
@@ -40,17 +44,17 @@ The SOFA protocols will be launched on **Ethereum and other L1 EVM** blockchains
 
 **6️⃣ Claim Payout:** After the product expires, you can claim your payout.
 
-## 🛡️ **Position Token Standards and Product Vaults**
+## Position Token Standards and Product Vaults
 
 ### ERC-1155 Tokens
 
-The SOFA protocols  will use the ERC-1155 standard to manage multiple token types within one contract. T**hese tokens can be merged or split, and transferred easily, like ERC-20 tokens.** They store key details like expiry and prices.
+The SOFA protocols  will use the ERC-1155 standard to manage multiple token types within one contract. These tokens can be merged or split, and transferred easily, like ERC-20 tokens. They store key details like expiry and prices.
 
 ### Product Vaults
 
 SOFA’s product vaults also use ERC-1155 to support tokens with the same parameters, offering flexibility and efficiency. They can support various product types and collateral, with a distinction on principal risk tolerance..
 
-## 🪙 **Position Tokens**
+## Position Tokens
 
 ### Unlocking Assets
 
@@ -60,11 +64,11 @@ Position Tokens make locked assets movable, boosting liquidity in DeFi.
 
 You can trade Position Tokens like regular tokens. Owners of the position tokens will always have final ownership of the assets in the vault. This offers you the flexibility to pledge  your locked funds for new opportunities.
 
-## 🏦 **A New Standard for Vault Design**
+## A New Standard for Vault Design
 
 The SOFA protocols offer a new way to handle crypto by making transactions clear and safe. It lets you earn based on benefits without worrying about asset safety. All details are recorded transparently on the blockchain, supporting various products. Tokenized positions improve capital efficiency and can be used across DeFi and centralized platforms. Using ERC-1155 tokens saves on costs, and the system is designed to be sustainable and user-friendly.
 
-As our inaugural proof-of-concept, **we will initially focus on three popular product structures called Rangebound, Bull Trend, and Bear Trend**. All of these products are available in either 'Earn' or 'Surge' formats. Moreover, additional product types will be continually added based on user demand and ecosystem feedback.
+As our inaugural proof-of-concept, we will initially focus on three popular product structures called Rangebound, Bull Trend, and Bear Trend. All of these products are available in either 'Earn' or 'Surge' formats. Moreover, additional product types will be continually added based on user demand and ecosystem feedback.
 
 ### Rangebound Product Overview
 
@@ -72,9 +76,9 @@ A Rangebound product helps you make money if an asset, like Bitcoin, **stays bet
 
 ### Trend Product Overview (Bullish/Bearish)
 
-A Trend product helps you make money if an asset, like Bitcoin,** moves smoothly within a set price range. You set a lower and upper price limit with a certain direction (bullish / bearish). If the asset stays within this range at the end, you get a profit based on where the price falls**. This product works for both bullish (price going up) and bearish (price going down) scenarios. It also offers some base protection if the price doesn't move as expected.
+A Trend product helps you make money if an asset, like Bitcoin, moves smoothly within a set price range. You set a lower and upper price limit with a certain direction (bullish / bearish). If the asset stays within this range at the end, you get a profit based on where the price falls. This product works for both bullish (price going up) and bearish (price going down) scenarios. It also offers some base protection if the price doesn't move as expected.
 
-## ⚖️ **Risk Preference**
+## Risk Preference
 
 ### Earn
 

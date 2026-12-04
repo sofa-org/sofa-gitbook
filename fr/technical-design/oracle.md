@@ -4,8 +4,6 @@ Dans le monde des cryptomonnaies et de la DeFi, **l'obtention de données hors c
 
 Le service oracle **ChainLink**, connu pour son haut degré de décentralisation, de fiabilité et d'adaptabilité, a été choisi comme principal moyen d'accès aux données hors chaîne pour SOFA. De plus, l'utilisation des flux de prix ChainLink présente le **bénéfice supplémentaire de protéger le protocole contre les 'attaques de prêts flash'**, tandis que **la source des flux de données proviendra de plateformes de trading réputées telles que Coinbase** pour garantir l'intégrité des données.
 
-![](../../static/chainlink.png)
-
 SOFA utilise [APRO Oracle](https://www.apro.com) pour protéger nos actifs sur plusieurs chaînes. Le soutien et la protection d'**APRO Oracle** nous permettent de maintenir la stabilité et la sécurité de nos actifs sur chaîne. Pour plus d'informations, veuillez consulter la [documentation d'APRO Oracle](https://docs.apro.com/en).
 
 ![](../../static/apro.jpg)
