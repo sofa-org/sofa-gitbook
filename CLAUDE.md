@@ -12,7 +12,7 @@ It also carries machine-readable contract address lists in `static/*.json`, whic
 
 ```bash
 npm install
-npm run check    # validate static/*.json (scripts/check-data.mjs) and the Markdown pages (scripts/check-content.mjs)
+npm run check    # static/*.json (check-data.mjs), Markdown pages (check-content.mjs), translations vs en/ (check-translations.mjs)
 npm run serve    # preview at http://localhost:4000
 npm run build    # honkit build into _book/ (gitignored), then scripts/postbuild.mjs
 ```
@@ -32,6 +32,8 @@ There are no tests or linter. Validation means `npm run check` plus a clean `npm
 ## Styling and page conventions
 
 - `styles/website.css` is the one stylesheet. In a multilingual book HonKit only loads it from inside each language folder, so `scripts/prebuild.mjs` copies it to `<lang>/styles/` before every build or serve. Those copies are gitignored and re-included for the build by the `!/*/styles/` lines in `.bookignore`; edit only the root file.
+- `scripts/check-translations.mjs` fails when a translated page no longer mirrors its English source in heading levels, code blocks, formulas, table row count, image count or contract addresses. So a structural change to an `en/` page has to be made in all nine languages in the same change; prose-only edits pass and still need translating.
+- `scripts/seo.mjs` runs between `honkit build` and `postbuild.mjs`: it adds canonical, `hreflang` and Open Graph tags to every language page and writes `sitemap.xml` and `robots.txt`. It must run before the redirect stubs exist so they stay out of the sitemap.
 - `scripts/postbuild.mjs` also replaces the theme's favicon with `static/brand/favicon.*`.
 - `scripts/check-content.mjs` enforces, in every language: the same set of pages as `en/`, balanced code fences, resolvable `SUMMARY.md` links, no bold inside headings, alt text on every image, and local images that exist.
 - Pages start with YAML front matter `description:`, which becomes the page's meta description. Headings and `SUMMARY.md` titles carry no emoji or bold. Write multiplication as `×` in prose and tables, since a spaced `*` pair turns into italics. In `zh/`, put a space between Chinese and Latin letters or digits.
