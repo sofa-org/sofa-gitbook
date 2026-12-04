@@ -39,3 +39,11 @@ Significant ecosystem expansion with new partner protocols
 
 - Automators
 - Dual Currency Investment
+
+## Q1 2027
+
+SOFA ONE: a server-side signing and transaction service for on-chain automation and AI Agents.
+
+## After Q1 2027
+
+SOFA 2.0

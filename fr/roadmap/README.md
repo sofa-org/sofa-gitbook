@@ -39,3 +39,11 @@ Expansion significative de l'écosystème avec de nouveaux protocoles partenaire
 
 - Automators
 - Investissement en double devise
+
+## T1 2027
+
+SOFA ONE : un service de signature et de transactions côté serveur pour l'automatisation on-chain et les AI Agents.
+
+## Après le T1 2027
+
+SOFA 2.0
