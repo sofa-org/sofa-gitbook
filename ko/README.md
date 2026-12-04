@@ -2,9 +2,11 @@
 description: "SOFA.org는 DeFi 생태계의 발전에 중점을 둔 탈중앙화된 비영리 조직입니다."
 ---
 
-![SOFA](../static/1.png)
+<div class="sofa-hero"><h1>SOFA.org 개요</h1><p>구조화 상품을 온체인에서 결제하는 탈중앙화 비영리 인프라.</p><div class="sofa-actions"><a class="sofa-button is-primary" href="user-guide/README.md">시작하기</a><a class="sofa-button" href="developer/README.md">개발자 문서</a></div></div>
 
-# SOFA.org 개요
+<div class="sofa-cards"><a class="sofa-card" href="protocols/README.md"><strong>상품</strong><span>Earn 및 Surge 구조화 상품 소개.</span></a><a class="sofa-card" href="technical-design/fees.md"><strong>수수료</strong><span>상품 유형별 수수료와 부과 시점.</span></a><a class="sofa-card" href="tokenomics/README.md"><strong>토크노믹스</strong><span>$RCH 에어드랍과 $SOFA 거버넌스 토큰.</span></a><a class="sofa-card" href="developer/contracts.md"><strong>컨트랙트</strong><span>지원되는 모든 체인의 배포 주소.</span></a><a class="sofa-card" href="security/README.md"><strong>보안</strong><span>감사, 버그 바운티, 위험 요소.</span></a><a class="sofa-card" href="developer/dapp-open-apis.md"><strong>API</strong><span>SOFA 견적과 포지션을 앱에 연동하세요.</span></a></div>
+
+<div class="sofa-facts"><div class="sofa-fact"><small>감사 기관</small>PeckShield · Code4rena · SigmaPrime · yAudit</div><div class="sofa-fact"><small>배포 체인</small>Ethereum · Arbitrum · BNB Chain · Polygon · Sei</div></div>
 
 ## SOFA.org란 무엇인가?
 

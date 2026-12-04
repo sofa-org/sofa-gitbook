@@ -2,9 +2,11 @@
 description: "SOFA.org — децентрализованная некоммерческая организация, сосредоточенная на развитии экосистемы DeFi."
 ---
 
-![SOFA](../static/1.png)
+<div class="sofa-hero"><h1>Обзор SOFA.org</h1><p>Децентрализованная некоммерческая инфраструктура для ончейн-расчетов по структурированным продуктам.</p><div class="sofa-actions"><a class="sofa-button is-primary" href="user-guide/README.md">Начать</a><a class="sofa-button" href="developer/README.md">Документация для разработчиков</a></div></div>
 
-# Обзор SOFA.org
+<div class="sofa-cards"><a class="sofa-card" href="protocols/README.md"><strong>Продукты</strong><span>Структурированные продукты Earn и Surge: как они работают.</span></a><a class="sofa-card" href="technical-design/fees.md"><strong>Комиссии</strong><span>Что и когда взимается по каждому типу продукта.</span></a><a class="sofa-card" href="tokenomics/README.md"><strong>Токеномика</strong><span>Аирдропы $RCH и токен управления $SOFA.</span></a><a class="sofa-card" href="developer/contracts.md"><strong>Контракты</strong><span>Адреса развернутых контрактов во всех поддерживаемых сетях.</span></a><a class="sofa-card" href="security/README.md"><strong>Безопасность</strong><span>Аудиты, баг-баунти и факторы риска.</span></a><a class="sofa-card" href="developer/dapp-open-apis.md"><strong>API</strong><span>Встройте котировки и позиции SOFA в свое приложение.</span></a></div>
+
+<div class="sofa-facts"><div class="sofa-fact"><small>Аудиторы</small>PeckShield · Code4rena · SigmaPrime · yAudit</div><div class="sofa-fact"><small>Сети</small>Ethereum · Arbitrum · BNB Chain · Polygon · Sei</div></div>
 
 ## Что такое SOFA.org?
 

@@ -1,9 +1,14 @@
 # 요약
 
+## 소개
+
 * [SOFA.org 개요](README.md)
 * [다음 DeFi 혁신](innovating/README.md)
 * [SOFA 프로토콜에 오신 것을 환영합니다](protocols/README.md)
 * [로드맵](roadmap/README.md)
+
+## SOFA 사용하기
+
 * [사용자 가이드](user-guide/README.md)
   * [Earn](user-guide/earn.md)
   * [Surge](user-guide/surge.md)
@@ -20,9 +25,15 @@
   * [버그 바운티 프로그램](security/bug-bounty.md)
   * [거버넌스 프레임워크](security/governance.md)
   * [외부 비상 사태 및 위험 요소](security/external.md)
+
+## 토큰
+
 * [토큰 경제학](tokenomics/README.md)
   * [가상의 $RCH 유동성 시나리오 (LP + 누적 에어드랍)](tokenomics/rch-scenario.md)
 * [$SOFA 포인트](sofa-point/README.md)
+
+## 리소스
+
 * [SOFA FAQ](faq/README.md)
 * [개발자 문서](developer/README.md)
   * [시장 조성자 공개 API](developer/marketmaker-open-apis.md)

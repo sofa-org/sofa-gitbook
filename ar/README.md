@@ -2,9 +2,11 @@
 description: "SOFA.org هي منظمة غير ربحية لامركزية تركز على تعزيز نظام DeFi البيئي."
 ---
 
-![SOFA](../static/1.png)
+<div class="sofa-hero"><h1>نظرة عامة على SOFA.org</h1><p>بنية تحتية لامركزية وغير ربحية لتسوية المنتجات المهيكلة على السلسلة.</p><div class="sofa-actions"><a class="sofa-button is-primary" href="user-guide/README.md">ابدأ الآن</a><a class="sofa-button" href="developer/README.md">وثائق المطورين</a></div></div>
 
-# نظرة عامة على SOFA.org
+<div class="sofa-cards"><a class="sofa-card" href="protocols/README.md"><strong>المنتجات</strong><span>شرح منتجات Earn و Surge المهيكلة.</span></a><a class="sofa-card" href="technical-design/fees.md"><strong>الرسوم</strong><span>ما يتقاضاه كل نوع من المنتجات ومتى.</span></a><a class="sofa-card" href="tokenomics/README.md"><strong>اقتصاديات الرموز</strong><span>إسقاطات $RCH الجوية ورمز الحوكمة $SOFA.</span></a><a class="sofa-card" href="developer/contracts.md"><strong>العقود</strong><span>العناوين المنشورة على كل سلسلة مدعومة.</span></a><a class="sofa-card" href="security/README.md"><strong>الأمان</strong><span>التدقيقات ومكافآت الثغرات وعوامل المخاطر.</span></a><a class="sofa-card" href="developer/dapp-open-apis.md"><strong>واجهات API</strong><span>أدرج تسعيرات ومراكز SOFA في تطبيقك.</span></a></div>
+
+<div class="sofa-facts"><div class="sofa-fact"><small>دققها</small>PeckShield · Code4rena · SigmaPrime · yAudit</div><div class="sofa-fact"><small>منشور على</small>Ethereum · Arbitrum · BNB Chain · Polygon · Sei</div></div>
 
 ## ما هو SOFA.org؟
 
