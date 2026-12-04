@@ -47,5 +47,5 @@ DefiLlama adapters fetch these from `raw.githubusercontent.com/sofa-org/sofa-git
 
 ## Content rules
 
-- Airdrop rules in `tokenomics/README.md` describe what the airdrop job actually does. State rule changes with the batch date they took effect (a batch covers 24 hours from 08:00 UTC), taken from verified batch records and not from code commit dates.
+- Airdrop rules in `tokenomics/README.md` describe what the airdrop job currently does. The sell retention section deliberately has no rule history table.
 - Fee descriptions are per product type (`technical-design/fees.md`); do not state a single fee rate as universal.

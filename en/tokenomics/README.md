@@ -103,15 +103,6 @@ Wallets that hold on to the $RCH they were airdropped earn a higher weight.  Aft
 - **What does not count:** $RCH deposited into SOFA $RCH vaults (Surge, SOFA Earn and Dual), into $RCH staking, or burned.
 - The same multiplier is applied to each depositor's share of an Automator's weighted volume.
 
-**Rule history** (dates are airdrop batch dates; a batch covers the 24 hours starting 08:00 UTC on that date):
-
-| **Batch Date** | **Rule** |
-| -------------- | -------- |
-| 2025-04-24 to 2025-12-17 | One protocol-wide factor applied equally to every wallet, which leaves each wallet's share unchanged |
-| 2025-12-18 to 2026-06-16 | Earlier bonus rules; the per-wallet multiplier was not yet in effect |
-| From 2026-06-17 | Per-wallet multiplier as described above |
-| From late July 2026 | Per-wallet multiplier also applied to Automator depositors |
-
 As SOFA grows and additional protocols come in, you can appreciate how important this variable will be in driving TVL, and this is going to be one of the vital parameters that can be voted on by our $SOFA governance token holders.
 
 _Note: The system captures daily snapshots. $RCH tokens are available for claim every day at UTC 08:00 following the execution of your trade._
