@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>تصنيف الخزائن · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="يستخدم عقد الخزنة معيار ERC-1155 لدعم قابلية الاستبدال لرموز المراكز ذات نفس سعر التنفيذ ووقت الانتهاء.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 مرحبًا بكم في بروتوكولات SOFA 🌏
+                    مرحبًا بكم في بروتوكولات SOFA
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    كسب
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    زيادة
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    مطالبة مكافآت $RCH الخاصة بك! 🎁
+                    مطالبة مكافآت $RCH الخاصة بك!
             
                 </a>
             
@@ -251,7 +251,7 @@
                 <a href="oracle.html">
             
                     
-                    بناء الأوركل
+                    بناء الأوراكل
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="automator.html">
             
                     
-                    المؤتمت
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    العملة المزدوجة
             
                 </a>
             
@@ -348,7 +361,7 @@
                 <a href="../security/external.html">
             
                     
-                    الاحتياطات الخارجية وعوامل المخاطر
+                    الطوارئ الخارجية وعوامل المخاطر
             
                 </a>
             
@@ -380,7 +393,7 @@
                 <a href="../tokenomics/rch-scenario.html">
             
                     
-                    سيناريو افتراضي لارتفاع $RCH (LP + توزيعات جوائز تراكمية)
+                    سيناريو افتراضي للمعروض المتداول من $RCH (LP + الإسقاطات الجوية التراكمية)
             
                 </a>
             
@@ -398,7 +411,7 @@
                 <a href="../sofa-point/">
             
                     
-                    $SOFA نقاط
+                    نقاط $SOFA
             
                 </a>
             
@@ -456,6 +469,51 @@
                 </a>
             
 
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    الاتجاه الذكي
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    الواجهة العامة
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -561,34 +619,127 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="تصنيف-الخزنة">تصنيف الخزنة</h1>
-<p>تستخدم عقدة الخزنة معيار ERC-1155 <strong>لدعم قابلية تداول رموز المراكز ذات نفس سعر التنفيذ ووقت الانتهاء</strong>. ستحتوي الرموز ذات أسعار التنفيذ المختلفة أو أوقات الانتهاء المختلفة على معرفات رموز مختلفة (أي مثل NFT) بينما لا تزال محتواة تحت نفس عقد الخزنة.</p>
-<p>تم تصميم بروتوكول SOFA بمرونة <strong>لدعم أي نوع من المنتجات الهيكلية و denominated collateral</strong>، على الرغم من أنه سيتم التمييز بين ما إذا كان المنتج الأساسي يحتوي على ميزة "حماية رأس المال" أم لا. وبالتالي، فإن <strong>تصاميم خزنتنا مقسمة إلى فئتين رئيسيتين، ذاتية التفسير، تُسمى "كسب" و "زيادة"</strong>.</p>
-<p>مثال على تصنيف الخزنة عند إطلاق SOFA</p>
-<p><img src="../../static/NON1bznnEocSeJxK0mAuxBR0sqh.png" alt=""></img></p>
+                                <h1 id="تصنيف-الخزائن">تصنيف الخزائن</h1>
+<p>يستخدم عقد الخزنة معيار ERC-1155 لدعم قابلية الاستبدال لرموز المراكز ذات نفس سعر التنفيذ ووقت الانتهاء. ستحتوي الرموز ذات أسعار التنفيذ المختلفة أو أوقات الانتهاء المختلفة على معرفات رموز مختلفة (أي مثل NFT) بينما لا تزال محتواة تحت نفس عقد الخزنة.</p>
+<p>تم تصميم بروتوكول SOFA بمرونة لدعم أي نوع من المنتجات الهيكلية وأي عملة ضمان، على الرغم من أنه سيتم التمييز بين ما إذا كان المنتج الأساسي يحتوي على ميزة «حماية رأس المال» أم لا. وبالتالي، فإن تصاميم خزائننا مقسمة إلى فئتين رئيسيتين من المنتجات، واضحتين بذاتهما، تُسميان «Earn» و«Surge».</p>
+<p>مثال على تصنيف الخزائن عند إطلاق SOFA</p>
+<p><img src="../../static/NON1bznnEocSeJxK0mAuxBR0sqh.png" alt="تصنيف الخزائن"></img></p>
 <h2 id="المنتجات-المتاحة-عند-الإطلاق">المنتجات المتاحة عند الإطلاق</h2>
-<p>كإثبات مفهوم أولي، سنركز في البداية على ثلاثة هياكل منتجات شائعة تُسمى <strong>"محدودة النطاق" و "اتجاه"</strong>. علاوة على ذلك، تتوفر جميع هذه المنتجات إما في بروتوكولات كسب أو زيادة. بالإضافة إلى ذلك، سيتم إضافة أنواع منتجات إضافية باستمرار بناءً على طلب المستخدم وتعليقات النظام البيئي.</p>
-<h2 id="منتجات-محدودة-النطاق">منتجات محدودة النطاق</h2>
+<p>كإثبات مفهوم أولي، سنركز في البداية على هيكلين شائعين للمنتجات يُسميان <strong>«Rangebound» و«Trend»</strong>. علاوة على ذلك، تتوفر جميع هذه المنتجات إما في بروتوكولات Earn أو Surge. بالإضافة إلى ذلك، سيتم إضافة أنواع منتجات إضافية باستمرار بناءً على طلب المستخدم وتعليقات النظام البيئي.</p>
+<h2 id="منتجات-rangebound">منتجات Rangebound</h2>
 <h3 id="نظرة-عامة-على-المنتج">نظرة عامة على المنتج</h3>
-<p>تعتبر المنتجات المحدودة النطاق نوعًا من المنتجات الهيكلية المعتمدة على حدود الأسعار. <strong>يمكن للمودعين تحقيق الربح إذا لم يلمس الأصل الأساسي الحواجز المحددة مسبقًا خلال فترة المراقبة قبل الاستحقاق</strong>. هذه المنتجات مناسبة للمستخدمين الذين يتوقعون أن يبقى السوق في مرحلة توطيد جانبية مع تقلبات منخفضة.</p>
-<p>بالإشارة إلى مخطط العائد أدناه، يعتقد المستخدم أن BTC سيبقى محصورًا بين نطاق محدد بواسطة الحواجز السفلية والعلوية، لكنه لا يريد تكبد خسائر كبيرة حتى لو ثبت أن وجهة نظره خاطئة. ستضمن منتج محدودة النطاق للمستخدم حد أدنى من العائد الأساسي قدره (A) حتى لو انكسر سعر النطاق من أي جانب، ولكن سيكون للمستخدم الحق في عائد ربح إضافي يعادل (A+B) إذا بقيت الأسعار محصورة ضمن الحواجز.</p>
-<p>بالنسبة لخيارات التخصيص، <strong>يمكن للمستخدم تعديل عرض نطاق السعر، مما سيؤدي إلى ملف تعريف مختلف من الأرباح الأساسية والأرباح الإضافية اعتمادًا على المستويات المختارة</strong>. من الطبيعي أن يمثل تحديد نطاق سعر أكثر ضيقًا رهانًا أكثر عدوانية على تقلبات منخفضة، مما يؤدي إلى عوائد أعلى. على العكس، سيؤدي نطاق السعر الأوسع إلى تقليل الأرباح الزائدة مقابل زيادة احتمالية الفوز. أخيرًا، لتسهيل الإدارة، يمكن تحديد المنتج ليتم "إعادة تدويره" تلقائيًا عند الاستحقاق كرهان استمرارية في ترقية بروتوكول لاحقة. (سيتم طرح وظيفة "إعادة التدوير" في المرحلة التالية من الترقية).</p>
-<p><img src="../../static/Yfu7bNF7soTStDxRAp7u4g31sTe.png" alt=""></img></p>
-<h2 id="منتجات-الاتجاه">منتجات الاتجاه</h2>
+<p>تعتبر منتجات Rangebound نوعًا من المنتجات الهيكلية المعتمدة على حدود الأسعار. يمكن للمودعين تحقيق الربح إذا لم يلمس الأصل الأساسي الحواجز المحددة مسبقًا خلال فترة المراقبة قبل الاستحقاق. هذه المنتجات مناسبة للمستخدمين الذين يتوقعون أن يبقى السوق في مرحلة تماسك عرضي مع تقلبات منخفضة.</p>
+<p>بالإشارة إلى مخطط العائد أدناه، يعتقد المستخدم أن BTC سيبقى محصورًا ضمن نطاق محدد بواسطة الحواجز السفلية والعلوية، لكنه لا يريد تكبد خسائر كبيرة حتى لو ثبت أن وجهة نظره خاطئة. سيضمن منتج Rangebound للمستخدم حدًا أدنى من العائد الأساسي قدره (A) حتى لو اخترق السعر النطاق من أي جانب، ولكن سيكون للمستخدم الحق في عائد ربح إضافي يعادل (A+B) إذا بقيت الأسعار محصورة ضمن الحواجز.</p>
+<p>بالنسبة لخيارات التخصيص، يمكن للمستخدم تعديل عرض نطاق السعر، مما سيؤدي إلى ملف مختلف من الأرباح الأساسية والأرباح الإضافية اعتمادًا على المستويات المختارة. من الطبيعي أن يمثل تحديد نطاق سعر أكثر ضيقًا رهانًا أكثر جرأة على تقلبات منخفضة، مما يؤدي إلى عوائد صعودية أعلى. على العكس، سيؤدي نطاق السعر الأوسع إلى تقليل الأرباح الزائدة مقابل زيادة احتمالية الفوز. أخيرًا، لتسهيل الإدارة، يمكن تحديد المنتج ليتم «إعادة تدويره» تلقائيًا عند الاستحقاق كرهان استمرارية في ترقية بروتوكول لاحقة. (سيتم طرح وظيفة «إعادة التدوير» في المرحلة التالية من الترقية).</p>
+<p><img src="../../static/Yfu7bNF7soTStDxRAp7u4g31sTe.png" alt="نظرة عامة على المنتج"></img></p>
+<h2 id="منتجات-trend">منتجات Trend</h2>
 <h3 id="نظرة-عامة-على-المنتج">نظرة عامة على المنتج</h3>
-<p><strong>منتج الاتجاه مناسب للمودعين الذين يتوقعون أن السوق سيشهد قريبًا اتجاهًا سلسًا وثابتًا، ولكنهم لا يزالون يرغبون في بعض الحماية من الخسائر</strong>. من خلال تحديد كل من الحواجز السعرية السفلية والعلوية، سيبدأ المستخدمون في تحقيق مكاسب الدخل بمجرد أن يتجاوز الأداة الأساسية العتبة السعرية الأولية، مع زيادة المدفوعات حتى نصل إلى الحد الأقصى عند الحاجز الثاني.</p>
-<p>علاوة على ذلك، على عكس منتج محدودة النطاق، يراقب منتج الاتجاه فقط في وقت التسوية ما إذا كان سعر الأصل الأساسي يقع ضمن النطاق المحدد لتحديد الربح النهائي (أي خيار أوروبي). <strong>هذا المنتج متاح عبر تعبيرات صاعدة وهبوطية</strong>.</p>
-<p>كمثال، إذا كان المستخدم متفائلًا بشأن BTC ويتوقع أنه في الأيام السبعة المقبلة، سيبقى سعر BTC فوق 68,500 دولار ولكنه لن يتجاوز 71,500 دولار، يمكنه اختيار شراء منتج اتجاه صاعد، مع تحديد 68,500 دولار كحد أدنى و71,500 دولار كحد أقصى لنطاق الربح. بالإشارة إلى المخطط أدناه، في وقت التسوية، سيكون المستخدم مؤهلاً للحصول على مدفوعات تتراوح بين الربح الأساسي (A) وحد أقصى (A+B)، اعتمادًا على ما هو سعر BTC في ذلك الوقت.</p>
-<p><img src="../../static/VPCFbWcRso4WYsxeEExu2Wrjsyv.png" alt=""></img></p>
+<p>منتج Trend مناسب للمودعين الذين يتوقعون أن السوق سيشهد قريبًا اتجاهًا سلسًا وثابتًا، ولكنهم لا يزالون يرغبون في بعض الحماية من الخسائر. من خلال تحديد كل من الحاجزين السعريين السفلي والعلوي، سيبدأ المستخدمون في تحقيق مكاسب الدخل بمجرد أن تتجاوز الأداة الأساسية العتبة السعرية الأولية، مع زيادة المدفوعات حتى نصل إلى الحد الأقصى عند الحاجز الثاني.</p>
+<p>علاوة على ذلك، على عكس منتج Rangebound، يراقب منتج Trend فقط في وقت التسوية ما إذا كان سعر الأصل الأساسي يقع ضمن النطاق المحدد لتحديد الربح النهائي (أي خيار أوروبي). هذا المنتج متاح بصيغتين صعودية وهبوطية.</p>
+<p>كمثال، إذا كان المستخدم متفائلًا بشأن BTC ويتوقع أنه في الأيام السبعة المقبلة، سيبقى سعر BTC فوق $68,500 ولكنه لن يتجاوز $71,500، يمكنه اختيار شراء منتج Bull Trend، مع تحديد $68,500 كحد أدنى و$71,500 كحد أقصى لنطاق الربح. بالإشارة إلى المخطط أدناه، في وقت التسوية، سيكون المستخدم مؤهلاً للحصول على مدفوعات تتراوح بين الربح الأساسي (A) وحد أقصى (A+B)، اعتمادًا على سعر BTC في ذلك الوقت.</p>
+<p><img src="../../static/VPCFbWcRso4WYsxeEExu2Wrjsyv.png" alt="نظرة عامة على المنتج"></img></p>
 <h3 id="السيناريوهات-القابلة-للتطبيق">السيناريوهات القابلة للتطبيق</h3>
-<p>المنتج قد يكون <strong>مناسبًا للمودعين الذين يعتقدون أن الأصل سيشهد رد فعل قوي على حدث اقتصادي معين، ولكنهم أيضًا قلقون بشأن خطر انخفاض السعر إذا كانوا مخطئين</strong> في توقعاتهم السوقية.</p>
-<p>على سبيل المثال، قد يرغب المستخدم في المضاربة على أسعار BTC في قرار FOMC القادم، أو حدث النصف، أو إعلان الموافقة على ETF القادم. هذه الاستراتيجية <strong>مناسبة للمستخدمين الذين يحملون قناعة قوية في السوق بشأن هذه الأحداث المهمة ولكنها محفوفة بالمخاطر، ويريدون أن يظلوا منضبطين في إدارة خسائر الجانب السلبي</strong> إذا اتضح أن وجهة نظرهم كانت خاطئة.</p>
-<h2 id="زعنفة-القرش-لوقت-لاحق">زعنفة القرش (لوقت لاحق)</h2>
+<p>قد يكون المنتج مناسبًا للمودعين الذين يعتقدون أن الأصل سيشهد رد فعل قوي على حدث اقتصادي معين، ولكنهم أيضًا قلقون بشأن خطر انخفاض السعر إذا كانوا مخطئين في توقعاتهم السوقية.</p>
+<p>على سبيل المثال، قد يرغب المستخدم في المضاربة على أسعار BTC في قرار FOMC القادم، أو حدث التنصيف، أو إعلان الموافقة على ETF القادم. هذه الاستراتيجية مناسبة للمستخدمين الذين يحملون قناعة قوية في السوق بشأن هذه الأحداث المهمة ولكنها محفوفة بالمخاطر، ويريدون أن يظلوا منضبطين في إدارة خسائر الجانب السلبي إذا اتضح أن وجهة نظرهم كانت خاطئة.</p>
+<h2 id="shark-fin-لوقت-لاحق">Shark Fin (لوقت لاحق)</h2>
 <h3 id="نظرة-عامة-على-المنتج">نظرة عامة على المنتج</h3>
-<p>مقارنةً بمنتجات النطاق الثابت والاتجاه، فإن منتج "زعنفة القرش" معروف نسبيًا في أسواق TradFi بفضل اسمه المميز. تصميمه وعائده مشابهان لمنتج الاتجاه (أي الخيار الأوروبي)، مع <strong>الاستثناء الرئيسي وهو أن المودع يتكهن بشكل أكثر عدوانية على الأسعار التي تكون ضمن نطاق معين</strong>.</p>
-<p>بعبارة أخرى، منتج زعنفة القرش <strong>يتبنى وجهة نظر أكثر تحفظًا بشأن تقلبات السوق من خلال التضحية بمزيد من الارتفاع في حركة السوق الكبيرة، مقابل تحقيق أرباح أكثر عدوانية ضمن الحدود السعرية السفلية</strong>.</p>
-<p>كمثال، لنفترض أن المستخدم متفائل بشأن BTC، لكنه يحمل قناعة قوية بأنه لن يتجاوز حدًا أعلى معينًا عند مستوى مقاومة فني قوي. في مثل هذا السيناريو، يمكن للمستخدم اختيار شراء منتج زعنفة القرش الصعودية مع ملف عائد كما هو موضح في الرسم البياني أدناه. عند تسوية المنتج، سيحصل المستخدم على عائد يتراوح من (A) إلى (A+B) اعتمادًا على مكان وجود BTC الفوري؛ ومع ذلك، على عكس منتجات الاتجاه، لاحظ أن العائد <em>ينخفض</em> إلى (A+C) عند تجاوز حاجز السعر العلوي، مما يقدم تعويضًا مقابل تحقيق أرباح أكثر عدوانية في النطاق السابق.</p>
-<p><img src="../../static/LaiabPyJAokoogxs2luuq7hsslb.png" alt=""></img></p>
+<p>مقارنةً بمنتجات Rangebound و Trend، فإن منتج «Shark Fin» (زعنفة القرش) معروف نسبيًا أكثر في أسواق TradFi بفضل اسمه المميز. تصميمه وعائده مشابهان لمنتج Trend (أي الخيار الأوروبي)، مع الاستثناء الرئيسي وهو أن المودع يضارب بشكل أكثر جرأة على بقاء الأسعار ضمن نطاق معين.</p>
+<p>بعبارة أخرى، منتج Shark Fin يتبنى وجهة نظر أكثر تحفظًا بشأن تقلبات السوق من خلال التضحية بمزيد من المكاسب الصعودية عند حركة السوق الكبيرة، مقابل تحقيق أرباح أكثر جرأة ضمن الحدود السعرية الأدنى.</p>
+<p>كمثال، لنفترض أن المستخدم متفائل بشأن BTC، لكنه يحمل قناعة قوية بأنه لن يتجاوز حدًا أعلى معينًا عند مستوى مقاومة فني قوي. في مثل هذا السيناريو، يمكن للمستخدم اختيار شراء منتج Shark Fin صعودي مع ملف عائد كما هو موضح في الرسم البياني أدناه. عند تسوية المنتج، سيحصل المستخدم على عائد يتراوح من (A) إلى (A+B) اعتمادًا على السعر الفوري لـ BTC؛ ومع ذلك، على عكس منتجات Trend، لاحظ أن العائد <em>ينخفض</em> إلى (A+C) عند تجاوز حاجز السعر العلوي، مما يقدم مقايضة مقابل تحقيق أرباح أكثر جرأة في النطاق السابق.</p>
+<p><img src="../../static/LaiabPyJAokoogxs2luuq7hsslb.png" alt="نظرة عامة على المنتج"></img></p>
+<h2 id="مرجع-عقود-الخزائن">مرجع عقود الخزائن</h2>
+<p>يربط الجدول أدناه عقود الخزائن في مستودع <a href="https://github.com/sofa-org/sofa-protocol" target="_blank">sofa-protocol</a> بالمنتجات التي تخدمها. العناوين المنشورة مدرجة ضمن <a href="../developer/contracts.html">عقود النشر</a>.</p>
+<table>
+<thead>
+<tr>
+<th><strong>العقد</strong></th>
+<th><strong>المنتج</strong></th>
+<th><strong>رمز الإيداع</strong></th>
+<th><strong>مكان وجود الإيداع</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SmartTrendVault</code>, <code>DNTVault</code></td>
+<td>Surge (Trend, Rangebound)</td>
+<td>USDT و$RCH ورموز عادية أخرى</td>
+<td>محفوظ في الخزنة</td>
+</tr>
+<tr>
+<td><code>AAVESmartTrendVault</code>, <code>AAVEDNTVault</code></td>
+<td>Earn (Trend, Rangebound)</td>
+<td>USDT, USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHSmartTrendVault</code>, <code>StETHDNTVault</code></td>
+<td>Earn (Trend, Rangebound)</td>
+<td>stETH</td>
+<td>محفوظ كـ stETH</td>
+</tr>
+<tr>
+<td><code>RCHSmartTrendVault</code>, <code>RCHDNTVault</code></td>
+<td>SOFA Earn (Trend, Rangebound)</td>
+<td>$RCH</td>
+<td>رهن $RCH</td>
+</tr>
+<tr>
+<td><code>CrvUSDSmartTrendVault</code></td>
+<td>Earn (Trend)</td>
+<td>crvUSD</td>
+<td>مدخرات Curve (scrvUSD)</td>
+</tr>
+<tr>
+<td><code>SUSDaSmartTrendVault</code></td>
+<td>Earn (Trend)</td>
+<td>sUSDa</td>
+<td>محفوظ كـ sUSDa</td>
+</tr>
+<tr>
+<td><code>LeverageSmartTrendVault</code>, <code>LeverageDNTVault</code></td>
+<td>Leverage Earn (Trend, Rangebound)</td>
+<td>USDT, USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHLeverageSmartTrendVault</code>, <code>StETHLeverageDNTVault</code></td>
+<td>Leverage Earn (Trend, Rangebound)</td>
+<td>stETH</td>
+<td>محفوظ كـ stETH</td>
+</tr>
+<tr>
+<td><code>RebaseSmartTrendVault</code></td>
+<td>Earn (Trend) للرموز ذات إعادة التأسيس (rebasing)</td>
+<td>rtCIC وما شابه</td>
+<td>محفوظ كرمز إعادة التأسيس</td>
+</tr>
+<tr>
+<td><code>DualVault</code></td>
+<td>العملة المزدوجة</td>
+<td>CRV</td>
+<td>محفوظ في الخزنة</td>
+</tr>
+<tr>
+<td><code>AAVEDualVault</code>, <code>CrvUSDDualVault</code>, <code>RCHDualVault</code></td>
+<td>العملة المزدوجة</td>
+<td>USDT, crvUSD, $RCH</td>
+<td>Aave، مدخرات Curve، رهن $RCH</td>
+</tr>
+<tr>
+<td><code>SimpleSmartTrendVault</code>, <code>RebaseSmartTrendVault</code> (إصدارات Automator)</td>
+<td>خزائن Trend التي تتداول عبرها Automators</td>
+<td>scrvUSD, aUSDT, aUSDC</td>
+<td>محفوظ كالرمز المدرّ للعائد</td>
+</tr>
+<tr>
+<td><code>Automator</code>, <code>CrvUSDAutomator</code>, <code>AutomatorFactory</code> وعقودها الأساسية</td>
+<td>Automator</td>
+<td>USDT, USDC, crvUSD, $RCH, stETH</td>
+<td>Aave أو مدخرات Curve أو رهن $RCH أو stETH، حسب Automator</td>
+</tr>
+</tbody>
+</table>
+<p>تستخدم خزائن Trend استراتيجيتي <code>SmartBull</code> و<code>SmartBear</code>، وتستخدم خزائن Rangebound استراتيجية <code>DNT</code>.</p>
 
                                 
                                 </section>
@@ -632,7 +783,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"تصنيف الخزائن","level":"1.6.1","depth":2,"next":{"title":"تحديد تفضيل المخاطر الخاص بك","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"التصميم الفني","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"تصنيف الخزائن","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"تحديد تفضيل المخاطر الخاص بك","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"بناء الأوركل","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"اعتبارات التسوية على السلسلة","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"رسوم البروتوكول","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"المؤتمت","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]}]},"dir":"rtl"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ar","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/vault-classification.md","mtime":"2026-12-04T09:01:40.749Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ar"}});
+            gitbook.page.hasChanged({"page":{"description":"يستخدم عقد الخزنة معيار ERC-1155 لدعم قابلية الاستبدال لرموز المراكز ذات نفس سعر التنفيذ ووقت الانتهاء.","title":"تصنيف الخزائن","level":"1.6.1","depth":2,"next":{"title":"تحديد تفضيل المخاطر الخاص بك","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"التصميم الفني","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"تصنيف الخزائن","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"تحديد تفضيل المخاطر الخاص بك","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"بناء الأوراكل","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"اعتبارات التسوية على السلسلة","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"رسوم البروتوكول","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"العملة المزدوجة","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}]},"dir":"rtl"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ar","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/vault-classification.md","mtime":"2026-12-04T09:59:20.097Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ar"}});
         });
     </script>
 </div>

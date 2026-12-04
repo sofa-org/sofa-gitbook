@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Construction d'oracle · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="Dans le monde des cryptomonnaies et de la DeFi, obtenir des données hors chaîne de manière rapide et précise est crucial.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Bienvenue dans les Protocoles SOFA 🌏
+                    Bienvenue dans les Protocoles SOFA
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    Gagner
+                    Earn
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Réclamer vos récompenses $RCH ! 🎁
+                    Réclamer vos récompenses $RCH !
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="automator.html">
             
                     
-                    Automatisateur
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    Dual Currency
             
                 </a>
             
@@ -380,7 +393,7 @@
                 <a href="../tokenomics/rch-scenario.html">
             
                     
-                    Scénario hypothétique de flottement $RCH (LP + Airdrops cumulés)
+                    Scénario hypothétique de flottant $RCH (LP + Airdrops cumulés)
             
                 </a>
             
@@ -456,6 +469,51 @@
                 </a>
             
 
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    Smart Trend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    Interface générique
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -561,30 +619,30 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="oracle-construction">Oracle Construction</h1>
-<p>Dans le monde des cryptomonnaies et de la DeFi, <strong>l'obtention de données hors chaîne de manière rapide et précise est cruciale.</strong> Comme les contrats intelligents ne peuvent pas accéder directement aux systèmes externes ou aux sources de données, les oracles servent à combler cette lacune en apportant des informations externes sur la blockchain. Le service de données fiable doit être fourni pour garantir une transparence et une traçabilité complètes dans le règlement, tout en minimisant les éventuels litiges.</p>
-<p>Le service oracle <strong>ChainLink</strong>, connu pour son haut degré de décentralisation, de fiabilité et d'adaptabilité, a été choisi comme principal moyen d'accès aux données hors chaîne pour SOFA. De plus, l'utilisation des flux de prix ChainLink présente le <strong>bénéfice supplémentaire de protéger le protocole contre les 'attaques de prêts flash'</strong>, tandis que <strong>la source des flux de données proviendra de plateformes de trading réputées telles que Coinbase</strong> pour garantir l'intégrité des données.</p>
+                                <h1 id="construction-doracle">Construction d'oracle</h1>
+<p>Dans le monde des cryptomonnaies et de la DeFi, l'obtention de données hors chaîne de manière rapide et précise est cruciale. Comme les contrats intelligents ne peuvent pas accéder directement aux systèmes externes ou aux sources de données, les oracles servent à combler cette lacune en apportant des informations externes sur la blockchain. Le service de données fiable doit être fourni pour garantir une transparence et une traçabilité complètes dans le règlement, tout en minimisant les éventuels litiges.</p>
+<p>Le service oracle <strong>ChainLink</strong>, connu pour son haut degré de décentralisation, de fiabilité et d'adaptabilité, a été choisi comme principal moyen d'accès aux données hors chaîne pour SOFA. De plus, l'utilisation des flux de prix ChainLink présente le bénéfice supplémentaire de protéger le protocole contre les 'attaques de prêts flash', tandis que la source des flux de données proviendra de plateformes de trading réputées telles que Coinbase pour garantir l'intégrité des données.</p>
 <p>SOFA utilise <a href="https://www.apro.com" target="_blank">APRO Oracle</a> pour protéger nos actifs sur plusieurs chaînes. Le soutien et la protection d'<strong>APRO Oracle</strong> nous permettent de maintenir la stabilité et la sécurité de nos actifs sur chaîne. Pour plus d'informations, veuillez consulter la <a href="https://docs.apro.com/en" target="_blank">documentation d'APRO Oracle</a>.</p>
-<p><img src="../../static/apro.jpg" alt=""></img></p>
+<p><img src="../../static/apro.jpg" alt="Construction d'oracle"></img></p>
 <h2 id="prix-spot--prix-à-léchéance">Prix Spot / Prix à l'Échéance</h2>
 <p>L'obtention du prix actuel d'un actif sous-jacent sur chaîne via un oracle se fait généralement de deux manières :</p>
 <ul>
 <li>appeler des contrats de DEX comme Uniswap pour obtenir le prix ou le prix TWAP de l'actif sous-jacent</li>
 <li>obtenir le prix de l'actif via des flux de données fournis par un service oracle comme ChainLink</li>
 </ul>
-<p>Considérant la nécessité que le prix de règlement soit aussi proche que possible des prix des échanges CeFi (pour faciliter la couverture par les utilisateurs ou les teneurs de marché) et pour des raisons de sécurité (pour éviter la manipulation et les attaques), nous avons <strong>choisi les flux de données de ChainLink comme source oracle pour notre prix à l'échéance</strong>.</p>
+<p>Considérant la nécessité que le prix de règlement soit aussi proche que possible des prix des échanges CeFi (pour faciliter la couverture par les utilisateurs ou les teneurs de marché) et pour des raisons de sécurité (pour éviter la manipulation et les attaques), nous avons choisi les flux de données de ChainLink comme source oracle pour notre prix à l'échéance.</p>
 <p>Avec les sources de données décentralisées de ChainLink qui agrègent les informations de prix provenant de différentes bourses, nous garantissons que l'exécution de nos contrats intelligents est basée sur des ensembles de données de prix à jour, fiables et les plus équitables disponibles publiquement.</p>
 <h2 id="prix-calculé-dérivé-des-clôtures-historiques">Prix Calculé Dérivé des Clôtures Historiques</h2>
 <p>Pour des produits comme Rangebound, il est nécessaire de connaître les prix les plus élevés et les plus bas du jeton sous-jacent depuis la création jusqu'à l'échéance afin de calculer le paiement final. Les oracles sur chaîne communs ne peuvent généralement pas fournir ces données, étant donné que les oracles sur chaîne ne fournissent pas de données en série temporelle continue.</p>
 <p>Au lieu de déployer nos propres contrats oracle comme un compromis de centralisation (commun), nous avons trouvé une solution dans le <strong>produit Functions de ChainLink</strong>. Grâce aux dernières innovations, nous sommes en mesure d'appeler des API hors chaîne de manière décentralisée et de publier les données obtenues sur chaîne via des nœuds décentralisés comme un flux de données typique.</p>
-<p><img src="../../static/KxYlbnS0IoEtX6xAxV1uB0WKsLg.png" alt=""></img></p>
+<p><img src="../../static/KxYlbnS0IoEtX6xAxV1uB0WKsLg.png" alt="Prix Calculé Dérivé des Clôtures Historiques"></img></p>
 <h2 id="service-de-mise-à-jour-automatique-régulière">Service de Mise à Jour Automatique Régulière</h2>
-<p>SOFA utilise ChainLink Automation pour garantir que les prix sont automatiquement mis à jour et poussés vers la blockchain de manière régulière. ChainLink Automation offre un réseau décentralisé où les contrats intelligents peuvent planifier et exécuter automatiquement des tâches complexes, y compris des mises à jour de données par intervalles, des événements déclencheurs et même des ajustements critiques de contrats. Cela <strong>garantit que les prix sur chaîne restent constamment à jour et offre une confiance dans les données au réseau dApps connectées de SOFA</strong>.</p>
-<p><img src="../../static/FESNbrjpEobC0DxtBz5u6Og0sgf.png" alt=""></img></p>
+<p>SOFA utilise ChainLink Automation pour garantir que les prix sont automatiquement mis à jour et poussés vers la blockchain de manière régulière. ChainLink Automation offre un réseau décentralisé où les contrats intelligents peuvent planifier et exécuter automatiquement des tâches complexes, y compris des mises à jour de données par intervalles, des événements déclencheurs et même des ajustements critiques de contrats. Cela garantit que les prix sur chaîne restent constamment à jour et offre une confiance dans les données au réseau dApps connectées de SOFA.</p>
+<p><img src="../../static/FESNbrjpEobC0DxtBz5u6Og0sgf.png" alt="Service de Mise à Jour Automatique Régulière"></img></p>
 <h2 id="décentralisation-et-traçabilité">Décentralisation et Traçabilité</h2>
-<p>Rester fidèle à notre esprit DeFi, <strong>le processus de récupération des données de prix de SOFA sera toujours entièrement décentralisé</strong>, offrant une traçabilité d'audit complète au niveau du contrat. Notre plaidoyer pour un traitement transparent garantit que chaque étape du système est ouvertement vérifiable par les utilisateurs, avec des détails sur les données de prix tels que la source du fournisseur et la logique d'agrégation entièrement observables à tout moment.</p>
+<p>Rester fidèle à notre esprit DeFi, le processus de récupération des données de prix de SOFA sera toujours entièrement décentralisé, offrant une traçabilité d'audit complète au niveau du contrat. Notre plaidoyer pour un traitement transparent garantit que chaque étape du système est ouvertement vérifiable par les utilisateurs, avec des détails sur les données de prix tels que la source du fournisseur et la logique d'agrégation entièrement observables à tout moment.</p>
 <h2 id="innovation-continue-dans-les-services-oracle">Innovation Continue dans les Services Oracle</h2>
-<p>Alors que ChainLink reste une référence en matière de fiabilité des données DeFi, SOFA explore en permanence et se tient informé des dernières innovations dans les services oracle. Nous sommes conscients de la dépendance excessive à des sources de fournisseurs limitées et nous <strong>nous efforcerons de diversifier nos entrées de protocole autant que technologiquement possible</strong>.</p>
+<p>Alors que ChainLink reste une référence en matière de fiabilité des données DeFi, SOFA explore en permanence et se tient informé des dernières innovations dans les services oracle. Nous sommes conscients de la dépendance excessive à des sources de fournisseurs limitées et nous nous efforcerons de diversifier nos entrées de protocole autant que technologiquement possible.</p>
 <p>À long terme, SOFA s'efforce d'offrir aux utilisateurs un système d'acquisition de données robuste, transparent, décentralisé et durable qui puisse protéger les intérêts des utilisateurs tout en garantissant la longévité opérationnelle.</p>
 
                                 
@@ -629,7 +687,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Construction d'oracle","level":"1.6.3","depth":2,"next":{"title":"Considérations sur le règlement en chaîne","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"previous":{"title":"Définir votre préférence de risque","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"fr","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/oracle.md","mtime":"2026-12-04T09:01:40.756Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"fr"}});
+            gitbook.page.hasChanged({"page":{"description":"Dans le monde des cryptomonnaies et de la DeFi, obtenir des données hors chaîne de manière rapide et précise est crucial.","title":"Construction d'oracle","level":"1.6.3","depth":2,"next":{"title":"Considérations sur le règlement en chaîne","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"previous":{"title":"Définir votre préférence de risque","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"fr","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/oracle.md","mtime":"2026-12-04T09:59:20.103Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"fr"}});
         });
     </script>
 </div>

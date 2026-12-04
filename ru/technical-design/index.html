@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Технический дизайн · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="Протокол SOFA изначально будет сосредоточен на расчетах и токенизации криптовалютных структурированных продуктов в качестве нашего подтверждения концепции.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Добро пожаловать в протоколы SOFA 🌏
+                    Добро пожаловать в протоколы SOFA
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    Заработок
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    Скачок
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Получение ваших вознаграждений $RCH! 🎁
+                    Получение ваших вознаграждений $RCH!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="automator.html">
             
                     
-                    Автоматизатор
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    Dual Currency
             
                 </a>
             
@@ -380,7 +393,7 @@
                 <a href="../tokenomics/rch-scenario.html">
             
                     
-                    Гипотетический сценарий $RCH (LP + Кумулятивныеairdrops)
+                    Гипотетический сценарий обращения $RCH (LP + накопленные аирдропы)
             
                 </a>
             
@@ -398,7 +411,7 @@
                 <a href="../sofa-point/">
             
                     
-                    $SOFA Очки
+                    Очки $SOFA
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    Smart Trend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    Общий интерфейс
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="../developer/subgraphs.html">
@@ -477,7 +535,7 @@
                 <a href="../developer/contracts.html">
             
                     
-                    Контракты на развертывание
+                    Развернутые контракты
             
                 </a>
             
@@ -561,41 +619,41 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h2 id="объем-продукта">Объем продукта</h2>
-<p>Протокол SOFA будет <strong>изначально сосредоточен на расчетах и токенизации крипто структурированных продуктов</strong> в качестве нашего доказательства концепции. Мы выбираем «менее пройденный путь», чтобы сначала атаковать самые сложные продукты, где успешное развертывание приведет к быстрому расширению на все другие классы криптоактивов. Протокол SOFA будет запущен на <strong>Ethereum и других L1 EVM блокчейнах</strong> для начала.</p>
+                                <h2 id="охват-продуктов">Охват продуктов</h2>
+<p>Протокол SOFA изначально будет сосредоточен на расчетах и токенизации криптовалютных структурированных продуктов в качестве нашего подтверждения концепции. Мы выбираем «менее хоженый путь», чтобы сначала взяться за самые сложные продукты, где успешное развертывание приведет к быстрому расширению на все другие классы криптоактивов. Протокол SOFA для начала будет запущен на <strong>Ethereum и других L1 EVM блокчейнах</strong>.</p>
 <h2 id="рабочий-процесс-протокола">Рабочий процесс протокола</h2>
-<p><img src="../../static/draw4.png" alt=""></img></p>
-<p>Общий обзор типичного выполнения сделки через SOFA выглядит следующим образом:</p>
+<p><img src="../../static/draw4.png" alt="Рабочий процесс протокола"></img></p>
+<p>Общий обзор типичного исполнения сделки через SOFA выглядит следующим образом:</p>
 <ul>
-<li>Участвующие институциональные маркет-мейкеры постоянно передают исполняемые цены на структурированные продукты в dApp протокола</li>
-<li>Пользователь выбирает и выполняет покупку конкретного структурированного продукта на основе показанной цены</li>
-<li>Активы пользователя отправляются и блокируются в DeFi хранилище продукта</li>
-<li>Максимальная премия маркет-мейкера также отправляется и блокируется в хранилище<ul>
-<li><em>Примечание: транзакция не будет выполнена, если любая из сторон не предоставит свои необходимые активы на этом этапе</em></li>
+<li>Участвующие институциональные маркетмейкеры постоянно транслируют исполняемые цены на структурированные продукты в dApp протокола</li>
+<li>Пользователь выбирает и исполняет покупку конкретного структурированного продукта на основе показанной цены</li>
+<li>Внесенные пользователем активы отправляются и блокируются в DeFi-хранилище продукта</li>
+<li>Максимальная сумма премии маркетмейкера также отправляется и блокируется в хранилище<ul>
+<li><em>Примечание: транзакция не будет исполнена, если любая из сторон не предоставит свои необходимые активы на этом этапе</em></li>
 </ul>
 </li>
-<li>Соответствующие токены позиции (ссылающиеся на детали актива) будут созданы как для пользователя, так и для маркет-мейкера, свободно передаваемые как любой обычный токен ERC-20 на любой другой кошелек</li>
+<li>Соответствующие Токены Позиции (ссылающиеся на детали актива) будут выпущены как для пользователя, так и для маркетмейкера, и их можно свободно передавать, как любой обычный токен ERC-20, на любой другой кошелек</li>
 </ul>
-<p><img src="../../static/TnMSbh4G7oO4fDxf7FbuTkh2sbe.png" alt=""></img></p>
+<p><img src="../../static/TnMSbh4G7oO4fDxf7FbuTkh2sbe.png" alt="Рабочий процесс протокола"></img></p>
 <ul>
-<li><strong>Только для структур 'Earn',</strong> залог в хранилище будет ставиться в зрелые и безопасные протоколы получения дохода, такие как Compound, AAVE и т.д., чтобы зарабатывать базовый уровень процентов для пользователей<ul>
-<li>На этот шаг будет наложено дополнительное тщательное внимание, с теми направлениями, которые могут быть выбраны голосованием держателей токенов управления</li>
+<li><strong>Только для структур «Earn»</strong> обеспечение в хранилище будет размещаться в зрелых и безопасных доходных протоколах, таких как Compound, AAVE и т.д., чтобы зарабатывать базовый уровень процентов для пользователей<ul>
+<li>Этому шагу будет уделяться особо тщательное внимание, а допустимые направления размещения будут определяться голосованием держателей токенов управления</li>
 </ul>
 </li>
 </ul>
-<p><img src="../../static/Stosbf6jcoxtvyxnO3OuSb9XsPf.png" alt=""></img></p>
+<p><img src="../../static/Stosbf6jcoxtvyxnO3OuSb9XsPf.png" alt="Рабочий процесс протокола"></img></p>
 <ul>
-<li>Наконец, по истечении срока действия продукта соответствующий платеж будет выпущен и доступен для получения в хранилище как пользователем, так и маркет-мейкером<ul>
-<li>Если соответствующие токены позиции будут переданы в новый кошелек, владелец адреса сможет получить актив в любое время после истечения срока</li>
+<li>Наконец, по истечении срока действия продукта соответствующая выплата будет высвобождена и доступна для получения в хранилище как пользователем, так и маркетмейкером<ul>
+<li>Если соответствующие Токены Позиции будут переданы на новый кошелек, получить актив в любое время после истечения срока сможет владелец этого адреса</li>
 </ul>
 </li>
 </ul>
 <h2 id="стандарты-токенов-erc-1155">Стандарты токенов (ERC-1155)</h2>
-<p><strong>Протокол SOFA токенизирует заблокированные на цепи позиции пользователей через стандарт много-токенов ERC-1155, записывая важные детали позиции, такие как [Срок действия], [Якорные цены], [Переключатель маркет-мейкера/покупателя] и другие поля, относящиеся к рассматриваемому инструменту</strong>.</p>
-<p><img src="../../static/UhIbbGdnioqb4pxRiouubc9fsOg.png" alt=""></img></p>
-<p>По сравнению с обычными стандартами токенов для одного актива, ERC-1155 позволяет создавать и управлять несколькими типами токенов в рамках одного контракта, поддерживая каждый тип токена с различными свойствами. Позиции с одинаковыми параметрами все еще могут быть объединены или разделены, при этом обеспечивая передачи так же удобно, как стандартные токены ERC-20. <strong>Эта инновация находит баланс между широкой совместимостью активов, высокой гибкостью и эффективностью газа</strong>.</p>
-<p><img src="../../static/DkgrbQ5FDo5ZyxxdZvmuoixCsee.png" alt=""></img></p>
-<p>Токены позиции с одинаковой ценой исполнения и временем истечения являются взаимозаменяемыми, как любой стандартный токен, и могут быть урегулированы пакетно в одной операции, что позволяет значительно сэкономить на газе.</p>
+<p>Протокол SOFA токенизирует заблокированные в блокчейне позиции пользователей через мультитокенный стандарт ERC-1155, записывая важные детали позиции, такие как [Срок действия], [Якорные цены], [Переключатель мейкер/тейкер] и другие поля, относящиеся к рассматриваемому инструменту.</p>
+<p><img src="../../static/UhIbbGdnioqb4pxRiouubc9fsOg.png" alt="Стандарты токенов (ERC-1155)"></img></p>
+<p>По сравнению с обычными стандартами токенов для одного актива, ERC-1155 позволяет создавать несколько типов токенов и управлять ими в рамках одного контракта, причем каждый тип токена может иметь различные свойства. Позиции с одинаковыми параметрами по-прежнему могут быть объединены или разделены, при этом переводы выполняются так же удобно, как со стандартными токенами ERC-20. Эта инновация находит баланс между широкой совместимостью активов, высокой гибкостью и эффективностью расхода газа.</p>
+<p><img src="../../static/DkgrbQ5FDo5ZyxxdZvmuoixCsee.png" alt="Стандарты токенов (ERC-1155)"></img></p>
+<p>Токены Позиции с одинаковой ценой страйка и временем истечения являются взаимозаменяемыми, как любой стандартный токен, и могут быть рассчитаны пакетно в одной операции, что позволяет значительно сэкономить на газе.</p>
 
                                 
                                 </section>
@@ -623,7 +681,7 @@
 
             
                 
-                <a href="../user-guide/claim.html" class="navigation navigation-prev " aria-label="Previous page: Получение ваших вознаграждений $RCH! 🎁">
+                <a href="../user-guide/claim.html" class="navigation navigation-prev " aria-label="Previous page: Получение ваших вознаграждений $RCH!">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
@@ -639,7 +697,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Технический дизайн","level":"1.6","depth":1,"next":{"title":"Классификация хранилищ","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},"previous":{"title":"Получение ваших вознаграждений $RCH! 🎁","level":"1.5.3","depth":2,"path":"user-guide/claim.md","ref":"user-guide/claim.md","articles":[]},"articles":[{"title":"Классификация хранилищ","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"Определение вашего уровня риска","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"Конструкция оракула","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"Соображения по расчетам в блокчейне","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"Комиссии протокола","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Автоматизатор","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ru","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/README.md","mtime":"2026-12-04T09:01:40.762Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ru"}});
+            gitbook.page.hasChanged({"page":{"description":"Протокол SOFA изначально будет сосредоточен на расчетах и токенизации криптовалютных структурированных продуктов в качестве нашего подтверждения концепции.","title":"Технический дизайн","level":"1.6","depth":1,"next":{"title":"Классификация хранилищ","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},"previous":{"title":"Получение ваших вознаграждений $RCH!","level":"1.5.3","depth":2,"path":"user-guide/claim.md","ref":"user-guide/claim.md","articles":[]},"articles":[{"title":"Классификация хранилищ","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"Определение вашего уровня риска","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"Конструкция оракула","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"Соображения по расчетам в блокчейне","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"Комиссии протокола","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"Dual Currency","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ru","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/README.md","mtime":"2026-12-04T09:59:20.108Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ru"}});
         });
     </script>
 </div>

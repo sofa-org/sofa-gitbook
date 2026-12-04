@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>시장 조성자 공개 API · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="우리의 RFQ 플랫폼은 요청을 승인하기 위해 파트너 서명이 필요하며, 그 뒤에 검증 절차가 이어집니다.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA 프로토콜에 오신 것을 환영합니다 🌏
+                    SOFA 프로토콜에 오신 것을 환영합니다
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    수익 얻기
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    서지
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 보상 청구하기! 🎁
+                    $RCH 보상 청구하기!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    자동화기
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    이중 통화
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="dapp-open-apis-dnt.html">
+            
+                <a href="dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="dapp-open-apis-smart-trend.html">
+            
+                <a href="dapp-open-apis-smart-trend.html">
+            
+                    
+                    스마트 트렌드
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="dapp-open-apis-generic.html">
+            
+                <a href="dapp-open-apis-generic.html">
+            
+                    
+                    일반 인터페이스
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="subgraphs.html">
@@ -584,28 +642,28 @@
 <tbody>
 <tr>
 <td>H-Request-Id</td>
-<td>문자열</td>
-<td>[헤더]요청 ID, 고유</td>
+<td>string</td>
+<td>[Header]요청 ID, 고유</td>
 </tr>
 <tr>
 <td>H-Api-Key</td>
-<td>문자열</td>
-<td>[헤더]API 키</td>
+<td>string</td>
+<td>[Header]API 키</td>
 </tr>
 <tr>
 <td>H-Timestamp</td>
-<td>긴</td>
-<td>[헤더]유효한 타임스탬프, 예: 1672387200000</td>
+<td>long</td>
+<td>[Header]유효한 타임스탬프，예: 1672387200000</td>
 </tr>
 <tr>
 <td>H-Nonce</td>
-<td>문자열</td>
-<td>[헤더]무작위 문자열</td>
+<td>string</td>
+<td>[Header]무작위 문자열</td>
 </tr>
 <tr>
 <td>Authorization</td>
-<td>문자열</td>
-<td>[헤더]서명, 예: [mm_id]-hmac-sha256 서명</td>
+<td>string</td>
+<td>[Header]서명，예：[mm_id]-hmac-sha256 signature</td>
 </tr>
 </tbody>
 </table>
@@ -620,42 +678,46 @@
 </thead>
 <tbody>
 <tr>
-<td>코드</td>
-<td>정수</td>
-<td>[본문]오류 코드</td>
+<td>code</td>
+<td>integer</td>
+<td>[Body]오류 코드</td>
 </tr>
 <tr>
-<td>메시지</td>
-<td>문자열</td>
-<td>[본문]오류 이유</td>
+<td>message</td>
+<td>string</td>
+<td>[Body]오류 이유</td>
 </tr>
 <tr>
-<td>값</td>
+<td>value</td>
 <td>T</td>
-<td>[본문]결과</td>
+<td>[Body]결과</td>
 </tr>
 </tbody>
 </table>
 <h3 id="서명-생성">서명 생성</h3>
-<p>우리의 RFQ 플랫폼은 요청을 승인하기 위해 파트너 서명이 필요하며, 그 뒤에 검증 절차가 이어집니다. 검증 실패 시 플랫폼은 <code>401</code> Unauthorized 응답으로 거부됩니다.</p>
+<p>우리의 RFQ 플랫폼은 요청을 승인하기 위해 파트너 서명이 필요하며, 그 뒤에 검증 절차가 이어집니다. 검증에 실패하면 플랫폼은 <code>401</code> Unauthorized 응답으로 요청을 거부합니다.</p>
 <h4 id="서명-문자열-구성">서명 문자열 구성:</h4>
 <p>서명 문자열은 다섯 개의 줄로 구성되며, 각 줄은 하나의 매개변수를 나타냅니다. 각 줄은 세미콜론으로 끝나며, 마지막 줄도 포함됩니다. 유효한 타임스탬프와 요청 논스는 각각 헤더의 <code>H-Timestamp</code> 및 <code>H-Nonce</code> 매개변수에서 가져옵니다.</p>
-<pre><code>Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
-</code></pre><h4 id="서명-채우기">서명 채우기</h4>
+<pre><code class="lang-text">Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
+</code></pre>
+<h4 id="서명-채우기">서명 채우기</h4>
 <p><code>SecretKey</code>를 사용하여 <code>StringToSign</code>을 <code>HMAC-SHA256</code>으로 암호화합니다.</p>
-<pre><code>StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
+<pre><code class="lang-text">StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
 Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign ) );
-</code></pre><h4 id="http-헤더-설정">HTTP 헤더 설정</h4>
+</code></pre>
+<h4 id="http-헤더-설정">HTTP 헤더 설정</h4>
 <p>요청은 <code>HTTP Authorization</code> 헤더를 통해 서명을 전송합니다. <code>Authorization header</code>는 두 부분으로 구성됩니다: <strong>인증 유형</strong>과 <strong>서명 정보</strong>.</p>
-<pre><code>Authorization: AuthenticationType SignatureInformation
-</code></pre><ol>
+<pre><code class="lang-http"><span class="hljs-attribute">Authorization</span><span class="hljs-punctuation">: </span>AuthenticationType SignatureInformation
+</code></pre>
+<ol>
 <li>인증 유형: <code>[mm_id]-hmac-sha256</code></li>
 <li>서명 정보: <code>Signature</code></li>
 </ol>
-<pre><code>Authorization: [mm_id]-hmac-sha256 Signature
-</code></pre><p><em>참고:</em></p>
+<pre><code class="lang-http"><span class="hljs-attribute">Authorization</span><span class="hljs-punctuation">: </span>[mm_id]-hmac-sha256 Signature
+</code></pre>
+<p><em>참고:</em></p>
 <ul>
-<li>요청 방법은 대문자로 작성해야 합니다.</li>
+<li>요청 메서드는 대문자로 작성해야 합니다.</li>
 <li>서명에 사용되는 <code>RequestBody</code>는 요청 본문의 내용과 일치해야 합니다.</li>
 <li>GET 및 DELETE 요청의 경우, <code>URI</code>는 요청 매개변수를 포함해야 합니다 (예: /api/v1/result?orderId=123).<ul>
 <li>요청 본문이 없는 경우(일반적으로 GET 요청의 경우), 요청 본문은 빈 문자열("")이어야 합니다.</li>
@@ -665,8 +727,9 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 </ul>
 <h2 id="rfq">RFQ</h2>
 <h3 id="dnt-rfq-견적-제공">DNT RFQ 견적 제공</h3>
-<pre><code>GET rfq/dnt/quote
-</code></pre><p><strong>매개변수</strong></p>
+<pre><code class="lang-http">GET rfq/dnt/quote
+</code></pre>
+<p><strong>매개변수</strong></p>
 <table>
 <thead>
 <tr>
@@ -693,7 +756,7 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <td>expiry</td>
 <td>true</td>
 <td>long</td>
-<td>만료 시간(초 단위 타임스탬프), 예: 1672387200</td>
+<td>만료 시간(초 단위 타임스탬프)，예: 1672387200</td>
 </tr>
 <tr>
 <td>lowerBarrier</td>
@@ -723,19 +786,19 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <td>protectedFundingAmount</td>
 <td>false</td>
 <td>number</td>
-<td>보호된 이자(위험이 있을 경우 null)</td>
+<td>보호된 이자（RISKY일 때 null）</td>
 </tr>
 <tr>
 <td>deadline</td>
 <td>true</td>
 <td>long</td>
-<td>견적 마감 시간, 예: 1672387200</td>
+<td>견적 마감 시간，예: 1672387200</td>
 </tr>
 <tr>
 <td>takerWallet</td>
 <td>false</td>
 <td>string</td>
-<td>수취인 지갑 주소</td>
+<td>테이커 지갑 주소</td>
 </tr>
 <tr>
 <td>anchorPricesDecimal</td>
@@ -777,7 +840,7 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <td>depositCoin</td>
 <td>true</td>
 <td>string</td>
-<td>DNT 구독을 위해 지불된 프리미엄의 통화/코인</td>
+<td>DNT 구독을 위해 지불된 프리미엄의 통화 / 코인</td>
 </tr>
 <tr>
 <td>tradingFeeRate</td>
@@ -795,7 +858,7 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <td>riskType</td>
 <td>true</td>
 <td>string</td>
-<td>유형: PROTECTED, RISKY</td>
+<td>유형：PROTECTED, RISKY</td>
 </tr>
 </tbody>
 </table>
@@ -827,7 +890,7 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <tr>
 <td>expiry</td>
 <td>long</td>
-<td>만료 타임스탬프, 예: 1672387200</td>
+<td>만료 타임스탬프，예: 1672387200</td>
 </tr>
 <tr>
 <td>anchorPrices</td>
@@ -842,23 +905,45 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <tr>
 <td>totalCollateral</td>
 <td>string</td>
+<td></td>
+</tr>
+<tr>
+<td>collateralAtRisk</td>
+<td>string</td>
+<td>E18</td>
+</tr>
+<tr>
+<td>makerBalanceThreshold</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td>deadline</td>
+<td>long</td>
+<td>견적 마감 타임스탬프</td>
+</tr>
+<tr>
+<td>makerWallet</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td>signature</td>
+<td>string</td>
+<td>.</td>
 </tr>
 </tbody>
 </table>
-<p>| collateralAtRisk           | string       | E18                                |
-| makerBalanceThreshold      | string       |                                    |
-| deadline                   | long         | 견적 마감 타임스탬프               |
-| makerWallet                | string       |                                    |
-| signature                  | string       | .                                   |</p>
-<p>Note:</p>
+<p>참고:</p>
 <ol>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>c</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>A</mi><mi>t</mi><mi>R</mi><mi>i</mi><mi>s</mi><mi>k</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>=</mo><mo>=</mo><mi>p</mi><mi>r</mi><mi>e</mi><mi>m</mi><mi>i</mi><mi>u</mi><mi>m</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">collateralAtRisk - makerCollateral ==  premiumAmount</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">c</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">A</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.00773em;">R</span><span class="mord mathit">i</span><span class="mord mathit">s</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mrel">=</span><span class="mrel">=</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit">m</span><span class="mord mathit">i</span><span class="mord mathit">u</span><span class="mord mathit">m</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>=</mo><mo>=</mo><mi>d</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">totalCollateral - makerCollateral == depositAmount</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">t</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mrel">=</span><span class="mrel">=</span><span class="mord mathit">d</span><span class="mord mathit">e</span><span class="mord mathit">p</span><span class="mord mathit">o</span><span class="mord mathit">s</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span></span></span></span></li>
 </ol>
 <p><strong>예시</strong></p>
 <p>요청 URL</p>
-<pre><code>rfq/dnt/quote
-</code></pre><p>매개변수</p>
+<pre><code class="lang-http">rfq/dnt/quote
+</code></pre>
+<p>매개변수</p>
 <pre><code class="lang-json">{
     <span class="hljs-string">"rfqId"</span>:<span class="hljs-number">1233992</span>,
     <span class="hljs-string">"apy"</span>:<span class="hljs-number">0.25</span>,
@@ -874,10 +959,10 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
     <span class="hljs-string">"signature"</span>:<span class="hljs-string">"dsdkksdsksdk"</span>
 }
 </code></pre>
-<h3 id="상승하락-추세-rfq-견적-제공">상승/하락 추세 RFQ 견적 제공</h3>
-<pre><code>
-GET rfq/smart-trend/quote
-</code></pre><p><strong>매개변수</strong></p>
+<h3 id="bullbear-trend-rfq-견적-제공">Bull/Bear Trend RFQ 견적 제공</h3>
+<pre><code class="lang-http">GET rfq/smart-trend/quote
+</code></pre>
+<p><strong>매개변수</strong></p>
 <table>
 <thead>
 <tr>
@@ -904,13 +989,13 @@ GET rfq/smart-trend/quote
 <td>expiry</td>
 <td>true</td>
 <td>long</td>
-<td>만료 시간(초 단위 타임스탬프), 예: 1672387200</td>
+<td>만료 시간(초 단위 타임스탬프)，예: 1672387200</td>
 </tr>
 <tr>
 <td>direction</td>
 <td>true</td>
 <td>string</td>
-<td>상승 / 하락</td>
+<td>BULLISH / BEARISH</td>
 </tr>
 <tr>
 <td>lowerStrike</td>
@@ -940,13 +1025,13 @@ GET rfq/smart-trend/quote
 <td>protectedFundingAmount</td>
 <td>false</td>
 <td>number</td>
-<td>보호된 이자(위험이 있을 경우 null)</td>
+<td>보호된 이자（RISKY일 때 null）</td>
 </tr>
 <tr>
 <td>deadline</td>
 <td>true</td>
 <td>long</td>
-<td>견적 마감 시간, 예: 1672387200</td>
+<td>견적 마감 시간，예: 1672387200</td>
 </tr>
 <tr>
 <td>takerWallet</td>
@@ -1006,13 +1091,13 @@ GET rfq/smart-trend/quote
 <td>depositCoin</td>
 <td>true</td>
 <td>string</td>
-<td>스마트 트렌드 구독을 위해 지불된 프리미엄의 통화 / 코인</td>
+<td>Smart Trend 구독을 위해 지불된 프리미엄의 통화 / 코인</td>
 </tr>
 <tr>
 <td>riskType</td>
 <td>true</td>
 <td>string</td>
-<td>유형: 보호됨, 위험 있음</td>
+<td>유형：PROTECTED, RISKY</td>
 </tr>
 </tbody>
 </table>
@@ -1044,7 +1129,7 @@ GET rfq/smart-trend/quote
 <tr>
 <td>expiry</td>
 <td>long</td>
-<td>만료 타임스탬프, 예: 1672387200</td>
+<td>만료 타임스탬프，예: 1672387200</td>
 </tr>
 <tr>
 <td>anchorPrices</td>
@@ -1083,7 +1168,7 @@ GET rfq/smart-trend/quote
 </tr>
 </tbody>
 </table>
-<p>Note:</p>
+<p>참고:</p>
 <ul>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>P</mi><mi>r</mi><mi>e</mi><mi>m</mi><mi>i</mi><mi>u</mi><mi>m</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>B</mi><mi>o</mi><mi>o</mi><mi>k</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>Q</mi><mi>u</mi><mi>a</mi><mi>n</mi><mi>t</mi><mi>i</mi><mi>t</mi><mi>y</mi><mo>∗</mo><mi>U</mi><mi>n</mi><mi>i</mi><mi>t</mi><mi>Q</mi><mi>u</mi><mi>o</mi><mi>t</mi><mi>e</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi></mrow><annotation encoding="application/x-tex">PremiumAmount = BookingQuantity * UnitQuotePrice</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit">m</span><span class="mord mathit">i</span><span class="mord mathit">u</span><span class="mord mathit">m</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit" style="margin-right:0.05017em;">B</span><span class="mord mathit">o</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">i</span><span class="mord mathit">n</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">Q</span><span class="mord mathit">u</span><span class="mord mathit">a</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.03588em;">y</span><span class="mbin">∗</span><span class="mord mathit" style="margin-right:0.10903em;">U</span><span class="mord mathit">n</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">Q</span><span class="mord mathit">u</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>M</mi><mi>a</mi><mi>x</mi><mi>P</mi><mi>a</mi><mi>y</mi><mi>o</mi><mi>u</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>B</mi><mi>o</mi><mi>o</mi><mi>k</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>Q</mi><mi>u</mi><mi>a</mi><mi>n</mi><mi>t</mi><mi>i</mi><mi>t</mi><mi>y</mi><mo>∗</mo><mo>(</mo><mi>u</mi><mi>p</mi><mi>p</mi><mi>e</mi><mi>r</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mo>−</mo><mi>l</mi><mi>o</mi><mi>w</mi><mi>e</mi><mi>r</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mo>)</mo></mrow><annotation encoding="application/x-tex">MaxPayoutAmount = BookingQuantity * (upperStrike - lowerStrike)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.75em;"></span><span class="strut bottom" style="height:1em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord mathit" style="margin-right:0.10903em;">M</span><span class="mord mathit">a</span><span class="mord mathit">x</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03588em;">y</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit" style="margin-right:0.05017em;">B</span><span class="mord mathit">o</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">i</span><span class="mord mathit">n</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">Q</span><span class="mord mathit">u</span><span class="mord mathit">a</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.03588em;">y</span><span class="mbin">∗</span><span class="mopen">(</span><span class="mord mathit">u</span><span class="mord mathit">p</span><span class="mord mathit">p</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02691em;">w</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mclose">)</span></span></span></span></li>
@@ -1094,16 +1179,17 @@ GET rfq/smart-trend/quote
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>=</mo><mi>d</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>+</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">totalCollateral = depositAmount + makerCollateral</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">t</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mrel">=</span><span class="mord mathit">d</span><span class="mord mathit">e</span><span class="mord mathit">p</span><span class="mord mathit">o</span><span class="mord mathit">s</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mbin">+</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>a</mi><mi>n</mi><mi>c</mi><mi>h</mi><mi>o</mi><mi>r</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi><mi>s</mi><mo>=</mo><mo>[</mo><mi>l</mi><mi>o</mi><mi>w</mi><mi>e</mi><mi>r</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mo separator="true">,</mo><mi>u</mi><mi>p</mi><mi>p</mi><mi>e</mi><mi>r</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mo>]</mo></mrow><annotation encoding="application/x-tex">anchorPrices = [lowerStrike, upperStrike]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.75em;"></span><span class="strut bottom" style="height:1em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord mathit">a</span><span class="mord mathit">n</span><span class="mord mathit">c</span><span class="mord mathit">h</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span><span class="mord mathit">s</span><span class="mrel">=</span><span class="mopen">[</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02691em;">w</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mpunct">,</span><span class="mord mathit">u</span><span class="mord mathit">p</span><span class="mord mathit">p</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mclose">]</span></span></span></span></li>
 </ul>
-<h3 id="이중-rfq-견적-제공">이중 RFQ 견적 제공</h3>
-<pre><code>GET rfq/dual/quote
-</code></pre><p><strong>매개변수</strong></p>
+<h3 id="dual-rfq-견적-제공">Dual RFQ 견적 제공</h3>
+<pre><code class="lang-http">GET rfq/dual/quote
+</code></pre>
+<p><strong>매개변수</strong></p>
 <table>
 <thead>
 <tr>
-<th>name</th>
-<th>required</th>
-<th>type</th>
-<th>description</th>
+<th>이름</th>
+<th>필수</th>
+<th>유형</th>
+<th>설명</th>
 </tr>
 </thead>
 <tbody>
@@ -1123,7 +1209,7 @@ GET rfq/smart-trend/quote
 <td>expiry</td>
 <td>true</td>
 <td>long</td>
-<td>만료 시간(초 단위 타임스탬프), 예: 1672387200</td>
+<td>만료 시간(초 단위 타임스탬프)，예: 1672387200</td>
 </tr>
 <tr>
 <td>strike</td>
@@ -1147,7 +1233,7 @@ GET rfq/smart-trend/quote
 <td>deadline</td>
 <td>true</td>
 <td>long</td>
-<td>견적 마감, 예: 1672387200</td>
+<td>견적 마감 시간，예: 1672387200</td>
 </tr>
 <tr>
 <td>refDateTime</td>
@@ -1183,7 +1269,7 @@ GET rfq/smart-trend/quote
 <td>underlyingPair</td>
 <td>true</td>
 <td>string</td>
-<td>기초 자산 쌍, 예: BTC-USDT</td>
+<td>기초 쌍, 예: BTC-USDT</td>
 </tr>
 <tr>
 <td>trackingSource</td>
@@ -1195,7 +1281,7 @@ GET rfq/smart-trend/quote
 <td>depositCoin</td>
 <td>true</td>
 <td>string</td>
-<td>이중 구독을 위해 지불된 프리미엄의 통화 / 코인</td>
+<td>Dual 구독을 위해 지불된 프리미엄의 통화 / 코인</td>
 </tr>
 <tr>
 <td>depositCoinTokenAddress</td>
@@ -1217,13 +1303,13 @@ GET rfq/smart-trend/quote
 </tr>
 </tbody>
 </table>
-<p><strong>Response</strong></p>
+<p><strong>응답</strong></p>
 <table>
 <thead>
 <tr>
-<th>name</th>
-<th>type</th>
-<th>description</th>
+<th>이름</th>
+<th>유형</th>
+<th>설명</th>
 </tr>
 </thead>
 <tbody>
@@ -1245,7 +1331,7 @@ GET rfq/smart-trend/quote
 <tr>
 <td>expiry</td>
 <td>long</td>
-<td>만료 타임스탬프, 예: 1672387200</td>
+<td>만료 타임스탬프，예: 1672387200</td>
 </tr>
 <tr>
 <td>anchorPrice</td>
@@ -1279,65 +1365,65 @@ GET rfq/smart-trend/quote
 </tr>
 </tbody>
 </table>
-<h2 id="appendix">Appendix</h2>
+<h2 id="부록">부록</h2>
 <table>
 <thead>
 <tr>
-<th>Code</th>
-<th>Message</th>
+<th>코드</th>
+<th>메시지</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1000</td>
-<td>시스템 오류입니다.</td>
+<td>system error.</td>
 </tr>
 <tr>
 <td>2001</td>
-<td>서명 오류입니다.</td>
+<td>sign error.</td>
 </tr>
 <tr>
 <td>2002</td>
-<td>매개변수 오류입니다.</td>
+<td>param error.</td>
 </tr>
 <tr>
 <td>3001</td>
-<td>요청한 정보가 존재하지 않습니다.</td>
+<td>Requested information does not exist.</td>
 </tr>
 <tr>
 <td>3002</td>
-<td>입금 금액이 <em>depositRange</em>를 벗어났습니다.</td>
+<td>Deposit amount is outside <em>depositRange</em>.</td>
 </tr>
 <tr>
 <td>3003</td>
-<td>최대 구독 한도에 도달했습니다.</td>
+<td>Maximum subscriptions limit is reached.</td>
 </tr>
 <tr>
 <td>3004</td>
-<td>프리미엄 금액의 차이가 너무 커서 구독에 실패했습니다.</td>
+<td>Subscription failed due to too much difference in premiumAmount.</td>
 </tr>
 <tr>
 <td>3005</td>
-<td>견적에 실패했습니다.</td>
+<td>Quote failed.</td>
 </tr>
 <tr>
 <td>3006</td>
-<td>일시적으로 서비스를 제공하지 않습니다.</td>
+<td>Temporarily do not provide service.</td>
 </tr>
 <tr>
 <td>3007</td>
-<td>API 속도 제한을 초과했습니다. 속도를 줄여보세요.</td>
+<td>Api rate limit exceeded. Try slow down.</td>
 </tr>
 <tr>
 <td>3100</td>
-<td>주문 생성에 실패했습니다.</td>
+<td>Order creation failed.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Required Functions</strong>：</p>
+<p><strong>필수 함수</strong>：</p>
 <ul>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>p</mi><mi>r</mi><mi>e</mi><mi>m</mi><mi>i</mi><mi>u</mi><mi>m</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>c</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>A</mi><mi>t</mi><mi>R</mi><mi>i</mi><mi>s</mi><mi>k</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">premiumAmount = collateralAtRisk - makerCollateral</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit">m</span><span class="mord mathit">i</span><span class="mord mathit">u</span><span class="mord mathit">m</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit">c</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">A</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.00773em;">R</span><span class="mord mathit">i</span><span class="mord mathit">s</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span></span></span></span></li>
-<li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>d</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">depositAmount = totalCollater - makerCollateral</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">d</span><span class="mord mathit">e</span><span class="mord mathit">p</span><span class="mord mathit">o</span><span class="mord mathit">s</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit">t</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span></span></span></span></li>
+<li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>d</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">depositAmount = totalCollateral - makerCollateral</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">d</span><span class="mord mathit">e</span><span class="mord mathit">p</span><span class="mord mathit">o</span><span class="mord mathit">s</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit">t</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>b</mi><mi>o</mi><mi>o</mi><mi>k</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>Q</mi><mi>u</mi><mi>a</mi><mi>n</mi><mi>t</mi><mi>i</mi><mi>t</mi><mi>y</mi><mo>=</mo><mi>c</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>A</mi><mi>t</mi><mi>R</mi><mi>i</mi><mi>s</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">bookingQuantity = collateralAtRisk</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">b</span><span class="mord mathit">o</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">i</span><span class="mord mathit">n</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">Q</span><span class="mord mathit">u</span><span class="mord mathit">a</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.03588em;">y</span><span class="mrel">=</span><span class="mord mathit">c</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">A</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.00773em;">R</span><span class="mord mathit">i</span><span class="mord mathit">s</span><span class="mord mathit" style="margin-right:0.03148em;">k</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>p</mi><mi>r</mi><mi>o</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>e</mi><mi>d</mi><mi>F</mi><mi>u</mi><mi>n</mi><mi>d</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>p</mi><mi>r</mi><mi>o</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>e</mi><mi>d</mi><mi>F</mi><mi>u</mi><mi>n</mi><mi>d</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>A</mi><mi>P</mi><mi>Y</mi><mo>∗</mo><mo>(</mo><mi>e</mi><mi>x</mi><mi>p</mi><mi>D</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>T</mi><mi>i</mi><mi>m</mi><mi>e</mi><mo>−</mo><mi>r</mi><mi>e</mi><mi>f</mi><mi>D</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>T</mi><mi>i</mi><mi>m</mi><mi>e</mi><mo>)</mo><mi mathvariant="normal">/</mi><mn>3</mn><mn>6</mn><mn>5</mn></mrow><annotation encoding="application/x-tex">projectedFundingAmount = projectedFundingAPY * (expDateTime - refDateTime) / 365</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.75em;"></span><span class="strut bottom" style="height:1em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.05724em;">j</span><span class="mord mathit">e</span><span class="mord mathit">c</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit">d</span><span class="mord mathit" style="margin-right:0.13889em;">F</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">d</span><span class="mord mathit">i</span><span class="mord mathit">n</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.05724em;">j</span><span class="mord mathit">e</span><span class="mord mathit">c</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit">d</span><span class="mord mathit" style="margin-right:0.13889em;">F</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">d</span><span class="mord mathit">i</span><span class="mord mathit">n</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">A</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.22222em;">Y</span><span class="mbin">∗</span><span class="mopen">(</span><span class="mord mathit">e</span><span class="mord mathit">x</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">D</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">i</span><span class="mord mathit">m</span><span class="mord mathit">e</span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.10764em;">f</span><span class="mord mathit" style="margin-right:0.02778em;">D</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">i</span><span class="mord mathit">m</span><span class="mord mathit">e</span><span class="mclose">)</span><span class="mord mathrm">/</span><span class="mord mathrm">3</span><span class="mord mathrm">6</span><span class="mord mathrm">5</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>T</mi><mi>e</mi><mi>n</mi><mi>o</mi><mi>r</mi><mo>=</mo><mo>(</mo><mi>e</mi><mi>x</mi><mi>p</mi><mi>D</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>T</mi><mi>i</mi><mi>m</mi><mi>e</mi><mo>−</mo><mi>r</mi><mi>e</mi><mi>f</mi><mi>D</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>T</mi><mi>i</mi><mi>m</mi><mi>e</mi><mo>)</mo><mi mathvariant="normal">/</mi><mn>3</mn><mn>6</mn><mn>5</mn></mrow><annotation encoding="application/x-tex">Tenor = (expDateTime - refDateTime) / 365</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.75em;"></span><span class="strut bottom" style="height:1em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">e</span><span class="mord mathit">n</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mrel">=</span><span class="mopen">(</span><span class="mord mathit">e</span><span class="mord mathit">x</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">D</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">i</span><span class="mord mathit">m</span><span class="mord mathit">e</span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.10764em;">f</span><span class="mord mathit" style="margin-right:0.02778em;">D</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">i</span><span class="mord mathit">m</span><span class="mord mathit">e</span><span class="mclose">)</span><span class="mord mathrm">/</span><span class="mord mathrm">3</span><span class="mord mathrm">6</span><span class="mord mathrm">5</span></span></span></span></li>
@@ -1387,7 +1473,7 @@ GET rfq/smart-trend/quote
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"시장 조성자 공개 API","level":"1.11.1","depth":2,"next":{"title":"DAPP 공개 API","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[]},"previous":{"title":"개발자 문서","level":"1.11","depth":1,"path":"developer/README.md","ref":"developer/README.md","articles":[{"title":"시장 조성자 공개 API","level":"1.11.1","depth":2,"path":"developer/marketmaker-open-apis.md","ref":"developer/marketmaker-open-apis.md","articles":[]},{"title":"DAPP 공개 API","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[]},{"title":"서브그래프","level":"1.11.3","depth":2,"path":"developer/subgraphs.md","ref":"developer/subgraphs.md","articles":[]},{"title":"배포 계약","level":"1.11.4","depth":2,"path":"developer/contracts.md","ref":"developer/contracts.md","articles":[]},{"title":"시장 조성자 온보딩 프로세스","level":"1.11.5","depth":2,"path":"developer/marketmaker-onboarding-process.md","ref":"developer/marketmaker-onboarding-process.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ko","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"developer/marketmaker-open-apis.md","mtime":"2026-12-04T09:01:40.759Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ko"}});
+            gitbook.page.hasChanged({"page":{"description":"우리의 RFQ 플랫폼은 요청을 승인하기 위해 파트너 서명이 필요하며, 그 뒤에 검증 절차가 이어집니다.","title":"시장 조성자 공개 API","level":"1.11.1","depth":2,"next":{"title":"DAPP 공개 API","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[{"title":"DNT","level":"1.11.2.1","depth":3,"path":"developer/dapp-open-apis-dnt.md","ref":"developer/dapp-open-apis-dnt.md","articles":[]},{"title":"스마트 트렌드","level":"1.11.2.2","depth":3,"path":"developer/dapp-open-apis-smart-trend.md","ref":"developer/dapp-open-apis-smart-trend.md","articles":[]},{"title":"일반 인터페이스","level":"1.11.2.3","depth":3,"path":"developer/dapp-open-apis-generic.md","ref":"developer/dapp-open-apis-generic.md","articles":[]}]},"previous":{"title":"개발자 문서","level":"1.11","depth":1,"path":"developer/README.md","ref":"developer/README.md","articles":[{"title":"시장 조성자 공개 API","level":"1.11.1","depth":2,"path":"developer/marketmaker-open-apis.md","ref":"developer/marketmaker-open-apis.md","articles":[]},{"title":"DAPP 공개 API","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[{"title":"DNT","level":"1.11.2.1","depth":3,"path":"developer/dapp-open-apis-dnt.md","ref":"developer/dapp-open-apis-dnt.md","articles":[]},{"title":"스마트 트렌드","level":"1.11.2.2","depth":3,"path":"developer/dapp-open-apis-smart-trend.md","ref":"developer/dapp-open-apis-smart-trend.md","articles":[]},{"title":"일반 인터페이스","level":"1.11.2.3","depth":3,"path":"developer/dapp-open-apis-generic.md","ref":"developer/dapp-open-apis-generic.md","articles":[]}]},{"title":"서브그래프","level":"1.11.3","depth":2,"path":"developer/subgraphs.md","ref":"developer/subgraphs.md","articles":[]},{"title":"배포 계약","level":"1.11.4","depth":2,"path":"developer/contracts.md","ref":"developer/contracts.md","articles":[]},{"title":"시장 조성자 온보딩 프로세스","level":"1.11.5","depth":2,"path":"developer/marketmaker-onboarding-process.md","ref":"developer/marketmaker-onboarding-process.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ko","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"developer/marketmaker-open-apis.md","mtime":"2026-12-04T09:59:20.106Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ko"}});
         });
     </script>
 </div>

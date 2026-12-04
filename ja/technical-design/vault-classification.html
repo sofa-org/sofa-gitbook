@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>ボールト分類 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="ボールトコントラクトは ERC-1155 標準を使用して、同じ行使価格と満期を持つポジショントークンの代替可能性をサポートします。">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA プロトコルへようこそ 🌏
+                    SOFA プロトコルへようこそ
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    稼ぐ
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    サージ
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 報酬の請求！ 🎁
+                    $RCH 報酬の請求！
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="automator.html">
             
                     
-                    オートメーター
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    デュアルカレンシー
             
                 </a>
             
@@ -438,7 +451,7 @@
                 <a href="../developer/marketmaker-open-apis.html">
             
                     
-                    マーケットメイカーオープンAPI
+                    マーケットメイカーオープン API
             
                 </a>
             
@@ -451,11 +464,56 @@
                 <a href="../developer/dapp-open-apis.html">
             
                     
-                    DAPP オープンAPI
+                    DAPP オープン API
             
                 </a>
             
 
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    スマートトレンド
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    汎用インターフェース
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -477,7 +535,7 @@
                 <a href="../developer/contracts.html">
             
                     
-                    デプロイメント契約
+                    デプロイ済みコントラクト
             
                 </a>
             
@@ -561,34 +619,127 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="バルト分類">バルト分類</h1>
-<p>バルト契約はERC-1155標準を使用して、<strong>同じ行使価格と満期のポジショントークンの流動性をサポートします</strong>。異なる行使価格または満期のトークンは異なるトークンID（つまり、NFTのようなもの）を持ちますが、同じバルト契約の下に含まれます。</p>
-<p>SOFAプロトコルは、<strong>任意の構造化商品タイプと担保通貨をサポートする柔軟性を持つように設計されています</strong>が、基礎となる商品が「元本保護」機能を含むかどうかで区別されます。そのため、私たちの<strong>バルト設計は「Earn」と「Surge」という2つの主要な自己説明的な商品カテゴリに分かれています</strong>。</p>
-<p>SOFAローンチ時のバルト分類の例</p>
-<p><img src="../../static/NON1bznnEocSeJxK0mAuxBR0sqh.png" alt=""></img></p>
+                                <h1 id="ボールト分類">ボールト分類</h1>
+<p>ボールトコントラクトは ERC-1155 標準を使用して、同じ行使価格と満期のポジショントークンの代替可能性をサポートします。異なる行使価格または満期のトークンは異なるトークン ID（つまり、NFT のようなもの）を持ちますが、同じボールトコントラクトの下に含まれます。</p>
+<p>SOFA プロトコルは、任意の構造化商品タイプと担保通貨をサポートする柔軟性を持つように設計されていますが、基礎となる商品が「元本保護」機能を含むかどうかで区別されます。そのため、私たちのボールト設計は「Earn」と「Surge」という、名前のとおりの 2 つの主要な商品カテゴリに分かれています。</p>
+<p>SOFA ローンチ時のボールト分類の例</p>
+<p><img src="../../static/NON1bznnEocSeJxK0mAuxBR0sqh.png" alt="ボールト分類"></img></p>
 <h2 id="ローンチ時の利用可能な商品">ローンチ時の利用可能な商品</h2>
-<p>私たちの初の概念実証として、最初は<strong>「Rangebound」と「Trend」と呼ばれる3つの人気商品構造に焦点を当てます</strong>。さらに、これらすべての商品は、EarnまたはSurgeプロトコルのいずれかで利用可能です。加えて、ユーザーの需要やエコシステムのフィードバックに基づいて、追加の商品タイプが継続的に追加されます。</p>
+<p>私たちの初の概念実証として、最初は<strong>「レンジバウンド」と「トレンド」</strong>と呼ばれる 2 つの人気商品構造に焦点を当てます。さらに、これらすべての商品は、Earn または Surge プロトコルのいずれかで利用可能です。加えて、ユーザーの需要やエコシステムのフィードバックに基づいて、追加の商品タイプが継続的に追加されます。</p>
 <h2 id="レンジバウンド商品">レンジバウンド商品</h2>
 <h3 id="商品概要">商品概要</h3>
-<p>レンジバウンド商品は、価格の境界に基づく構造化商品の一種です。<strong>預金者は、基礎資産が満期前の観察期間中に設定された障壁に触れない場合に利益を得ることができます</strong>。これらの商品は、市場が低ボラティリティの横ばいの統合フェーズに留まると予想するユーザーに適しています。</p>
-<p>以下のペイオフ図を参照すると、ユーザーはBTCが下限と上限の障壁で定義された範囲内に留まると考えていますが、見解が間違っていた場合でも大きな下落を被りたくありません。レンジバウンド商品は、価格がどちら側からもレンジを突破しても、ユーザーに最低基準利回り(A)を保証しますが、価格が障壁内に留まる場合は(A+B)に相当する追加の利益を受け取る権利があります。</p>
-<p>カスタマイズオプションとして、<strong>ユーザーは価格範囲の幅を調整する自由があり、選択したレベルに応じて異なる基準および上昇利益のプロファイルが発生します</strong>。当然、より狭い価格範囲を指定することは低ボラティリティに対するより攻撃的な賭けを意味し、より高い上昇リターンにつながります。逆に、より広い価格範囲は、勝つ確率が高くなる代わりに余剰利益を減少させます。最後に、管理を容易にするために、商品は満期時に自動的に「再ロール」されるように指定できます（「再ロール」機能は次のアップグレードのフェーズで展開されます）。</p>
-<p><img src="../../static/Yfu7bNF7soTStDxRAp7u4g31sTe.png" alt=""></img></p>
+<p>レンジバウンド商品は、価格の境界に基づく構造化商品の一種です。預金者は、基礎資産が満期前の観察期間中に設定されたバリアに触れない場合に利益を得ることができます。これらの商品は、市場が低ボラティリティの横ばいの保ち合い局面に留まると予想するユーザーに適しています。</p>
+<p>以下のペイオフ図を参照すると、ユーザーは BTC が下限と上限のバリアで定義された範囲内に留まると考えていますが、見解が間違っていた場合でも大きな下落を被りたくありません。レンジバウンド商品は、価格がどちら側からレンジを突破しても、ユーザーに最低基本利回り(A)を保証しますが、価格がバリア内に留まる場合は(A+B)に相当する追加の利益を受け取る権利があります。</p>
+<p>カスタマイズオプションとして、ユーザーは価格範囲の幅を調整する自由があり、選択したレベルに応じて異なる基本利益および上昇利益のプロファイルが発生します。当然、より狭い価格範囲を指定することは低ボラティリティに対するより攻撃的な賭けを意味し、より高い上昇リターンにつながります。逆に、より広い価格範囲は、勝つ確率が高くなる代わりに余剰利益を減少させます。最後に、管理を容易にするために、今後のプロトコルアップグレードで、商品は満期時に継続的な賭けとして自動的に「再ロール」されるように指定できるようになります。（「再ロール」機能は次のアップグレードのフェーズで展開されます）。</p>
+<p><img src="../../static/Yfu7bNF7soTStDxRAp7u4g31sTe.png" alt="商品概要"></img></p>
 <h2 id="トレンド商品">トレンド商品</h2>
 <h3 id="商品概要">商品概要</h3>
-<p><strong>トレンド商品は、市場がすぐに滑らかで安定したトレンドに入ると予想する預金者に適していますが、いくつかの下落保護も望んでいます</strong>。下限と上限の価格障壁を定義することで、ユーザーは基礎資産が初期価格の閾値を超えるとすぐに収入を得始め、2番目の障壁に達するまで支払いが増加します。</p>
-<p>さらに、レンジバウンド商品とは異なり、トレンド商品は、基礎資産の価格が設定された範囲内にあるかどうかを決定するために、決済時にのみ観察します（つまり、ヨーロピアンオプション）。<strong>この商品は、強気および弱気の表現の両方で利用可能です</strong>。</p>
-<p>例えば、ユーザーがBTCに強気で、次の7日間でBTCの価格が$68,500を上回るが$71,500を超えないと予測する場合、$68,500を下限、$71,500を上限として利益範囲を設定したBull Trend商品を購入することができます。以下の図を参照すると、決済時にユーザーはBTCの価格に応じて基準利益(A)から上限(A+B)までの支払いを受ける資格があります。</p>
-<p><img src="../../static/VPCFbWcRso4WYsxeEExu2Wrjsyv.png" alt=""></img></p>
+<p>トレンド商品は、市場がすぐに滑らかで安定したトレンドに入ると予想しつつ、ある程度の下落保護も望む預金者に適しています。下限と上限の価格バリアを定義することで、ユーザーは基礎資産が最初の価格閾値を超えるとすぐに収益を得始め、2 番目の境界で最大に達するまで支払いが増加します。</p>
+<p>さらに、レンジバウンド商品とは異なり、トレンド商品は、最終利益を決定するために、基礎資産の価格が設定された範囲内にあるかどうかを決済時にのみ観察します（つまり、ヨーロピアンオプション）。この商品は、強気および弱気の両方の形で利用可能です。</p>
+<p>例えば、ユーザーが BTC に強気で、次の 7 日間で BTC の価格が $68,500 を上回るが $71,500 を超えないと予測する場合、$68,500 を下限、$71,500 を上限として利益範囲を設定したブルトレンド商品を購入することができます。以下の図を参照すると、決済時にユーザーはその時点の BTC の価格に応じて基本利益(A)から上限(A+B)までの支払いを受ける資格があります。</p>
+<p><img src="../../static/VPCFbWcRso4WYsxeEExu2Wrjsyv.png" alt="商品概要"></img></p>
 <h3 id="適用シナリオ">適用シナリオ</h3>
-<p>製品は、<strong>特定の経済イベントに対して資産が強い反応を示すと信じている預金者に適しているかもしれませんが、市場の予測が間違っていた場合の価格下落のリスクについても懸念しています</strong>。</p>
-<p>例えば、ユーザーは次のFOMC決定、ハービングイベント、または次のETF承認発表におけるBTC価格を投機したいと考えるかもしれません。この戦略は、<strong>これらの重要だがリスクのあるイベントに対して強い市場の確信を持ち、見通しが間違っていた場合の下方損失を管理する際に規律を保ちたいユーザーに適しています</strong>。</p>
-<h2 id="シャークフィン（後で）">シャークフィン（後で）</h2>
-<h3 id="製品概要">製品概要</h3>
-<p>レンジバウンドおよびトレンド製品と比較して、「シャークフィン」製品は、その記憶に残る名前のおかげで、TradFi市場で比較的よく知られています。その設計とペイオフはトレンド（すなわち、ヨーロピアンオプション）に似ていますが、<strong>主な違いは、預金者が特定の範囲内での価格に対してより積極的に投機していることです</strong>。</p>
-<p>別の言い方をすれば、シャークフィン製品は、<strong>大きな市場の動きに対してより多くの上昇を犠牲にすることで、市場のボラティリティに対してより保守的な見方を採用し、下限価格の範囲内でより積極的な利益を得ることを目指しています</strong>。</p>
-<p>例えば、ユーザーがBTCに対して強気であるが、特定の上限を強いテクニカルレジスタンスレベルで突破しないという高い確信を持っているとしましょう。そのようなシナリオでは、ユーザーは以下の図に従ったペイオフプロファイルを持つブルシャークフィン製品を購入することを選択できます。製品の決済時に、ユーザーはスポットBTCの価格に応じて(A)から(A+B)の範囲のリターンを受け取ります。ただし、トレンド製品とは異なり、上限価格バリアを突破した場合、リターンは(A+C)に<em>減少</em>することに注意してください。これは、前の範囲でのより積極的な利益と引き換えのトレードオフを提供します。</p>
-<p><img src="../../static/LaiabPyJAokoogxs2luuq7hsslb.png" alt=""></img></p>
+<p>この商品は、特定の経済イベントに対して資産が強い反応を示すと信じているものの、市場の予測が間違っていた場合の価格下落のリスクも懸念している預金者に適しているかもしれません。</p>
+<p>例えば、ユーザーは次の FOMC 決定、半減期イベント、または次の ETF 承認発表における BTC 価格を投機したいと考えるかもしれません。この戦略は、これらの重要だがリスクのあるイベントに対して強い市場の確信を持ち、見通しが間違っていた場合の下方損失を管理する際に規律を保ちたいユーザーに適しています。</p>
+<h2 id="シャークフィン（今後提供予定）">シャークフィン（今後提供予定）</h2>
+<h3 id="商品概要">商品概要</h3>
+<p>レンジバウンドおよびトレンド商品と比較して、「シャークフィン」商品は、その記憶に残る名前のおかげで、TradFi 市場で比較的よく知られています。その設計とペイオフはトレンド（すなわち、ヨーロピアンオプション）に似ていますが、主な違いは、預金者が価格が特定の範囲内に収まることに対してはるかに積極的に投機していることです。</p>
+<p>別の言い方をすれば、シャークフィン商品は、大きな市場の動きに対するより多くの上昇を犠牲にすることで、市場のボラティリティに対してより保守的な見方を採用し、その代わりに下側の価格境界内でより積極的な利益を得ます。</p>
+<p>例えば、ユーザーが BTC に対して強気であるが、強いテクニカルレジスタンスレベルにある特定の上限を突破しないという高い確信を持っているとしましょう。そのようなシナリオでは、ユーザーは以下の図に従ったペイオフプロファイルを持つブルシャークフィン商品を購入することを選択できます。商品の決済時に、ユーザーはスポット BTC の価格に応じて(A)から(A+B)の範囲のリターンを受け取ります。ただし、トレンド商品とは異なり、上限価格バリアを突破した場合、リターンは(A+C)に<em>減少</em>することに注意してください。これは、前の範囲でのより積極的な利益と引き換えのトレードオフを提供します。</p>
+<p><img src="../../static/LaiabPyJAokoogxs2luuq7hsslb.png" alt="商品概要"></img></p>
+<h2 id="ボールトコントラクトリファレンス">ボールトコントラクトリファレンス</h2>
+<p>以下の表は、<a href="https://github.com/sofa-org/sofa-protocol" target="_blank">sofa-protocol</a> リポジトリ内のボールトコントラクトと、それらが対応する商品を示しています。デプロイ済みアドレスは<a href="../developer/contracts.html">デプロイ済みコントラクト</a>に記載されています。</p>
+<table>
+<thead>
+<tr>
+<th><strong>コントラクト</strong></th>
+<th><strong>商品</strong></th>
+<th><strong>預入トークン</strong></th>
+<th><strong>預金の保管先</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SmartTrendVault</code>, <code>DNTVault</code></td>
+<td>Surge（トレンド、レンジバウンド）</td>
+<td>USDT、$RCH およびその他の通常のトークン</td>
+<td>ボールト内で保持</td>
+</tr>
+<tr>
+<td><code>AAVESmartTrendVault</code>, <code>AAVEDNTVault</code></td>
+<td>Earn（トレンド、レンジバウンド）</td>
+<td>USDT, USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHSmartTrendVault</code>, <code>StETHDNTVault</code></td>
+<td>Earn（トレンド、レンジバウンド）</td>
+<td>stETH</td>
+<td>stETH として保持</td>
+</tr>
+<tr>
+<td><code>RCHSmartTrendVault</code>, <code>RCHDNTVault</code></td>
+<td>SOFA Earn（トレンド、レンジバウンド）</td>
+<td>$RCH</td>
+<td>$RCH ステーキング</td>
+</tr>
+<tr>
+<td><code>CrvUSDSmartTrendVault</code></td>
+<td>Earn（トレンド）</td>
+<td>crvUSD</td>
+<td>Curve savings (scrvUSD)</td>
+</tr>
+<tr>
+<td><code>SUSDaSmartTrendVault</code></td>
+<td>Earn（トレンド）</td>
+<td>sUSDa</td>
+<td>sUSDa として保持</td>
+</tr>
+<tr>
+<td><code>LeverageSmartTrendVault</code>, <code>LeverageDNTVault</code></td>
+<td>Leverage Earn（トレンド、レンジバウンド）</td>
+<td>USDT, USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHLeverageSmartTrendVault</code>, <code>StETHLeverageDNTVault</code></td>
+<td>Leverage Earn（トレンド、レンジバウンド）</td>
+<td>stETH</td>
+<td>stETH として保持</td>
+</tr>
+<tr>
+<td><code>RebaseSmartTrendVault</code></td>
+<td>リベーストークン向け Earn（トレンド）</td>
+<td>rtCIC など</td>
+<td>リベーストークンとして保持</td>
+</tr>
+<tr>
+<td><code>DualVault</code></td>
+<td>デュアルカレンシー</td>
+<td>CRV</td>
+<td>ボールト内で保持</td>
+</tr>
+<tr>
+<td><code>AAVEDualVault</code>, <code>CrvUSDDualVault</code>, <code>RCHDualVault</code></td>
+<td>デュアルカレンシー</td>
+<td>USDT, crvUSD, $RCH</td>
+<td>Aave、Curve savings、$RCH ステーキング</td>
+</tr>
+<tr>
+<td><code>SimpleSmartTrendVault</code>, <code>RebaseSmartTrendVault</code>（Automator 版）</td>
+<td>Automator が取引に利用するトレンドボールト</td>
+<td>scrvUSD, aUSDT, aUSDC</td>
+<td>利回り付きトークンとして保持</td>
+</tr>
+<tr>
+<td><code>Automator</code>, <code>CrvUSDAutomator</code>, <code>AutomatorFactory</code> とそのベースコントラクト</td>
+<td>Automator</td>
+<td>USDT, USDC, crvUSD, $RCH, stETH</td>
+<td>Automator に応じて Aave、Curve savings、$RCH ステーキングまたは stETH</td>
+</tr>
+</tbody>
+</table>
+<p>トレンドボールトは <code>SmartBull</code> および <code>SmartBear</code> ストラテジーを使用し、レンジバウンドボールトは <code>DNT</code> ストラテジーを使用します。</p>
 
                                 
                                 </section>
@@ -632,7 +783,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"ボールト分類","level":"1.6.1","depth":2,"next":{"title":"リスク嗜好の定義","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"技術設計","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"ボールト分類","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"リスク嗜好の定義","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"オラクル構築","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"オンチェーン決済の考慮事項","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"プロトコル手数料","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"オートメーター","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/vault-classification.md","mtime":"2026-12-04T09:01:40.758Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ja"}});
+            gitbook.page.hasChanged({"page":{"description":"ボールトコントラクトは ERC-1155 標準を使用して、同じ行使価格と満期を持つポジショントークンの代替可能性をサポートします。","title":"ボールト分類","level":"1.6.1","depth":2,"next":{"title":"リスク嗜好の定義","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"技術設計","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"ボールト分類","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"リスク嗜好の定義","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"オラクル構築","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"オンチェーン決済の考慮事項","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"プロトコル手数料","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"デュアルカレンシー","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/vault-classification.md","mtime":"2026-12-04T09:59:20.105Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ja"}});
         });
     </script>
 </div>

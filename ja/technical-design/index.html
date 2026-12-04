@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>技術設計 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="SOFA プロトコルは、概念実証として、最初に暗号構造化商品の決済とトークン化に焦点を当てます。">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA プロトコルへようこそ 🌏
+                    SOFA プロトコルへようこそ
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    稼ぐ
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    サージ
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 報酬の請求！ 🎁
+                    $RCH 報酬の請求！
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="automator.html">
             
                     
-                    オートメーター
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    デュアルカレンシー
             
                 </a>
             
@@ -438,7 +451,7 @@
                 <a href="../developer/marketmaker-open-apis.html">
             
                     
-                    マーケットメイカーオープンAPI
+                    マーケットメイカーオープン API
             
                 </a>
             
@@ -451,11 +464,56 @@
                 <a href="../developer/dapp-open-apis.html">
             
                     
-                    DAPP オープンAPI
+                    DAPP オープン API
             
                 </a>
             
 
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    スマートトレンド
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    汎用インターフェース
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -477,7 +535,7 @@
                 <a href="../developer/contracts.html">
             
                     
-                    デプロイメント契約
+                    デプロイ済みコントラクト
             
                 </a>
             
@@ -561,41 +619,41 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h2 id="製品範囲">製品範囲</h2>
-<p>SOFAプロトコルは<strong>最初に暗号構造商品を決済およびトークン化することに焦点を当てます</strong>。私たちは「あまり知られていない道」を選び、最も複雑な商品に最初に取り組むことで、成功した展開が他のすべての暗号資産クラスへの迅速な拡大をもたらすことを目指しています。SOFAプロトコルは<strong>Ethereumおよび他のL1 EVMブロックチェーン</strong>で開始されます。</p>
+                                <h2 id="商品範囲">商品範囲</h2>
+<p>SOFA プロトコルは、概念実証として、最初に暗号構造化商品を決済およびトークン化することに焦点を当てます。私たちは「あまり人が通らない道」を選び、最も複雑な商品に最初に取り組むことで、成功した展開が他のすべての暗号資産クラスへの迅速な拡大をもたらすことを目指しています。SOFA プロトコルは、まず <strong>Ethereum および他の L1 EVM ブロックチェーン</strong>でローンチされます。</p>
 <h2 id="プロトコルワークフロー">プロトコルワークフロー</h2>
-<p><img src="../../static/draw4.png" alt=""></img></p>
-<p>SOFAを介した典型的な取引実行の高レベルな概要は以下の通りです：</p>
+<p><img src="../../static/draw4.png" alt="プロトコルワークフロー"></img></p>
+<p>SOFA を介した典型的な取引実行の高レベルな概要は以下の通りです：</p>
 <ul>
-<li>参加する機関市場メーカーは、構造商品の実行可能な価格をプロトコルのdAppに継続的にストリーミングします</li>
-<li>ユーザーは表示された価格に基づいて特定の構造商品購入を選択し、実行します</li>
-<li>ユーザーのコミットされた資産は、商品のDeFiボールトに送信され、ロックされます</li>
-<li>市場メーカーの最大プレミアムエクスポージャーもボールトに送信され、ロックされます<ul>
+<li>参加する機関マーケットメーカーは、構造化商品の実行可能な価格をプロトコルの dApp に継続的にストリーミングします</li>
+<li>ユーザーは表示された価格に基づいて特定の構造化商品の購入を選択し、実行します</li>
+<li>ユーザーのコミットされた資産は、商品の DeFi ボールトに送信され、ロックされます</li>
+<li>マーケットメーカーの最大プレミアムエクスポージャーもボールトに送信され、ロックされます<ul>
 <li><em>注：この時点でいずれかの側が必要な資産を提示しなかった場合、取引は実行されません</em></li>
 </ul>
 </li>
-<li>対応するポジショントークンの請求（資産の詳細を参照）がユーザーと市場メーカーの両方にミントされ、従来のERC-20トークンのように自由に他のウォレット宛に転送可能です</li>
+<li>対応するポジショントークンの請求権（資産の詳細を参照）がユーザーとマーケットメーカーの両方にミントされ、従来の ERC-20 トークンのように自由に他のウォレット宛に転送可能です</li>
 </ul>
-<p><img src="../../static/TnMSbh4G7oO4fDxf7FbuTkh2sbe.png" alt=""></img></p>
+<p><img src="../../static/TnMSbh4G7oO4fDxf7FbuTkh2sbe.png" alt="プロトコルワークフロー"></img></p>
 <ul>
-<li><strong>「Earn」構造の場合のみ、</strong>ボールト内の担保はCompound、AAVEなどの成熟した安全な利回り獲得プロトコルにステークされ、ユーザーのために基本的な利息を獲得します<ul>
+<li><strong>「Earn」構造の場合のみ、</strong> ボールト内の担保は Compound、AAVE などの成熟した安全な利回り獲得プロトコルにステークされ、ユーザーのために基本的な利息を獲得します<ul>
 <li>このステップには特に注意が払われ、適格な行き先はガバナンストークン保有者によって投票されます</li>
 </ul>
 </li>
 </ul>
-<p><img src="../../static/Stosbf6jcoxtvyxnO3OuSb9XsPf.png" alt=""></img></p>
+<p><img src="../../static/Stosbf6jcoxtvyxnO3OuSb9XsPf.png" alt="プロトコルワークフロー"></img></p>
 <ul>
-<li>最後に、商品が満了すると、関連する支払いがリリースされ、ユーザーと市場メーカーの両方がボールトで請求可能になります<ul>
-<li>各ポジショントークンが新しいウォレットに転送された場合、アドレスの所有者は満了後いつでも資産を請求できるようになります</li>
+<li>最後に、商品が満期を迎えると、関連する支払いがリリースされ、ユーザーとマーケットメーカーの両方がボールトで請求可能になります<ul>
+<li>各ポジショントークンが新しいウォレットに転送された場合、代わりにそのアドレスの所有者が満期後いつでも資産を請求できるようになります</li>
 </ul>
 </li>
 </ul>
 <h2 id="トークン標準-erc-1155">トークン標準 (ERC-1155)</h2>
-<p><strong>SOFAプロトコルは、ERC-1155マルチトークン標準を介してユーザーのチェーンロックされたポジションをトークン化し、[満了日]、[基準価格]、[メーカー/テイカー切替]、および対象となる金融商品に関連するその他のフィールドなどの重要なポジション詳細を記録します</strong>。</p>
-<p><img src="../../static/UhIbbGdnioqb4pxRiouubc9fsOg.png" alt=""></img></p>
-<p>従来の単一資産トークン標準と比較して、ERC-1155は単一の契約内で複数の種類のトークンを作成および管理することを可能にし、各トークンタイプが異なる特性を持つことをサポートします。同じパラメータを持つポジションは、標準のERC-20トークンと同様に便利に転送できる一方で、マージまたはスプリットすることも可能です。<strong>この革新は、広範な資産互換性、高い柔軟性、およびガス効率のバランスを取ります</strong>。</p>
-<p><img src="../../static/DkgrbQ5FDo5ZyxxdZvmuoixCsee.png" alt=""></img></p>
-<p>同じストライク価格と満了時間を持つポジショントークンは、標準トークンのように代替可能であり、単一の操作でバッチ決済が可能で、 significantなガス節約を実現します。</p>
+<p>SOFA プロトコルは、ERC-1155 マルチトークン標準を介してユーザーのチェーンロックされたポジションをトークン化し、[満期日]、[基準価格]、[メーカー/テイカー切替]、および対象となる金融商品に関連するその他のフィールドなどの重要なポジション詳細を記録します。</p>
+<p><img src="../../static/UhIbbGdnioqb4pxRiouubc9fsOg.png" alt="トークン標準 (ERC-1155)"></img></p>
+<p>従来の単一資産トークン標準と比較して、ERC-1155 は単一のコントラクト内で複数の種類のトークンを作成および管理することを可能にし、各トークンタイプが異なる特性を持つことをサポートします。同じパラメータを持つポジションは、標準の ERC-20 トークンと同様に便利に転送できる一方で、マージまたはスプリットすることも可能です。この革新は、広範な資産互換性、高い柔軟性、およびガス効率のバランスを取ります。</p>
+<p><img src="../../static/DkgrbQ5FDo5ZyxxdZvmuoixCsee.png" alt="トークン標準 (ERC-1155)"></img></p>
+<p>同じストライク価格と満期時間を持つポジショントークンは、標準トークンのように代替可能であり、単一の操作でバッチ決済が可能で、大幅なガス節約を実現します。</p>
 
                                 
                                 </section>
@@ -623,7 +681,7 @@
 
             
                 
-                <a href="../user-guide/claim.html" class="navigation navigation-prev " aria-label="Previous page: $RCH 報酬の請求！ 🎁">
+                <a href="../user-guide/claim.html" class="navigation navigation-prev " aria-label="Previous page: $RCH 報酬の請求！">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
@@ -639,7 +697,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"技術設計","level":"1.6","depth":1,"next":{"title":"ボールト分類","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},"previous":{"title":"$RCH 報酬の請求！ 🎁","level":"1.5.3","depth":2,"path":"user-guide/claim.md","ref":"user-guide/claim.md","articles":[]},"articles":[{"title":"ボールト分類","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"リスク嗜好の定義","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"オラクル構築","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"オンチェーン決済の考慮事項","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"プロトコル手数料","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"オートメーター","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/README.md","mtime":"2026-12-04T09:01:40.758Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ja"}});
+            gitbook.page.hasChanged({"page":{"description":"SOFA プロトコルは、概念実証として、最初に暗号構造化商品の決済とトークン化に焦点を当てます。","title":"技術設計","level":"1.6","depth":1,"next":{"title":"ボールト分類","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},"previous":{"title":"$RCH 報酬の請求！","level":"1.5.3","depth":2,"path":"user-guide/claim.md","ref":"user-guide/claim.md","articles":[]},"articles":[{"title":"ボールト分類","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"リスク嗜好の定義","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"オラクル構築","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"オンチェーン決済の考慮事項","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"プロトコル手数料","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"デュアルカレンシー","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/README.md","mtime":"2026-12-04T09:59:20.104Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ja"}});
         });
     </script>
 </div>

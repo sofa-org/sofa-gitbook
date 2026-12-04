@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>배포 계약 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="Ethereum, Arbitrum, BNB Chain, Polygon 및 Sei에 배포된 SOFA 계약 주소.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA 프로토콜에 오신 것을 환영합니다 🌏
+                    SOFA 프로토콜에 오신 것을 환영합니다
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    수익 얻기
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    서지
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 보상 청구하기! 🎁
+                    $RCH 보상 청구하기!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    자동화기
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    이중 통화
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="dapp-open-apis-dnt.html">
+            
+                <a href="dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="dapp-open-apis-smart-trend.html">
+            
+                <a href="dapp-open-apis-smart-trend.html">
+            
+                    
+                    스마트 트렌드
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="dapp-open-apis-generic.html">
+            
+                <a href="dapp-open-apis-generic.html">
+            
+                    
+                    일반 인터페이스
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="subgraphs.html">
@@ -585,15 +643,15 @@
 <td>0x893B33977395642039de1b04A0cC788b4AF0bA08</td>
 </tr>
 <tr>
-<td>수수료 수집기</td>
+<td>FeeCollector</td>
 <td>0x4140AB4AFc36B93270a9659BD8387660cC6509b5</td>
 </tr>
 <tr>
-<td>간단한 수수료 수집기</td>
+<td>FeeCollectorSimple</td>
 <td>0x322665298cFa800518D4Ef7919893b59514BA9D1</td>
 </tr>
 <tr>
-<td>자동화기 버너</td>
+<td>AutomatorBurner</td>
 <td>0x9093321dEE6123272Ec54690cE28437e2B59a14D</td>
 </tr>
 </tbody>
@@ -691,13 +749,22 @@
 <td>LeverageBullSpreadVault(ETH/USDT)</td>
 <td>0x8Ea9638f2587b20396ec8c45dd639dEB115F5211</td>
 </tr>
+<tr>
+<td>LeverageBullSpreadVault(BTC/USDT)</td>
+<td>0x8F9259a355933737F8F11f95d32460eCd5ED0706</td>
+</tr>
+<tr>
+<td>LeverageBearSpreadVault(ETH/USDT)</td>
+<td>0x3AbC7053ec29e26c1429195fd971F280422ecA80</td>
+</tr>
+<tr>
+<td>LeverageBearSpreadVault(BTC/USDT)</td>
+<td>0x071E0C2BE2b16c8B00173c6535eF8331b8e1feeD</td>
+</tr>
 </tbody>
 </table>
-<p>| LeverageBullSpreadVault(BTC/USDT) | 0x8F9259a355933737F8F11f95d32460eCd5ED0706 |
-| LeverageBearSpreadVault(ETH/USDT) | 0x3AbC7053ec29e26c1429195fd971F280422ecA80 |
-| LeverageBearSpreadVault(BTC/USDT) | 0x071E0C2BE2b16c8B00173c6535eF8331b8e1feeD |</p>
 <blockquote>
-<p>AAVEDNTVaultV1.1는 사용자가 보호된 APY를 받을 수 있도록 만료 전에 청구를 비활성화했습니다.</p>
+<p>AAVEDNTVaultV1.1는 사용자가 보호된 APY를 받을 수 있도록 만료 전 청구를 비활성화했습니다</p>
 </blockquote>
 <h3 id="rch">RCH</h3>
 <table>
@@ -810,12 +877,24 @@
 <td>StETHLeverageDNTVault(BTC/STETH)</td>
 <td>0xD94A2BB8059E3bA3041592deeaF2B2eF4CcDec71</td>
 </tr>
+<tr>
+<td>StETHLeverageBullSpreadVault(ETH/STETH)</td>
+<td>0x1361fa1398c22D6644DcC1AA619F1B84F6DB4366</td>
+</tr>
+<tr>
+<td>StETHLeverageBullSpreadVault(BTC/STETH)</td>
+<td>0xB8610F07D25C3B0D7D589bDe8be1b07Ffae1A0A5</td>
+</tr>
+<tr>
+<td>StETHLeverageBearSpreadVault(ETH/STETH)</td>
+<td>0x36Ac0331D03e40ab67Af564bC453314Cb58E0629</td>
+</tr>
+<tr>
+<td>StETHLeverageBearSpreadVault(BTC/STETH)</td>
+<td>0x858Af7297a3D20f61E0F7A2487c686e0A3353f2C</td>
+</tr>
 </tbody>
 </table>
-<p>| StETHLeverageBullSpreadVault(ETH/STETH)  | 0x1361fa1398c22D6644DcC1AA619F1B84F6DB4366 |
-| StETHLeverageBullSpreadVault(BTC/STETH) | 0xB8610F07D25C3B0D7D589bDe8be1b07Ffae1A0A5 |
-| StETHLeverageBearSpreadVault(ETH/STETH)  | 0x36Ac0331D03e40ab67Af564bC453314Cb58E0629 |
-| StETHLeverageBearSpreadVault(BTC/STETH) | 0x858Af7297a3D20f61E0F7A2487c686e0A3353f2C |</p>
 <h3 id="crvusd">crvUSD</h3>
 <table>
 <thead>
@@ -843,7 +922,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="자동화기">자동화기</h3>
+<h3 id="automators">Automators</h3>
 <table>
 <thead>
 <tr>
@@ -867,6 +946,114 @@
 <tr>
 <td>AutomatorFactory(RCH)</td>
 <td>0x3079993B5BE4D18d504a6e58939aC6637d47Dc1A</td>
+</tr>
+</tbody>
+</table>
+<h3 id="automator-vaults-scrvusd">Automator Vaults (scrvUSD)</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SimpleSmartBullVault(scrvUSD)</td>
+<td>0x4A1Bc9d8B2eD7BF9B9C1979037992Cff064E4F40</td>
+</tr>
+<tr>
+<td>SimpleSmartBullVault(scrvUSD)</td>
+<td>0x5e5E689284a614127Af9deA546b8D943B8b80e5c</td>
+</tr>
+</tbody>
+</table>
+<h3 id="automator-vaults-ausdt">Automator Vaults (aUSDT)</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RebaseSmartBullVault(ETH/aUSDT)</td>
+<td>0x550cceC27639E01C5d9adE39f75e1351F791d2C2</td>
+</tr>
+<tr>
+<td>RebaseSmartBullVault(BTC/aUSDT)</td>
+<td>0x622ccb3C38502DD9175B347FD32bb327A7175ffD</td>
+</tr>
+<tr>
+<td>RebaseSmartBearVault(ETH/aUSDT)</td>
+<td>0x26E9aA240070d37C109E976b688E9B05C6Bd946b</td>
+</tr>
+<tr>
+<td>RebaseSmartBearVault(BTC/aUSDT)</td>
+<td>0xA86dC0E47697D23469C1804a3a40021BEfCd89A2</td>
+</tr>
+<tr>
+<td>SellRebaseSmartBullVault(ETH/aUSDT)</td>
+<td>0x4a42a325C5Ec31F6a6eb547B00ce6Bf6f2c057F2</td>
+</tr>
+<tr>
+<td>SellRebaseSmartBullVault(BTC/aUSDT)</td>
+<td>0x81ed11567B73043ad7F05d4531Ba431811029452</td>
+</tr>
+<tr>
+<td>SellRebaseSmartBearVault(ETH/aUSDT)</td>
+<td>0x69Bd97280e3e3597b42b0c9e01000812EAd5af6E</td>
+</tr>
+<tr>
+<td>SellRebaseSmartBearVault(BTC/aUSDT)</td>
+<td>0xE8F4CEf205aDCae6521da662954Ebc6fe4497968</td>
+</tr>
+</tbody>
+</table>
+<h3 id="r2mner">R2MNER</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R2MNERSmartBullVault(BTC/R2MNER)</td>
+<td>0x09df1703f353a3345261359a43a210448ae4ff6f</td>
+</tr>
+<tr>
+<td>R2MNERSmartBearVault(BTC/R2MNER)</td>
+<td>0xf2a7d953b2d7d821cade13f8a3af257b092cfe71</td>
+</tr>
+</tbody>
+</table>
+<h3 id="dual">Dual</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CrvUSDDualVault(CRV/crvUSD, Buy Low)</td>
+<td>0xEECACc0D50f26fEe5aa1aFBa83e8c4E77EbA162C</td>
+</tr>
+<tr>
+<td>DualVault(CRV/crvUSD, Sell High)</td>
+<td>0x4dE9d93993C1D4944Fb6044a2dd8877D945Fd43C</td>
+</tr>
+<tr>
+<td>AAVEDualVault(RCH/USDT, Buy Low)</td>
+<td>0x7Df81fDd4B995b31624F3d6662d547ac313B32ad</td>
+</tr>
+<tr>
+<td>RCHDualVault(RCH/USDT, Sell High)</td>
+<td>0x5354C5d057c73B24aa941eA57a07D0E1079be18B</td>
 </tr>
 </tbody>
 </table>
@@ -915,29 +1102,74 @@
 <td>AAVEDNTVaultV1.1(ETH/USDT)</td>
 <td>0xA5492Baf06692C0051D69D31458D536Bacc08651</td>
 </tr>
+<tr>
+<td>AAVEDNTVaultV1.1(BTC/USDT)</td>
+<td>0x75809d59A9a69226972DbB84cB2D1851C5cD0CbF</td>
+</tr>
+<tr>
+<td>SmartBullVault(ETH/USDT)</td>
+<td>0x00aEca021D0f06c7dee54D58ee6Af47B5645aB19</td>
+</tr>
+<tr>
+<td>SmartBullVault(BTC/USDT)</td>
+<td>0x989897f1D976EE0b59Bf0A3172C170D8f3Cb84e3</td>
+</tr>
+<tr>
+<td>SmartBearVault(ETH/USDT)</td>
+<td>0x6E72C8726c71a4Cbc6e31ff7d47B399Fa983C7B8</td>
+</tr>
+<tr>
+<td>SmartBearVault(BTC/USDT)</td>
+<td>0x106825b71ccE77a70B69f57A0ACf9C4a6acf292a</td>
+</tr>
+<tr>
+<td>AAVESmartBullVault(ETH/USDT)</td>
+<td>0x9C5D3C3AbD633b8eA68C5a51325f8630DC620AD9</td>
+</tr>
+<tr>
+<td>AAVESmartBullVault(BTC/USDT)</td>
+<td>0x2F1C60bA96ec6925fA9bBbFC9Eb7908bD35Bc224</td>
+</tr>
+<tr>
+<td>AAVESmartBearVault(ETH/USDT)</td>
+<td>0x72e0906558e4Ee528974cD7803bfF12d9f2869C3</td>
+</tr>
+<tr>
+<td>AAVESmartBearVault(BTC/USDT)</td>
+<td>0x9377f17ABde96887943e5Fcc92Db034c76820529</td>
+</tr>
+<tr>
+<td>LeverageDNTVault(ETH/USDT)</td>
+<td>0x6f4DBcfC81Dd22AE3EDeC5f9724E43cba8C92E50</td>
+</tr>
+<tr>
+<td>LeverageDNTVault(BTC/USDT)</td>
+<td>0xA8fcc1BA1D4893a4894206986B65F652D5FE04AB</td>
+</tr>
+<tr>
+<td>LeverageSmartBullVault(ETH/USDT)</td>
+<td>0xA76Ee91c6E51D248782d7C81826dF91522a6EF96</td>
+</tr>
+<tr>
+<td>LeverageSmartBullVault(USDT/BTC)</td>
+<td>0x7E11ce3e893081B111b720dF29669dEf14e81cDE</td>
+</tr>
+<tr>
+<td>LeverageSmartBearVault(ETH/USDT)</td>
+<td>0x8E882A56604F2b5735EA979bD6fa06C064d2f3f9</td>
+</tr>
+<tr>
+<td>LeverageSmartBearVault(USDT/BTC)</td>
+<td>0xf7Be091BCBbB79f3D9029A25Dc94bC8FDd134EaC</td>
+</tr>
 </tbody>
 </table>
-<p>| AAVEDNTVaultV1.1(BTC/USDT)       | 0x75809d59A9a69226972DbB84cB2D1851C5cD0CbF |
-| SmartBullVault(ETH/USDT)          | 0x00aEca021D0f06c7dee54D58ee6Af47B5645aB19 |
-| SmartBullVault(BTC/USDT)         | 0x989897f1D976EE0b59Bf0A3172C170D8f3Cb84e3 |
-| SmartBearVault(ETH/USDT)          | 0x6E72C8726c71a4Cbc6e31ff7d47B399Fa983C7B8 |
-| SmartBearVault(BTC/USDT)         | 0x106825b71ccE77a70B69f57A0ACf9C4a6acf292a |
-| AAVESmartBullVault(ETH/USDT)      | 0x9C5D3C3AbD633b8eA68C5a51325f8630DC620AD9 |
-| AAVESmartBullVault(BTC/USDT)     | 0x2F1C60bA96ec6925fA9bBbFC9Eb7908bD35Bc224 |
-| AAVESmartBearVault(ETH/USDT)      | 0x72e0906558e4Ee528974cD7803bfF12d9f2869C3 |
-| AAVESmartBearVault(BTC/USDT)     | 0x9377f17ABde96887943e5Fcc92Db034c76820529 |
-| LeverageDNTVault(ETH/USDT)        | 0x6f4DBcfC81Dd22AE3EDeC5f9724E43cba8C92E50 |
-| LeverageDNTVault(BTC/USDT)       | 0xA8fcc1BA1D4893a4894206986B65F652D5FE04AB |
-| LeverageSmartBullVault(ETH/USDT)  | 0xA76Ee91c6E51D248782d7C81826dF91522a6EF96 |
-| LeverageSmartBullVault(USDT/BTC) | 0x7E11ce3e893081B111b720dF29669dEf14e81cDE |
-| LeverageSmartBearVault(ETH/USDT)  | 0x8E882A56604F2b5735EA979bD6fa06C064d2f3f9 |
-| LeverageSmartBearVault(USDT/BTC) | 0xf7Be091BCBbB79f3D9029A25Dc94bC8FDd134EaC |</p>
 <h3 id="usdc">USDC</h3>
 <table>
 <thead>
 <tr>
-<th>Name</th>
-<th>Address</th>
+<th>이름</th>
+<th>주소</th>
 </tr>
 </thead>
 <tbody>
@@ -995,8 +1227,8 @@
 <table>
 <thead>
 <tr>
-<th>Name</th>
-<th>Address</th>
+<th>이름</th>
+<th>주소</th>
 </tr>
 </thead>
 <tbody>
@@ -1010,8 +1242,105 @@
 </tr>
 </tbody>
 </table>
+<h3 id="automator-vaults-ausdt">Automator Vaults (aUSDT)</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RebaseSmartBullVault(ETH/aUSDT)</td>
+<td>0x3d5489b9846cD3BC3e05D32d46C51d50fA37c049</td>
+</tr>
+<tr>
+<td>RebaseSmartBullVault(BTC/aUSDT)</td>
+<td>0x40e439cb71379eE5fF6b914313c11A792A385e93</td>
+</tr>
+<tr>
+<td>RebaseSmartBearVault(ETH/aUSDT)</td>
+<td>0x68C91Df6ecBa6c697217d747f04B72EEDc6af1e7</td>
+</tr>
+<tr>
+<td>RebaseSmartBearVault(BTC/aUSDT)</td>
+<td>0xC914Ba8F6393cC611BD1d207e317C68BE27943eB</td>
+</tr>
+<tr>
+<td>SellRebaseSmartBullVault(ETH/aUSDT)</td>
+<td>0x09ccc21c7f914ce089CB3C512Db0dC5A46aAAd4e</td>
+</tr>
+<tr>
+<td>SellRebaseSmartBullVault(BTC/aUSDT)</td>
+<td>0x6c18e7879aFC7b913B97FbCcE49b159181460FB3</td>
+</tr>
+<tr>
+<td>SellRebaseSmartBearVault(ETH/aUSDT)</td>
+<td>0xE4dF808C3Ab52ef62e3A953aA11957eFeFe75933</td>
+</tr>
+<tr>
+<td>SellRebaseSmartBearVault(BTC/aUSDT)</td>
+<td>0xD1c8522B723d625593f2920694e94e1D8Ad1FBd1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="usdt-추가">USDT (추가)</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AAVESmartBullVault(ETH/USDT)</td>
+<td>0x3f4DcE54FF5f07F5907123eB678528f7c913C773</td>
+</tr>
+<tr>
+<td>AAVESmartBullVault(BTC/USDT)</td>
+<td>0xCb7C53dd726cAAA129A2736AeBeCf1E5d5Bc87aD</td>
+</tr>
+<tr>
+<td>AAVESmartBearVault(ETH/USDT)</td>
+<td>0x3d407e582aA504ac9E8417098807C1E10f2Bb97c</td>
+</tr>
+<tr>
+<td>AAVESmartBearVault(BTC/USDT)</td>
+<td>0x4713584839E3Cd8A76433f64318ee202501173cC</td>
+</tr>
+</tbody>
+</table>
+<h3 id="usdt-automator">USDT (Automator)</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AAVESmartBullVault(ETH/USDT)</td>
+<td>0x986Fa0383C39dBdA1B3A29Ac536fe5Df354Ed160</td>
+</tr>
+<tr>
+<td>AAVESmartBullVault(BTC/USDT)</td>
+<td>0x770f7fcEce69C68B208B80bBc4e3d1Bf8f9c0672</td>
+</tr>
+<tr>
+<td>AAVESmartBearVault(ETH/USDT)</td>
+<td>0x1e5A684d263F42BaC1f2bAd6fB379277D4D6c28C</td>
+</tr>
+<tr>
+<td>AAVESmartBearVault(BTC/USDT)</td>
+<td>0xBF898C0C2E7d415dE8FCcc78d1200D029a060560</td>
+</tr>
+</tbody>
+</table>
 <h2 id="bsc">BSC</h2>
-<h3 id="tokenomics">Tokenomics</h3>
+<h3 id="토큰-경제학">토큰 경제학</h3>
 <table>
 <thead>
 <tr>
@@ -1069,8 +1398,62 @@
 </tr>
 </tbody>
 </table>
+<h3 id="rtcic">rtCIC</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rtCICSmartBullVault(BTC/rtCIC)</td>
+<td>0x084Ca8e8690e3e8FE0Bd4836c90B4107cD40E712</td>
+</tr>
+<tr>
+<td>rtCICSmartBearVault(BTC/rtCIC)</td>
+<td>0x9b9B91081f2fb23F4872B7C0e50A6d30e5DD8A8b</td>
+</tr>
+<tr>
+<td>rtCICSmartBullVault(ETH/rtCIC)</td>
+<td>0x6779E7867cf63D6D78D5bbAb7253450529514C65</td>
+</tr>
+<tr>
+<td>rtCICSmartBearVault(ETH/rtCIC)</td>
+<td>0x72F25A7689eC614E0Ff6376308aF96bea110FEca</td>
+</tr>
+</tbody>
+</table>
+<h3 id="rtmner">rtMNER</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rtMNERSmartBullVault(BTC/rtMNER)</td>
+<td>0xCd0e489D8f83Ba71130EEF4D71264a6dbBBae742</td>
+</tr>
+<tr>
+<td>rtMNERSmartBearVault(BTC/rtMNER)</td>
+<td>0x4fBC6710B7C394a8cb19998c3dc541b3D25D36f5</td>
+</tr>
+<tr>
+<td>rtMNERSmartBullVault(ETH/rtMNER)</td>
+<td>0x72eCe83959A1621e1E2798198Ab4CC2EcDE6bf13</td>
+</tr>
+<tr>
+<td>rtMNERSmartBearVault(ETH/rtMNER)</td>
+<td>0xa0fA94f10907a8367D01061C1C80a3298dfBcc35</td>
+</tr>
+</tbody>
+</table>
 <h2 id="polygon">Polygon</h2>
-<h3 id="tokenomics">Tokenomics</h3>
+<h3 id="토큰-경제학">토큰 경제학</h3>
 <table>
 <thead>
 <tr>
@@ -1122,11 +1505,14 @@
 <td>LeverageBearSpreadVault(ETH/USDT)</td>
 <td>0x41Df07a5E58D551164fCAEaD4c1ee67B77a84776</td>
 </tr>
+<tr>
+<td>LeverageBearSpreadVault(BTC/USDT)</td>
+<td>0xD0fb7977df47d7Fe946A21679DAbCe877f7A3a05</td>
+</tr>
 </tbody>
 </table>
-<p>| LeverageBearSpreadVault(BTC/USDT) | 0xD0fb7977df47d7Fe946A21679DAbCe877f7A3a05 |</p>
 <h2 id="sei">Sei</h2>
-<h3 id="tokenomics">Tokenomics</h3>
+<h3 id="토큰-경제학">토큰 경제학</h3>
 <table>
 <thead>
 <tr>
@@ -1195,6 +1581,60 @@
 </tr>
 </tbody>
 </table>
+<h3 id="automator-vaults-ausdc">Automator Vaults (aUSDC)</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RebaseSmartBullVault(ETH/aUSDC)</td>
+<td>0x4Bd6bE959897631fbE5a8Aae01707219850e032f</td>
+</tr>
+<tr>
+<td>RebaseSmartBullVault(BTC/aUSDC)</td>
+<td>0xD812F221FA9bF01C1F475D03Ae853D90Ee91E79D</td>
+</tr>
+<tr>
+<td>RebaseSmartBearVault(ETH/aUSDC)</td>
+<td>0xaA7764bdD6Ee88E2d59933CBb588144c5474503F</td>
+</tr>
+<tr>
+<td>RebaseSmartBearVault(BTC/aUSDC)</td>
+<td>0x0c11a73Ae97A68388d1034662C914B022eD26257</td>
+</tr>
+</tbody>
+</table>
+<h3 id="native-usdc">Native USDC</h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>주소</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SmartBullAAVEVault(ETH/NativeUSDC)</td>
+<td>0x4f1B513F846821559d59e8324EaeF201Cb5B0479</td>
+</tr>
+<tr>
+<td>SmartBearAAVEVault(ETH/NativeUSDC)</td>
+<td>0x989897f1D976EE0b59Bf0A3172C170D8f3Cb84e3</td>
+</tr>
+<tr>
+<td>SmartBullAAVEVault(BTC/NativeUSDC)</td>
+<td>0x00aEca021D0f06c7dee54D58ee6Af47B5645aB19</td>
+</tr>
+<tr>
+<td>SmartBearAAVEVault(BTC/NativeUSDC)</td>
+<td>0x6E72C8726c71a4Cbc6e31ff7d47B399Fa983C7B8</td>
+</tr>
+</tbody>
+</table>
 
                                 
                                 </section>
@@ -1238,7 +1678,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"배포 계약","level":"1.11.4","depth":2,"next":{"title":"시장 조성자 온보딩 프로세스","level":"1.11.5","depth":2,"path":"developer/marketmaker-onboarding-process.md","ref":"developer/marketmaker-onboarding-process.md","articles":[]},"previous":{"title":"서브그래프","level":"1.11.3","depth":2,"path":"developer/subgraphs.md","ref":"developer/subgraphs.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ko","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"developer/contracts.md","mtime":"2026-12-04T09:01:40.759Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ko"}});
+            gitbook.page.hasChanged({"page":{"description":"Ethereum, Arbitrum, BNB Chain, Polygon 및 Sei에 배포된 SOFA 계약 주소.","title":"배포 계약","level":"1.11.4","depth":2,"next":{"title":"시장 조성자 온보딩 프로세스","level":"1.11.5","depth":2,"path":"developer/marketmaker-onboarding-process.md","ref":"developer/marketmaker-onboarding-process.md","articles":[]},"previous":{"title":"서브그래프","level":"1.11.3","depth":2,"path":"developer/subgraphs.md","ref":"developer/subgraphs.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ko","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"developer/contracts.md","mtime":"2026-12-04T09:59:20.106Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ko"}});
         });
     </script>
 </div>

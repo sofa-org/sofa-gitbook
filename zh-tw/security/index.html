@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>安全性 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="安全性是任何去中心化平台的基石。我們將協議安全性定義為涵蓋資產安全、個人信息保護…">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -67,7 +67,7 @@
     <link rel="next" href="bug-bounty.html" />
     
     
-    <link rel="prev" href="../technical-design/automator.html" />
+    <link rel="prev" href="../technical-design/dual.html" />
     
 
     </head>
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 歡迎來到 SOFA 協議 🌏
+                    歡迎來到 SOFA 協議
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    賺取
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    激增
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    領取您的 $RCH 獎勵！🎁
+                    領取您的 $RCH 獎勵！
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    自動化器
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    雙幣
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    智能趨勢
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    通用介面
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="../developer/subgraphs.html">
@@ -564,11 +622,11 @@
                                 <h1 id="安全性">安全性</h1>
 <p>安全性是任何去中心化平台的基石。我們將協議安全性定義為涵蓋資產安全、個人信息保護和智能合約可靠性。針對這些考量，我們從合約設計到協議監控實施了一系列嚴格的安全措施。</p>
 <h2 id="簡單即更安全">簡單即更安全</h2>
-<p>SOFA 的智能合約承載著平台的核心功能，遵循「<strong>簡單即更安全</strong>」的原則。這一原則旨在避免不必要的複雜性，以降低潛在的安全風險。智能合約之間的互動經過精心設計，以確保流程簡化且邏輯清晰，從而最大限度地減少錯誤和漏洞的可能性。此外，<strong>協議的所有智能合約都是開源和透明的，為任何第三方觀察者提供完整的審計試驗</strong>。</p>
+<p>SOFA 的智能合約承載著平台的核心功能，遵循「<strong>簡單即更安全</strong>」的原則。這一原則旨在避免不必要的複雜性，以降低潛在的安全風險。智能合約之間的互動經過精心設計，以確保流程簡化且邏輯清晰，從而最大限度地減少錯誤和漏洞的可能性。此外，協議的所有智能合約都是開源和透明的，為任何第三方觀察者提供完整的可審計軌跡。</p>
 <h2 id="升級機制">升級機制</h2>
-<p>所有 Vault 合約將繼承 OpenZepplin 的可升級合約。經治理投票批准後，<strong>合約可以在不更改合約錢包地址的情況下進行邏輯升級，以確保資產安全</strong>。此機制允許在最小干擾下修復漏洞和優化功能。</p>
+<p>所有 Vault 合約將繼承 OpenZepplin 的可升級合約。經治理投票批准後，合約可以在不更改合約錢包地址的情況下進行邏輯升級，以確保資產安全。此機制允許在最小干擾下修復漏洞和優化功能。</p>
 <h3 id="多次智能合約審計">多次智能合約審計</h3>
-<p><strong>SOFA 將繼續尋求行業頂尖安全公司的專業智能合約審計確認</strong>，以識別和修復潛在的安全缺陷。在項目啟動時，SOFA 的合約代碼將經過多輪嚴格檢查，以達到可用的最高安全審計標準。此外，任何重大協議或功能升級後，將重複進行同樣嚴格的審計過程。</p>
+<p>SOFA 將繼續尋求行業頂尖安全公司的專業智能合約審計確認，以識別和修復潛在的安全缺陷。在項目啟動時，SOFA 的合約代碼將經過多輪嚴格檢查，以達到可用的最高安全審計標準。此外，任何重大協議或功能升級後，將重複進行同樣嚴格的審計過程。</p>
 <p>在此查閱我們的審計報告。</p>
 <ul>
 <li><a href="https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20%28May%202024%29.pdf" target="_blank">Code4rena(Zenith)</a></li>
@@ -576,12 +634,12 @@
 <li><a href="https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf" target="_blank">SigmaPrime</a></li>
 <li><a href="https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf" target="_blank">Automator 經 Code4rena(Zenith) 審計</a></li>
 <li><a href="https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf" target="_blank">Automator2.0 經 Code4rena(Zenith) 審計</a></li>
-<li><a href="https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol" target="_blank">Automator2.0 &amp; 雙幣種經 yAudit 審計</a></li>
+<li><a href="https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol" target="_blank">Automator2.0 與雙幣經 yAudit 審計</a></li>
 </ul>
 <h2 id="247-異常活動監控">24/7 異常活動監控</h2>
-<p>為了持續確保資產安全，<strong>SOFA 已為整個協議實施了 24/7 異常活動監控系統</strong>。該系統可以實時檢測和響應異常交易模式或行為，例如潛在的安全攻擊或異常資金流動。當檢測到威脅時，我們的監控系統可以快速觸發警報並採取必要措施以防止協議損害。</p>
+<p>為了持續確保資產安全，SOFA 已為整個協議實施了 24/7 異常活動監控系統。該系統可以實時檢測和響應異常交易模式或行為，例如潛在的安全攻擊或異常資金流動。當檢測到威脅時，我們的監控系統可以快速觸發警報並採取必要措施以防止協議損害。</p>
 <h2 id="去中心化攻擊抵抗">去中心化攻擊抵抗</h2>
-<p>作為本地 DeFi 協議，SOFA 在去中心化的伺服器網絡上運行，這意味著<strong>由於單點故障導致系統停機的風險極小</strong>。憑藉區塊鏈的分佈式架構，數據在各個節點上被複製和存儲，增強了系統的韌性和對網絡攻擊的抵抗力。</p>
+<p>作為原生 DeFi 協議，SOFA 在去中心化的伺服器網絡上運行，這意味著由於單點故障導致系統停機的風險極小。憑藉區塊鏈的分佈式架構，數據在各個節點上被複製和存儲，增強了系統的韌性和對網絡攻擊的抵抗力。</p>
 <p>去中心化伺服器解決方案相較於傳統數據伺服器提供以下優勢：</p>
 <ul>
 <li><strong>增強穩定性</strong>：通過將服務節點分佈在全球，我們可以確保網站和 dApp 服務的高可靠性，為協議用戶提供不間斷的服務。</li>
@@ -589,7 +647,7 @@
 <li><strong>攻擊抵抗力</strong>：惡意行為者需要同時攻擊多個節點才能影響服務，顯著降低成功的機會並增強協議安全性。</li>
 </ul>
 <h2 id="保護用戶隱私">保護用戶隱私</h2>
-<p>除了堅持我們的去中心化原則外，SOFA 也是用戶隱私和數據保護的堅定支持者。<strong>協議不會收集或存儲任何可用於識別用戶的個人信息，除了他們的錢包地址</strong>。</p>
+<p>除了堅持我們的去中心化原則外，SOFA 也是用戶隱私和數據保護的堅定支持者。除了錢包地址之外，協議不會收集或存儲任何可用於識別用戶的個人信息。</p>
 <p>通過謹慎的合約設計、專業的審計驗證、全天候監控和去中心化運營，SOFA 致力於為所有 DeFi 用戶提供安全、可靠和保護隱私的環境。</p>
 
                                 
@@ -618,7 +676,7 @@
 
             
                 
-                <a href="../technical-design/automator.html" class="navigation navigation-prev " aria-label="Previous page: 自動化器">
+                <a href="../technical-design/dual.html" class="navigation navigation-prev " aria-label="Previous page: 雙幣">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
@@ -634,7 +692,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"安全性","level":"1.7","depth":1,"next":{"title":"漏洞賞金計劃","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"previous":{"title":"自動化器","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"articles":[{"title":"漏洞賞金計劃","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"治理框架","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"外部應急措施與風險因素","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh-tw","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/README.md","mtime":"2026-12-04T09:01:40.830Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"zh-tw"}});
+            gitbook.page.hasChanged({"page":{"description":"安全性是任何去中心化平台的基石。我們將協議安全性定義為涵蓋資產安全、個人信息保護…","title":"安全性","level":"1.7","depth":1,"next":{"title":"漏洞賞金計劃","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"previous":{"title":"雙幣","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]},"articles":[{"title":"漏洞賞金計劃","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"治理框架","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"外部應急措施與風險因素","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh-tw","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/README.md","mtime":"2026-12-04T09:59:20.166Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"zh-tw"}});
         });
     </script>
 </div>

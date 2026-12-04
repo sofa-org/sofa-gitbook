@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>외부 비상 사태 및 위험 요소 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="SOFA 프로토콜을 '위험이 없는' 것으로 설계하기 위해 노력했지만, 예기치 않은 "불가항력" 유형의 위험이 항상 먼 가능성으로 존재한다는 것을 인식하고 있습니다.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA 프로토콜에 오신 것을 환영합니다 🌏
+                    SOFA 프로토콜에 오신 것을 환영합니다
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    수익 얻기
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    서지
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 보상 청구하기! 🎁
+                    $RCH 보상 청구하기!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    자동화기
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    이중 통화
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    스마트 트렌드
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    일반 인터페이스
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="../developer/subgraphs.html">
@@ -562,42 +620,46 @@
                                 <section class="normal markdown-section">
                                 
                                 <h1 id="외부-비상-상황-및-위험-요소">외부 비상 상황 및 위험 요소</h1>
-<p>우리가 SOFA 프로토콜을 '위험이 없는' 것으로 설계하기 위해 노력했지만, 예기치 않은 "불가항력" 유형의 위험이 항상 먼 가능성으로 존재한다는 것을 인식하고 있습니다. 또한, 모든 설계 결정은 자연스럽게 어떤 형태의 타협을 동반하며, 우리는 여기에서 예상되는 '엣지 케이스' 위험 요소를 최대한 나열하려고 했습니다.</p>
+<p>우리가 SOFA 프로토콜을 '위험이 없는' 것으로 설계하기 위해 노력했지만, 예기치 않은 "불가항력" 유형의 위험이 항상 먼 가능성으로 존재한다는 것을 인식하고 있습니다. 또한, 모든 설계 결정은 자연스럽게 어떤 형태의 타협을 동반하며, 우리는 여기에서 예상되는 위험 요소와 '엣지 케이스' 위험 요소를 최대한 나열하려고 했습니다.</p>
 <ol>
-<li><p><strong>불리한 수익 결과 및 변동성</strong></p>
-<ul>
-<li>서지 기반 제품의 경우, 실제 자산 가격 변동이 제품의 조건(예: 장벽 외부)과 불리하게 움직일 경우, 전체 원금을 잃을 위험이 있습니다.</li>
-<li>수익 기반 제품의 경우, 구조의 정확한 이자 지급액은 만기일의 기초 자산 가격 변동 및 가치에 따라 달라집니다.</li>
+<li><strong>불리한 수익 결과 및 변동성</strong><ul>
+<li>Surge 기반 제품의 경우, 실제 자산 가격 변동이 제품의 조건(예: 장벽 외부)과 불리하게 움직일 경우, 전체 원금을 잃을 위험이 있습니다.</li>
+<li>Earn 기반 제품의 경우, 구조의 정확한 이자 지급액은 만기일의 기초 자산 가격 변동 및 가치에 따라 달라집니다.</li>
 </ul>
 </li>
-<li><p><strong>조기 인출 고려 사항</strong></p>
-<ul>
-<li>조기 종료 기능이 있는 특정 제품(즉, 가격이 장벽 중 하나에 도달하거나 초과할 경우, 즉 Knock-out)과 같은 범위 제한 제품의 경우, 거래가 명시된 만기일 이전에 '조기 종료'될 가능성이 있습니다.</li>
-<li>사용자가 금고에서 예치된 자본을 조기에 인출하기로 결정할 경우, 그리고 우리는 다시 강조합니다 - 이는 선택 사항이며 <strong>의무가 아닙니다</strong> - 반환된 자본이 예상되는 기본 수익보다 적을 수 있으며, 드문 경우에는 원래 예치된 금액보다도 적을 수 있습니다.</li>
+</ol>
+<ol>
+<li><strong>조기 인출 고려 사항</strong><ul>
+<li>Rangebound 제품과 같이 조기 종료 기능(즉, 가격이 장벽 중 하나에 도달하거나 초과할 경우, 즉 Knock-out)이 있는 특정 제품의 경우, 거래가 명시된 만기일 이전에 '조기 종료'될 가능성이 있습니다.</li>
+<li>사용자가 금고에서 예치된 자본을 조기에 인출하기로 결정할 경우, 그리고 우리는 다시 강조합니다 - 이는 선택 사항이며 의무가 <strong>아닙니다</strong> - 반환된 자본이 예상되는 기본 수익보다 적을 수 있으며, 드문 경우에는 원래 예치된 금액보다도 적을 수 있습니다.</li>
 <li>파생된 지급액은 거래가 '노크 아웃'되는 시점과 만기 기간, 그리고 이자 계산을 위한 Aave의 현재 이자율에 따라 전적으로 결정됩니다.</li>
 </ul>
 </li>
-<li><p><strong>외부 프로토콜과의 DeFi 확장성 위험</strong></p>
-<ul>
-<li>SOFA.org는 우리의 스테이킹 활동을 위해 Aave와 같은 신뢰할 수 있고 안전하며 검증된 프로토콜을 사용하는 매우 보수적이고 신중한 접근 방식을 채택하고 있습니다. 그러나 외부 제3자 위험 및 악용은 이러한 확립된 프로토콜에서 항상 발생할 수 있습니다.</li>
+</ol>
+<ol>
+<li><strong>외부 프로토콜과의 DeFi 확장성 위험</strong><ul>
+<li>SOFA.org는 우리의 스테이킹 활동을 위해 Aave와 같은 신뢰할 수 있고 안전하며 검증된 프로토콜을 사용하는 매우 보수적이고 신중한 접근 방식을 채택하고 있습니다. 그러나 우리의 통제를 벗어난 외부 제3자 위험 및 악용은 이러한 확립된 프로토콜에서 항상 발생할 수 있습니다.</li>
 <li>파트너 프로토콜의 네트워크는 SOFA 생태계와 DeFi 산업 전반과 함께 성장할 가능성이 높습니다.</li>
 </ul>
 </li>
-<li><p><strong>스테이킹 수익 부족</strong></p>
-<ul>
-<li>대부분의 수익 기반 제품의 경우, '기본 수익' 반환 및 내재된 옵션 프리미엄은 Aave에서 얻은 스테이킹 수익으로 직접 자금을 조달합니다. SOFA 프로토콜은 옵션 프리미엄을 버퍼로 자금을 조달하기 위해 예상 수익의 <em>일부</em>만 사용할 것이지만, Aave 수익이 상상할 수 없는 '블랙 스완' 유형의 사건으로 0%로 붕괴될 경우, 제품은 여전히 수익 부족을 겪을 수 있습니다.</li>
-<li>이 경우, 사용자에게 반환되는 예치금은 사용자가 넣은 금액보다 약간 적을 수 있으며, 그 차이는 Aave 수익 부족에 기인합니다.</li>
+</ol>
+<ol>
+<li><strong>스테이킹 수익 부족</strong><ul>
+<li>대부분의 Earn 기반 제품의 경우, '기본 수익' 반환 및 내재된 옵션 프리미엄은 Aave에서 얻은 스테이킹 수익으로 직접 자금을 조달합니다. SOFA 프로토콜은 버퍼를 두기 위해 예상 수익의 <em>일부</em>만 옵션 프리미엄 자금으로 사용할 것이지만, Aave 수익이 상상할 수 없는 '블랙 스완' 유형의 사건으로 예컨대 0%로 붕괴될 경우, 제품은 여전히 수익 부족을 겪을 수 있습니다.</li>
+<li>이 경우, 사용자에게 반환되는 예치금은 사용자가 넣은 금액보다 아주 약간 적을 수 있으며, 그 차이는 Aave 수익 부족에 기인합니다.</li>
 </ul>
 </li>
-<li><p><strong>블록체인 시스템적 위험</strong></p>
-<ul>
-<li>초기 SOFA 프로토콜은 이더리움 및 EVM 호환 블록체인에 처음 배포되며, 자연스럽게 그들의 지분 증명 프레임워크에 의존합니다.</li>
-<li>블록체인 보안의 상상할 수 없는 타협이나 기타 해킹은 SOFA를 포함한 모든 DeFi 프로토콜의 무결성을 위태롭게 할 수 있습니다.</li>
+</ol>
+<ol>
+<li><strong>블록체인 시스템적 위험</strong><ul>
+<li>초기 SOFA 프로토콜은 이더리움 및 EVM 호환 블록체인에 처음 배포되며, 자연스럽게 그들의 지분 증명 프레임워크에 의존합니다</li>
+<li>블록체인 보안의 상상할 수 없는 침해나 기타 해킹은 SOFA를 포함한 모든 DeFi 프로토콜의 무결성을 위태롭게 할 수 있습니다.</li>
 </ul>
 </li>
-<li><p><strong>스마트 계약 코드 무결성</strong></p>
-<ul>
-<li><a href="http://SOFA.org" target="_blank">SOFA.org</a>는 계약을 감사하기 위해 업계에서 가장 신뢰할 수 있고 전문적인 보안 회사와 협력하고 있으며, 감사는 지속적인 과정으로 보고 프로토콜이 발전함에 따라 더 많은 감사자를 초대할 것입니다.</li>
+</ol>
+<ol>
+<li><strong>스마트 계약 코드 무결성</strong><ul>
+<li><a href="http://SOFA.org" target="_blank">SOFA.org</a>는 계약을 감사하기 위해 업계에서 가장 신뢰할 수 있고 전문적인 보안 회사와 협력해 왔으며 앞으로도 협력할 것입니다. 우리는 감사를 지속적인 과정으로 보고 프로토콜이 발전함에 따라 더 많은 감사자를 초대할 것입니다.</li>
 <li>초기 SOFA 프로토콜은 전체 체인 감사를 통과했습니다.<ul>
 <li><a href="https://code4rena.com/reports/2024-05-sofa-pro-league" target="_blank">Code4rena</a></li>
 <li><a href="https://github.com/peckshield/publications/blob/master/audit_reports/PeckShield-Audit-Report-Sofa-v1.0.pdf" target="_blank">Peckshield</a></li>
@@ -650,7 +712,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"외부 비상 사태 및 위험 요소","level":"1.7.3","depth":2,"next":{"title":"토큰 경제학","level":"1.8","depth":1,"path":"tokenomics/README.md","ref":"tokenomics/README.md","articles":[{"title":"가상의 $RCH 유동성 시나리오 (LP + 누적 에어드랍)","level":"1.8.1","depth":2,"path":"tokenomics/rch-scenario.md","ref":"tokenomics/rch-scenario.md","articles":[]}]},"previous":{"title":"거버넌스 프레임워크","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ko","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/external.md","mtime":"2026-12-04T09:01:40.760Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ko"}});
+            gitbook.page.hasChanged({"page":{"description":"SOFA 프로토콜을 '위험이 없는' 것으로 설계하기 위해 노력했지만, 예기치 않은 \"불가항력\" 유형의 위험이 항상 먼 가능성으로 존재한다는 것을 인식하고 있습니다.","title":"외부 비상 사태 및 위험 요소","level":"1.7.3","depth":2,"next":{"title":"토큰 경제학","level":"1.8","depth":1,"path":"tokenomics/README.md","ref":"tokenomics/README.md","articles":[{"title":"가상의 $RCH 유동성 시나리오 (LP + 누적 에어드랍)","level":"1.8.1","depth":2,"path":"tokenomics/rch-scenario.md","ref":"tokenomics/rch-scenario.md","articles":[]}]},"previous":{"title":"거버넌스 프레임워크","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ko","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/external.md","mtime":"2026-12-04T09:59:20.106Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ko"}});
         });
     </script>
 </div>

@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>外部應急措施與風險因素 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="儘管我們已盡力設計 SOFA 協議以達到「無風險」，但我們意識到不可預見的「不可抗力」類型的風險始終是遙遠的可能性…">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 歡迎來到 SOFA 協議 🌏
+                    歡迎來到 SOFA 協議
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    賺取
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    激增
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    領取您的 $RCH 獎勵！🎁
+                    領取您的 $RCH 獎勵！
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    自動化器
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    雙幣
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    智能趨勢
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    通用介面
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="../developer/subgraphs.html">
@@ -561,42 +619,46 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="外部突發事件與風險因素">外部突發事件與風險因素</h1>
+                                <h1 id="外部應急措施與風險因素">外部應急措施與風險因素</h1>
 <p>儘管我們已盡力設計 SOFA 協議以達到「無風險」，但我們意識到不可預見的「不可抗力」類型的風險始終是遙遠的可能性。此外，每個設計決策自然都伴隨著某種形式的妥協作為權衡，我們已盡力在下方列出一些預期和「邊緣案例」的風險因素。</p>
 <ol>
-<li><p><strong>不利的收益結果與變異性</strong></p>
-<ul>
+<li><strong>不利的收益結果與變異性</strong><ul>
 <li>對於基於 Surge 的產品，如果實際資產價格走勢不利於產品條款（例如超出障礙），則有可能損失全部本金。</li>
 <li>對於基於 Earn 的產品，結構的確切利息支付取決於標的資產的價格走勢和到期日的價值。</li>
 </ul>
 </li>
-<li><p><strong>提前提款考量</strong></p>
-<ul>
-<li>對於具有提前終止功能的特定產品（即如果價格觸及或超過任一障礙，即「敲出」），例如 Rangebound 產品，交易有可能在規定的到期日前「提前終止」。</li>
+</ol>
+<ol>
+<li><strong>提前提款考量</strong><ul>
+<li>對於具有提前終止功能的特定產品（即如果價格觸及或超過任一障礙，即「敲出」），例如區間波動產品，交易有可能在規定的到期日前「提前終止」。</li>
 <li>如果用戶決定提前從保險庫中提取其存入的資本，我們重申這是一個選擇，<strong>而不是</strong>義務，則返回的資本可能低於預期的基本回報，在某些罕見情況下甚至低於原始存入的金額。</li>
-<li>衍生的支付完全取決於交易何時「敲出」與到期長度，以及 Aave 當前的利率用於利息計算。</li>
+<li>衍生的支付完全取決於交易何時被「敲出」相對於到期長度，以及用於利息計算的 Aave 當前利率。</li>
 </ul>
 </li>
-<li><p><strong>與外部協議的 DeFi 擴展性風險</strong></p>
-<ul>
+</ol>
+<ol>
+<li><strong>與外部協議的 DeFi 擴展性風險</strong><ul>
 <li>SOFA.org 採取非常保守和謹慎的方法，使用如 Aave 這樣的知名、安全且經過實戰考驗的協議進行我們的質押活動；然而，外部第三方風險和漏洞可能總是會發生在這些超出我們控制的既有協議中。</li>
 <li>合作協議的網絡可能會隨著 SOFA 生態系統和 DeFi 行業的整體增長而擴大。</li>
 </ul>
 </li>
-<li><p><strong>質押收益赤字</strong></p>
-<ul>
-<li>對於大多數基於 Earn 的產品，「基本收益」回報和內嵌期權溢價直接由 Aave 質押收入資助。雖然 SOFA 協議僅使用預期收入的<em>一部分</em>來資助期權溢價作為緩衝，但如果 Aave 收益崩潰至 0% 作為不可想像的「黑天鵝」事件，產品仍可能遭受收入赤字。</li>
+</ol>
+<ol>
+<li><strong>質押收益赤字</strong><ul>
+<li>對於大多數基於 Earn 的產品，「基本收益」回報和內嵌期權溢價直接由 Aave 質押收入資助。雖然 SOFA 協議僅使用預期收入的<em>一部分</em>來資助期權溢價作為緩衝，但如果 Aave 收益崩潰至 0% 這樣不可想像的「黑天鵝」事件發生，產品仍可能遭受收入赤字。</li>
 <li>在這種情況下，返還給用戶的存款可能會略低於他們投入的金額，差額歸因於 Aave 收益的不足。</li>
 </ul>
 </li>
-<li><p><strong>區塊鏈系統性風險</strong></p>
-<ul>
-<li>初始的 SOFA 協議將首先部署在以太坊和 EVM 兼容的區塊鏈上，自然依賴於其權益證明框架。</li>
-<li>區塊鏈安全性或其他黑客攻擊的不可思議的妥協將危及所有 DeFi 協議的完整性，包括 SOFA。</li>
+</ol>
+<ol>
+<li><strong>區塊鏈系統性風險</strong><ul>
+<li>初始的 SOFA 協議將首先部署在以太坊和 EVM 兼容的區塊鏈上，自然依賴於其權益證明框架</li>
+<li>區塊鏈安全性遭受難以想像的破壞或其他黑客攻擊，將危及所有 DeFi 協議的完整性，包括 SOFA。</li>
 </ul>
 </li>
-<li><p><strong>智能合約代碼完整性</strong></p>
-<ul>
+</ol>
+<ol>
+<li><strong>智能合約代碼完整性</strong><ul>
 <li><a href="http://SOFA.org" target="_blank">SOFA.org</a> 已經並將繼續與行業內最知名和專業的安全公司合作審計我們的合約。我們將審計視為一個持續的過程，並將隨著協議的發展繼續邀請更多的審計員。</li>
 <li>初始的 SOFA 協議已通過完整的鏈審計。<ul>
 <li><a href="https://code4rena.com/reports/2024-05-sofa-pro-league" target="_blank">Code4rena</a></li>
@@ -650,7 +712,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"外部應急措施與風險因素","level":"1.7.3","depth":2,"next":{"title":"代幣經濟學","level":"1.8","depth":1,"path":"tokenomics/README.md","ref":"tokenomics/README.md","articles":[{"title":"假設的 $RCH 流通情境 (LP + 累積空投)","level":"1.8.1","depth":2,"path":"tokenomics/rch-scenario.md","ref":"tokenomics/rch-scenario.md","articles":[]}]},"previous":{"title":"治理框架","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh-tw","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/external.md","mtime":"2026-12-04T09:01:40.831Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"zh-tw"}});
+            gitbook.page.hasChanged({"page":{"description":"儘管我們已盡力設計 SOFA 協議以達到「無風險」，但我們意識到不可預見的「不可抗力」類型的風險始終是遙遠的可能性…","title":"外部應急措施與風險因素","level":"1.7.3","depth":2,"next":{"title":"代幣經濟學","level":"1.8","depth":1,"path":"tokenomics/README.md","ref":"tokenomics/README.md","articles":[{"title":"假設的 $RCH 流通情境 (LP + 累積空投)","level":"1.8.1","depth":2,"path":"tokenomics/rch-scenario.md","ref":"tokenomics/rch-scenario.md","articles":[]}]},"previous":{"title":"治理框架","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"zh-tw","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/external.md","mtime":"2026-12-04T09:59:20.167Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"zh-tw"}});
         });
     </script>
 </div>

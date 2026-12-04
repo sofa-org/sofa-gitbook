@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Открытые API для маркетмейкеров · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="Наша RFQ-платформа требует подписи партнера для одобрения запросов, после чего следует процедура проверки.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Добро пожаловать в протоколы SOFA 🌏
+                    Добро пожаловать в протоколы SOFA
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    Заработок
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    Скачок
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Получение ваших вознаграждений $RCH! 🎁
+                    Получение ваших вознаграждений $RCH!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    Автоматизатор
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    Dual Currency
             
                 </a>
             
@@ -380,7 +393,7 @@
                 <a href="../tokenomics/rch-scenario.html">
             
                     
-                    Гипотетический сценарий $RCH (LP + Кумулятивныеairdrops)
+                    Гипотетический сценарий обращения $RCH (LP + накопленные аирдропы)
             
                 </a>
             
@@ -398,7 +411,7 @@
                 <a href="../sofa-point/">
             
                     
-                    $SOFA Очки
+                    Очки $SOFA
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="dapp-open-apis-dnt.html">
+            
+                <a href="dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="dapp-open-apis-smart-trend.html">
+            
+                <a href="dapp-open-apis-smart-trend.html">
+            
+                    
+                    Smart Trend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="dapp-open-apis-generic.html">
+            
+                <a href="dapp-open-apis-generic.html">
+            
+                    
+                    Общий интерфейс
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="subgraphs.html">
@@ -477,7 +535,7 @@
                 <a href="contracts.html">
             
                     
-                    Контракты на развертывание
+                    Развернутые контракты
             
                 </a>
             
@@ -561,13 +619,13 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="открытые-api-для-маркетмейкера">Открытые API для маркетмейкера</h1>
+                                <h1 id="открытые-api-для-маркетмейкеров">Открытые API для маркетмейкеров</h1>
 <h2 id="спецификация">Спецификация</h2>
 <h3 id="префикс">Префикс</h3>
 <ol>
 <li>Для обеспечения безопасности транзакций используйте HTTPS для передачи данных.</li>
-<li>JSON является форматом обмена данными.</li>
-<li>Кодировка символов UTF-8 применяется повсеместно.</li>
+<li>Форматом обмена данными является JSON.</li>
+<li>Повсеместно применяется кодировка символов UTF-8.</li>
 <li>Алгоритм подписи интерфейса использует HMAC-SHA256.</li>
 <li>Используется временная метка UNIX в миллисекундах, представляющая количество миллисекунд с 1 января 1970 года, 0:00:00.</li>
 </ol>
@@ -576,9 +634,9 @@
 <table>
 <thead>
 <tr>
-<th>name</th>
-<th>type</th>
-<th>remark</th>
+<th>имя</th>
+<th>тип</th>
+<th>примечание</th>
 </tr>
 </thead>
 <tbody>
@@ -590,7 +648,7 @@
 <tr>
 <td>H-Api-Key</td>
 <td>string</td>
-<td>[Header]API ключ</td>
+<td>[Header]API-ключ</td>
 </tr>
 <tr>
 <td>H-Timestamp</td>
@@ -613,9 +671,9 @@
 <table>
 <thead>
 <tr>
-<th>name</th>
-<th>type</th>
-<th>ramark</th>
+<th>имя</th>
+<th>тип</th>
+<th>примечание</th>
 </tr>
 </thead>
 <tbody>
@@ -637,36 +695,41 @@
 </tbody>
 </table>
 <h3 id="генерация-подписи">Генерация подписи</h3>
-<p>Наша платформа RFQ требует подписи партнеров для одобрения запросов, за которыми следует процедура проверки. Ошибка проверки приведет к отказу платформы с ответом <code>401</code> Unauthorized.</p>
+<p>Наша RFQ-платформа требует подписи партнера для одобрения запросов, после чего следует процедура проверки. Неудачная проверка приведет к отклонению запроса платформой с ответом <code>401</code> Unauthorized.</p>
 <h4 id="формирование-строки-подписи">Формирование строки подписи:</h4>
 <p>Строка подписи состоит из пяти строк, каждая из которых представляет параметр. Каждая строка заканчивается точкой с запятой, включая последнюю строку. Действительная временная метка и nonce запроса берутся из параметров <code>H-Timestamp</code> и <code>H-Nonce</code> в заголовке соответственно.</p>
-<pre><code>Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
-</code></pre><h4 id="заполнение-подписи">Заполнение подписи</h4>
+<pre><code class="lang-text">Timestamp;NonceStr;HTTP_METHOD();URI();RequestBody;
+</code></pre>
+<h4 id="вычисление-подписи">Вычисление подписи</h4>
 <p>Используйте <code>SecretKey</code> для шифрования <code>StringToSign</code> с помощью <code>HMAC-SHA256</code>.</p>
-<pre><code>StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
+<pre><code class="lang-text">StringToSign = Timestamp + ";" + NonceStr + ";" + UPPERCASE(HTTP_METHOD()) + ";" + URI() + ";" + RequestBody + ";";
 Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign ) );
-</code></pre><h4 id="установка-http-заголовков">Установка HTTP заголовков</h4>
-<p>Запрос передает подпись через заголовок <code>HTTP Authorization</code>. Заголовок <code>Authorization</code> состоит из двух частей: <strong>тип аутентификации</strong> и <strong>информация о подписи</strong>.</p>
-<pre><code>Authorization: AuthenticationType SignatureInformation
-</code></pre><ol>
+</code></pre>
+<h4 id="установка-http-заголовков">Установка HTTP-заголовков</h4>
+<p>Запрос передает подпись через заголовок <code>HTTP Authorization</code>. <code>Authorization header</code> состоит из двух частей: <strong>тип аутентификации</strong> и <strong>информация о подписи</strong>.</p>
+<pre><code class="lang-http"><span class="hljs-attribute">Authorization</span><span class="hljs-punctuation">: </span>AuthenticationType SignatureInformation
+</code></pre>
+<ol>
 <li>Тип аутентификации: <code>[mm_id]-hmac-sha256</code></li>
 <li>Информация о подписи: <code>Signature</code></li>
 </ol>
-<pre><code>Authorization: [mm_id]-hmac-sha256 Signature
-</code></pre><p><em>Примечание:</em></p>
+<pre><code class="lang-http"><span class="hljs-attribute">Authorization</span><span class="hljs-punctuation">: </span>[mm_id]-hmac-sha256 Signature
+</code></pre>
+<p><em>Примечание:</em></p>
 <ul>
-<li>Метод запроса должен быть написан заглавными буквами.</li>
+<li>Метод запроса должен быть написан ЗАГЛАВНЫМИ буквами.</li>
 <li><code>RequestBody</code>, используемое для подписи, должно соответствовать содержимому тела запроса.</li>
 <li>Для запросов GET и DELETE <code>URI</code> должен включать параметры запроса (например, /api/v1/result?orderId=123).<ul>
 <li>Если тело запроса отсутствует (что обычно для запросов GET), тело запроса должно быть пустой строкой ("").</li>
 </ul>
 </li>
-<li>Действительная метка времени (H-Timestamp) определяется запрашивающей стороной; запросы, превышающие действительную метку времени, будут отклонены сервером RFQ.</li>
+<li>Действительная временная метка (H-Timestamp) определяется запрашивающей стороной; запросы, вышедшие за пределы действительной временной метки, будут отклонены сервером RFQ.</li>
 </ul>
 <h2 id="rfq">RFQ</h2>
-<h3 id="предоставить-котировку-dnt-rfq">Предоставить котировку DNT RFQ</h3>
-<pre><code>GET rfq/dnt/quote
-</code></pre><p><strong>Параметры</strong></p>
+<h3 id="предоставление-котировки-dnt-rfq">Предоставление котировки DNT RFQ</h3>
+<pre><code class="lang-http">GET rfq/dnt/quote
+</code></pre>
+<p><strong>Параметры</strong></p>
 <table>
 <thead>
 <tr>
@@ -679,122 +742,122 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <tbody>
 <tr>
 <td>vault</td>
-<td>да</td>
-<td>строка</td>
+<td>true</td>
+<td>string</td>
 <td>Адрес хранилища</td>
 </tr>
 <tr>
 <td>chainId</td>
-<td>да</td>
-<td>целое</td>
-<td>Идентификатор цепочки</td>
+<td>true</td>
+<td>int</td>
+<td>ID сети</td>
 </tr>
 <tr>
 <td>expiry</td>
-<td>да</td>
-<td>длинное</td>
-<td>Время истечения в секундах, например, 1672387200</td>
+<td>true</td>
+<td>long</td>
+<td>Время истечения, временная метка в секундах, например, 1672387200</td>
 </tr>
 <tr>
 <td>lowerBarrier</td>
-<td>да</td>
-<td>число</td>
-<td>Нижняя граница</td>
+<td>true</td>
+<td>number</td>
+<td>Нижний барьер</td>
 </tr>
 <tr>
 <td>upperBarrier</td>
-<td>да</td>
-<td>число</td>
-<td>Верхняя граница</td>
+<td>true</td>
+<td>number</td>
+<td>Верхний барьер</td>
 </tr>
 <tr>
 <td>depositAmount</td>
-<td>да</td>
-<td>число</td>
+<td>true</td>
+<td>number</td>
 <td>Депозит</td>
 </tr>
 <tr>
 <td>premiumAmount</td>
-<td>да</td>
-<td>число</td>
+<td>true</td>
+<td>number</td>
 <td>Премия</td>
 </tr>
 <tr>
 <td>protectedFundingAmount</td>
-<td>нет</td>
-<td>число</td>
-<td>Защищенный интерес (null, если RISKY)</td>
+<td>false</td>
+<td>number</td>
+<td>Защищенные проценты (null при RISKY)</td>
 </tr>
 <tr>
 <td>deadline</td>
-<td>да</td>
-<td>длинное</td>
-<td>Срок действия котировки, например, 1672387200</td>
+<td>true</td>
+<td>long</td>
+<td>Крайний срок котировки, например, 1672387200</td>
 </tr>
 <tr>
 <td>takerWallet</td>
-<td>нет</td>
-<td>строка</td>
-<td>Адрес кошелька принимающей стороны</td>
+<td>false</td>
+<td>string</td>
+<td>Адрес кошелька тейкера</td>
 </tr>
 <tr>
 <td>anchorPricesDecimal</td>
-<td>да</td>
-<td>длинное</td>
+<td>true</td>
+<td>long</td>
 <td></td>
 </tr>
 <tr>
 <td>makerCollateralDecimal</td>
-<td>да</td>
-<td>длинное</td>
+<td>true</td>
+<td>long</td>
 <td></td>
 </tr>
 <tr>
 <td>collateralAtRiskDecimal</td>
-<td>да</td>
-<td>длинное</td>
+<td>true</td>
+<td>long</td>
 <td></td>
 </tr>
 <tr>
 <td>totalCollateralDecimal</td>
-<td>да</td>
-<td>длинное</td>
+<td>true</td>
+<td>long</td>
 <td></td>
 </tr>
 <tr>
 <td>underlyingPair</td>
-<td>да</td>
-<td>строка</td>
-<td>Основная пара, например, BTC-USDT</td>
+<td>true</td>
+<td>string</td>
+<td>Базовая пара, например BTC-USDT</td>
 </tr>
 <tr>
 <td>trackingSource</td>
-<td>да</td>
-<td>строка</td>
-<td>Источники данных, используемые для отслеживания основной стоимости, например, DERIBIT</td>
+<td>true</td>
+<td>string</td>
+<td>Источники данных, используемые для отслеживания стоимости базового актива, например DERIBIT</td>
 </tr>
 <tr>
 <td>depositCoin</td>
-<td>да</td>
-<td>строка</td>
-<td>Валюта / монета премии, уплаченной для подписки DNT</td>
+<td>true</td>
+<td>string</td>
+<td>Валюта / монета премии, уплаченной для подписки на DNT</td>
 </tr>
 <tr>
 <td>tradingFeeRate</td>
-<td>да</td>
-<td>число</td>
+<td>true</td>
+<td>number</td>
 <td></td>
 </tr>
 <tr>
 <td>settlementFeeRate</td>
-<td>да</td>
-<td>число</td>
+<td>true</td>
+<td>number</td>
 <td></td>
 </tr>
 <tr>
 <td>riskType</td>
-<td>да</td>
-<td>строка</td>
+<td>true</td>
+<td>string</td>
 <td>Тип: PROTECTED, RISKY</td>
 </tr>
 </tbody>
@@ -811,37 +874,37 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <tbody>
 <tr>
 <td>timestamp</td>
-<td>длинное</td>
-<td>Время котировки</td>
+<td>long</td>
+<td>Временная метка котировки</td>
 </tr>
 <tr>
 <td>vault</td>
-<td>строка</td>
+<td>string</td>
 <td></td>
 </tr>
 <tr>
 <td>chainId</td>
-<td>целое</td>
+<td>int</td>
 <td></td>
 </tr>
 <tr>
 <td>expiry</td>
-<td>длинное</td>
-<td>Время истечения, например, 1672387200</td>
+<td>long</td>
+<td>Временная метка истечения, например, 1672387200</td>
 </tr>
 <tr>
 <td>anchorPrices</td>
-<td>список[строка]</td>
+<td>list[string]</td>
 <td>20000000000,30000000000</td>
 </tr>
 <tr>
 <td>makerCollateral</td>
-<td>строка</td>
+<td>string</td>
 <td></td>
 </tr>
 <tr>
 <td>totalCollateral</td>
-<td>строка</td>
+<td>string</td>
 <td></td>
 </tr>
 <tr>
@@ -857,7 +920,7 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 <tr>
 <td>deadline</td>
 <td>long</td>
-<td>Временная метка срока действия заявки</td>
+<td>Временная метка крайнего срока котировки</td>
 </tr>
 <tr>
 <td>makerWallet</td>
@@ -871,15 +934,16 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
 </tr>
 </tbody>
 </table>
-<p>Note:</p>
+<p>Примечание:</p>
 <ol>
-<li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>c</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>A</mi><mi>t</mi><mi>R</mi><mi>i</mi><mi>s</mi><mi>k</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>=</mo><mo>=</mo><mi>p</mi><mi>r</mi><mi>e</mi><mi>m</mi><mi>i</mi><mi>u</mi><mi>m</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">collateralAtRisk - makerCollateral == premiumAmount</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">c</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">A</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.00773em;">R</span><span class="mord mathit">i</span><span class="mord mathit">s</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mrel">=</span><span class="mrel">=</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit">m</span><span class="mord mathit">i</span><span class="mord mathit">u</span><span class="mord mathit">m</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span></span></span></span></li>
+<li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>c</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>A</mi><mi>t</mi><mi>R</mi><mi>i</mi><mi>s</mi><mi>k</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>=</mo><mo>=</mo><mi>p</mi><mi>r</mi><mi>e</mi><mi>m</mi><mi>i</mi><mi>u</mi><mi>m</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">collateralAtRisk - makerCollateral ==  premiumAmount</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">c</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">A</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.00773em;">R</span><span class="mord mathit">i</span><span class="mord mathit">s</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mrel">=</span><span class="mrel">=</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit">m</span><span class="mord mathit">i</span><span class="mord mathit">u</span><span class="mord mathit">m</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>=</mo><mo>=</mo><mi>d</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">totalCollateral - makerCollateral == depositAmount</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">t</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mrel">=</span><span class="mrel">=</span><span class="mord mathit">d</span><span class="mord mathit">e</span><span class="mord mathit">p</span><span class="mord mathit">o</span><span class="mord mathit">s</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span></span></span></span></li>
 </ol>
 <p><strong>Примеры</strong></p>
 <p>URL запроса</p>
-<pre><code>rfq/dnt/quote
-</code></pre><p>Параметры</p>
+<pre><code class="lang-http">rfq/dnt/quote
+</code></pre>
+<p>Параметры</p>
 <pre><code class="lang-json">{
     <span class="hljs-string">"rfqId"</span>:<span class="hljs-number">1233992</span>,
     <span class="hljs-string">"apy"</span>:<span class="hljs-number">0.25</span>,
@@ -895,17 +959,17 @@ Signature = BASE64_STRING( HMAC-SHA256( BASE64_DECODE(SecretKey), StringToSign )
     <span class="hljs-string">"signature"</span>:<span class="hljs-string">"dsdkksdsksdk"</span>
 }
 </code></pre>
-<h3 id="предоставить-заявку-на-котировку-бычьегомедвежьего-тренда">Предоставить заявку на котировку бычьего/медвежьего тренда</h3>
-<pre><code>
-GET rfq/smart-trend/quote
-</code></pre><p><strong>Параметры</strong></p>
+<h3 id="предоставление-котировки-bullbear-trend-rfq">Предоставление котировки Bull/Bear Trend RFQ</h3>
+<pre><code class="lang-http">GET rfq/smart-trend/quote
+</code></pre>
+<p><strong>Параметры</strong></p>
 <table>
 <thead>
 <tr>
-<th>name</th>
-<th>required</th>
-<th>type</th>
-<th>description</th>
+<th>имя</th>
+<th>обязательно</th>
+<th>тип</th>
+<th>описание</th>
 </tr>
 </thead>
 <tbody>
@@ -919,31 +983,31 @@ GET rfq/smart-trend/quote
 <td>chainId</td>
 <td>true</td>
 <td>int</td>
-<td>Идентификатор цепочки</td>
+<td>ID сети</td>
 </tr>
 <tr>
 <td>expiry</td>
 <td>true</td>
 <td>long</td>
-<td>Время истечения в секундах, например, 1672387200</td>
+<td>Время истечения, временная метка в секундах, например, 1672387200</td>
 </tr>
 <tr>
 <td>direction</td>
 <td>true</td>
 <td>string</td>
-<td>БУЛЛИШ / БИРРИШ</td>
+<td>BULLISH / BEARISH</td>
 </tr>
 <tr>
 <td>lowerStrike</td>
 <td>true</td>
 <td>number</td>
-<td>Нижняя граница</td>
+<td>Нижний барьер</td>
 </tr>
 <tr>
 <td>upperStrike</td>
 <td>true</td>
 <td>number</td>
-<td>Верхняя граница</td>
+<td>Верхний барьер</td>
 </tr>
 <tr>
 <td>depositAmount</td>
@@ -961,19 +1025,19 @@ GET rfq/smart-trend/quote
 <td>protectedFundingAmount</td>
 <td>false</td>
 <td>number</td>
-<td>Защищенный интерес (null при RISKY)</td>
+<td>Защищенные проценты (null при RISKY)</td>
 </tr>
 <tr>
 <td>deadline</td>
 <td>true</td>
 <td>long</td>
-<td>Срок действия котировки, например, 1672387200</td>
+<td>Крайний срок котировки, например, 1672387200</td>
 </tr>
 <tr>
 <td>takerWallet</td>
 <td>false</td>
 <td>string</td>
-<td>Адрес кошелька принимающей стороны</td>
+<td>Адрес кошелька тейкера</td>
 </tr>
 <tr>
 <td>anchorPricesDecimal</td>
@@ -1003,13 +1067,13 @@ GET rfq/smart-trend/quote
 <td>underlyingPair</td>
 <td>true</td>
 <td>string</td>
-<td>Основная пара, например, BTC-USDT</td>
+<td>Базовая пара, например BTC-USDT</td>
 </tr>
 <tr>
 <td>trackingSource</td>
 <td>true</td>
 <td>string</td>
-<td>Источники данных, используемые для отслеживания основной стоимости, например, DERIBIT</td>
+<td>Источники данных, используемые для отслеживания стоимости базового актива, например DERIBIT</td>
 </tr>
 <tr>
 <td>tradingFeeRate</td>
@@ -1027,13 +1091,13 @@ GET rfq/smart-trend/quote
 <td>depositCoin</td>
 <td>true</td>
 <td>string</td>
-<td>Валюта / Монета премии, уплаченной за подписку на Smart Trend</td>
+<td>Валюта / монета премии, уплаченной для подписки на Smart Trend</td>
 </tr>
 <tr>
 <td>riskType</td>
 <td>true</td>
 <td>string</td>
-<td>Тип: ЗАЩИЩЕННЫЙ, РИСКОВЫЙ</td>
+<td>Тип: PROTECTED, RISKY</td>
 </tr>
 </tbody>
 </table>
@@ -1041,16 +1105,16 @@ GET rfq/smart-trend/quote
 <table>
 <thead>
 <tr>
-<th>name</th>
-<th>type</th>
-<th>description</th>
+<th>имя</th>
+<th>тип</th>
+<th>описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>timestamp</td>
 <td>long</td>
-<td>Время котировки</td>
+<td>Временная метка котировки</td>
 </tr>
 <tr>
 <td>vault</td>
@@ -1065,7 +1129,7 @@ GET rfq/smart-trend/quote
 <tr>
 <td>expiry</td>
 <td>long</td>
-<td>Время истечения, например, 1672387200</td>
+<td>Временная метка истечения, например, 1672387200</td>
 </tr>
 <tr>
 <td>anchorPrices</td>
@@ -1090,7 +1154,7 @@ GET rfq/smart-trend/quote
 <tr>
 <td>deadline</td>
 <td>long</td>
-<td>Время окончания запроса</td>
+<td>Временная метка крайнего срока котировки</td>
 </tr>
 <tr>
 <td>makerWallet</td>
@@ -1115,16 +1179,17 @@ GET rfq/smart-trend/quote
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>=</mo><mi>d</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>+</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">totalCollateral = depositAmount + makerCollateral</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">t</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mrel">=</span><span class="mord mathit">d</span><span class="mord mathit">e</span><span class="mord mathit">p</span><span class="mord mathit">o</span><span class="mord mathit">s</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mbin">+</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>a</mi><mi>n</mi><mi>c</mi><mi>h</mi><mi>o</mi><mi>r</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi><mi>s</mi><mo>=</mo><mo>[</mo><mi>l</mi><mi>o</mi><mi>w</mi><mi>e</mi><mi>r</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mo separator="true">,</mo><mi>u</mi><mi>p</mi><mi>p</mi><mi>e</mi><mi>r</mi><mi>S</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>k</mi><mi>e</mi><mo>]</mo></mrow><annotation encoding="application/x-tex">anchorPrices = [lowerStrike, upperStrike]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.75em;"></span><span class="strut bottom" style="height:1em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord mathit">a</span><span class="mord mathit">n</span><span class="mord mathit">c</span><span class="mord mathit">h</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit">c</span><span class="mord mathit">e</span><span class="mord mathit">s</span><span class="mrel">=</span><span class="mopen">[</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02691em;">w</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mpunct">,</span><span class="mord mathit">u</span><span class="mord mathit">p</span><span class="mord mathit">p</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.05764em;">S</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">i</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mclose">]</span></span></span></span></li>
 </ul>
-<h3 id="предоставить-двойную-котировку-rfq">Предоставить двойную котировку RFQ</h3>
-<pre><code>GET rfq/dual/quote
-</code></pre><p><strong>Параметры</strong></p>
+<h3 id="предоставление-котировки-dual-rfq">Предоставление котировки Dual RFQ</h3>
+<pre><code class="lang-http">GET rfq/dual/quote
+</code></pre>
+<p><strong>Параметры</strong></p>
 <table>
 <thead>
 <tr>
-<th>name</th>
-<th>required</th>
-<th>type</th>
-<th>description</th>
+<th>имя</th>
+<th>обязательно</th>
+<th>тип</th>
+<th>описание</th>
 </tr>
 </thead>
 <tbody>
@@ -1138,19 +1203,19 @@ GET rfq/smart-trend/quote
 <td>chainId</td>
 <td>true</td>
 <td>int</td>
-<td>Идентификатор цепочки</td>
+<td>ID сети</td>
 </tr>
 <tr>
 <td>expiry</td>
 <td>true</td>
 <td>long</td>
-<td>Время истечения в секундах, например, 1672387200</td>
+<td>Время истечения, временная метка в секундах, например, 1672387200</td>
 </tr>
 <tr>
 <td>strike</td>
 <td>true</td>
 <td>number</td>
-<td>Цена исполнения</td>
+<td>Цена страйка</td>
 </tr>
 <tr>
 <td>type</td>
@@ -1168,7 +1233,7 @@ GET rfq/smart-trend/quote
 <td>deadline</td>
 <td>true</td>
 <td>long</td>
-<td>Срок действия котировки, например, 1672387200</td>
+<td>Крайний срок котировки, например, 1672387200</td>
 </tr>
 <tr>
 <td>refDateTime</td>
@@ -1180,7 +1245,7 @@ GET rfq/smart-trend/quote
 <td>takerWallet</td>
 <td>false</td>
 <td>string</td>
-<td>Адрес кошелька получателя</td>
+<td>Адрес кошелька тейкера</td>
 </tr>
 <tr>
 <td>anchorPriceDecimal</td>
@@ -1204,19 +1269,19 @@ GET rfq/smart-trend/quote
 <td>underlyingPair</td>
 <td>true</td>
 <td>string</td>
-<td>Основная пара, например, BTC-USDT</td>
+<td>Базовая пара, например BTC-USDT</td>
 </tr>
 <tr>
 <td>trackingSource</td>
 <td>true</td>
 <td>string</td>
-<td>Источники данных, используемые для отслеживания основной стоимости, например, DERIBIT</td>
+<td>Источники данных, используемые для отслеживания стоимости базового актива, например DERIBIT</td>
 </tr>
 <tr>
 <td>depositCoin</td>
 <td>true</td>
 <td>string</td>
-<td>Валюта / Монета премии, уплаченной за подписку на Dual</td>
+<td>Валюта / монета премии, уплаченной для подписки на Dual</td>
 </tr>
 <tr>
 <td>depositCoinTokenAddress</td>
@@ -1238,20 +1303,20 @@ GET rfq/smart-trend/quote
 </tr>
 </tbody>
 </table>
-<p><strong>Response</strong></p>
+<p><strong>Ответ</strong></p>
 <table>
 <thead>
 <tr>
-<th>name</th>
-<th>type</th>
-<th>description</th>
+<th>имя</th>
+<th>тип</th>
+<th>описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>timestamp</td>
 <td>long</td>
-<td>Время метки котировки</td>
+<td>Временная метка котировки</td>
 </tr>
 <tr>
 <td>vault</td>
@@ -1266,7 +1331,7 @@ GET rfq/smart-trend/quote
 <tr>
 <td>expiry</td>
 <td>long</td>
-<td>Время истечения, например, 1672387200</td>
+<td>Временная метка истечения, например, 1672387200</td>
 </tr>
 <tr>
 <td>anchorPrice</td>
@@ -1286,7 +1351,7 @@ GET rfq/smart-trend/quote
 <tr>
 <td>deadline</td>
 <td>long</td>
-<td>Время истечения котировки</td>
+<td>Временная метка крайнего срока котировки</td>
 </tr>
 <tr>
 <td>makerWallet</td>
@@ -1300,12 +1365,12 @@ GET rfq/smart-trend/quote
 </tr>
 </tbody>
 </table>
-<h2 id="appendix">Appendix</h2>
+<h2 id="приложение">Приложение</h2>
 <table>
 <thead>
 <tr>
-<th>Code</th>
-<th>Message</th>
+<th>Код</th>
+<th>Сообщение</th>
 </tr>
 </thead>
 <tbody>
@@ -1327,7 +1392,7 @@ GET rfq/smart-trend/quote
 </tr>
 <tr>
 <td>3002</td>
-<td>Сумма депозита вне <em>depositRange</em>.</td>
+<td>Сумма депозита находится вне <em>depositRange</em>.</td>
 </tr>
 <tr>
 <td>3003</td>
@@ -1343,22 +1408,22 @@ GET rfq/smart-trend/quote
 </tr>
 <tr>
 <td>3006</td>
-<td>Временно не предоставляем услугу.</td>
+<td>Сервис временно не предоставляется.</td>
 </tr>
 <tr>
 <td>3007</td>
-<td>Превышен лимит частоты API. Попробуйте замедлиться.</td>
+<td>Превышен лимит частоты запросов API. Попробуйте замедлиться.</td>
 </tr>
 <tr>
 <td>3100</td>
-<td>Создание заказа не удалось.</td>
+<td>Не удалось создать ордер.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Required Functions</strong>：</p>
+<p><strong>Необходимые функции</strong>：</p>
 <ul>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>p</mi><mi>r</mi><mi>e</mi><mi>m</mi><mi>i</mi><mi>u</mi><mi>m</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>c</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>A</mi><mi>t</mi><mi>R</mi><mi>i</mi><mi>s</mi><mi>k</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">premiumAmount = collateralAtRisk - makerCollateral</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit">m</span><span class="mord mathit">i</span><span class="mord mathit">u</span><span class="mord mathit">m</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit">c</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">A</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.00773em;">R</span><span class="mord mathit">i</span><span class="mord mathit">s</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span></span></span></span></li>
-<li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>d</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">depositAmount = totalCollater - makerCollateral</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">d</span><span class="mord mathit">e</span><span class="mord mathit">p</span><span class="mord mathit">o</span><span class="mord mathit">s</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit">t</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span></span></span></span></li>
+<li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>d</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mo>−</mo><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mi>r</mi><mi>C</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">depositAmount = totalCollateral - makerCollateral</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">d</span><span class="mord mathit">e</span><span class="mord mathit">p</span><span class="mord mathit">o</span><span class="mord mathit">s</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit">t</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mbin">−</span><span class="mord mathit">m</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit" style="margin-right:0.07153em;">C</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>b</mi><mi>o</mi><mi>o</mi><mi>k</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>Q</mi><mi>u</mi><mi>a</mi><mi>n</mi><mi>t</mi><mi>i</mi><mi>t</mi><mi>y</mi><mo>=</mo><mi>c</mi><mi>o</mi><mi>l</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>A</mi><mi>t</mi><mi>R</mi><mi>i</mi><mi>s</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">bookingQuantity = collateralAtRisk</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.69444em;"></span><span class="strut bottom" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="base textstyle uncramped"><span class="mord mathit">b</span><span class="mord mathit">o</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.03148em;">k</span><span class="mord mathit">i</span><span class="mord mathit">n</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">Q</span><span class="mord mathit">u</span><span class="mord mathit">a</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mord mathit">i</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.03588em;">y</span><span class="mrel">=</span><span class="mord mathit">c</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">a</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">A</span><span class="mord mathit">t</span><span class="mord mathit" style="margin-right:0.00773em;">R</span><span class="mord mathit">i</span><span class="mord mathit">s</span><span class="mord mathit" style="margin-right:0.03148em;">k</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>p</mi><mi>r</mi><mi>o</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>e</mi><mi>d</mi><mi>F</mi><mi>u</mi><mi>n</mi><mi>d</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>A</mi><mi>m</mi><mi>o</mi><mi>u</mi><mi>n</mi><mi>t</mi><mo>=</mo><mi>p</mi><mi>r</mi><mi>o</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>e</mi><mi>d</mi><mi>F</mi><mi>u</mi><mi>n</mi><mi>d</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>A</mi><mi>P</mi><mi>Y</mi><mo>∗</mo><mo>(</mo><mi>e</mi><mi>x</mi><mi>p</mi><mi>D</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>T</mi><mi>i</mi><mi>m</mi><mi>e</mi><mo>−</mo><mi>r</mi><mi>e</mi><mi>f</mi><mi>D</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>T</mi><mi>i</mi><mi>m</mi><mi>e</mi><mo>)</mo><mi mathvariant="normal">/</mi><mn>3</mn><mn>6</mn><mn>5</mn></mrow><annotation encoding="application/x-tex">projectedFundingAmount = projectedFundingAPY * (expDateTime - refDateTime) / 365</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.75em;"></span><span class="strut bottom" style="height:1em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.05724em;">j</span><span class="mord mathit">e</span><span class="mord mathit">c</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit">d</span><span class="mord mathit" style="margin-right:0.13889em;">F</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">d</span><span class="mord mathit">i</span><span class="mord mathit">n</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">A</span><span class="mord mathit">m</span><span class="mord mathit">o</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">t</span><span class="mrel">=</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.05724em;">j</span><span class="mord mathit">e</span><span class="mord mathit">c</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit">d</span><span class="mord mathit" style="margin-right:0.13889em;">F</span><span class="mord mathit">u</span><span class="mord mathit">n</span><span class="mord mathit">d</span><span class="mord mathit">i</span><span class="mord mathit">n</span><span class="mord mathit" style="margin-right:0.03588em;">g</span><span class="mord mathit">A</span><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.22222em;">Y</span><span class="mbin">∗</span><span class="mopen">(</span><span class="mord mathit">e</span><span class="mord mathit">x</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">D</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">i</span><span class="mord mathit">m</span><span class="mord mathit">e</span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.10764em;">f</span><span class="mord mathit" style="margin-right:0.02778em;">D</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">i</span><span class="mord mathit">m</span><span class="mord mathit">e</span><span class="mclose">)</span><span class="mord mathrm">/</span><span class="mord mathrm">3</span><span class="mord mathrm">6</span><span class="mord mathrm">5</span></span></span></span></li>
 <li><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>T</mi><mi>e</mi><mi>n</mi><mi>o</mi><mi>r</mi><mo>=</mo><mo>(</mo><mi>e</mi><mi>x</mi><mi>p</mi><mi>D</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>T</mi><mi>i</mi><mi>m</mi><mi>e</mi><mo>−</mo><mi>r</mi><mi>e</mi><mi>f</mi><mi>D</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>T</mi><mi>i</mi><mi>m</mi><mi>e</mi><mo>)</mo><mi mathvariant="normal">/</mi><mn>3</mn><mn>6</mn><mn>5</mn></mrow><annotation encoding="application/x-tex">Tenor = (expDateTime - refDateTime) / 365</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.75em;"></span><span class="strut bottom" style="height:1em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">e</span><span class="mord mathit">n</span><span class="mord mathit">o</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mrel">=</span><span class="mopen">(</span><span class="mord mathit">e</span><span class="mord mathit">x</span><span class="mord mathit">p</span><span class="mord mathit" style="margin-right:0.02778em;">D</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">i</span><span class="mord mathit">m</span><span class="mord mathit">e</span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.10764em;">f</span><span class="mord mathit" style="margin-right:0.02778em;">D</span><span class="mord mathit">a</span><span class="mord mathit">t</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.13889em;">T</span><span class="mord mathit">i</span><span class="mord mathit">m</span><span class="mord mathit">e</span><span class="mclose">)</span><span class="mord mathrm">/</span><span class="mord mathrm">3</span><span class="mord mathrm">6</span><span class="mord mathrm">5</span></span></span></span></li>
@@ -1408,7 +1473,7 @@ GET rfq/smart-trend/quote
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Открытые API для маркетмейкеров","level":"1.11.1","depth":2,"next":{"title":"Открытые API для DAPP","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[]},"previous":{"title":"Документация для разработчиков","level":"1.11","depth":1,"path":"developer/README.md","ref":"developer/README.md","articles":[{"title":"Открытые API для маркетмейкеров","level":"1.11.1","depth":2,"path":"developer/marketmaker-open-apis.md","ref":"developer/marketmaker-open-apis.md","articles":[]},{"title":"Открытые API для DAPP","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[]},{"title":"Субграфы","level":"1.11.3","depth":2,"path":"developer/subgraphs.md","ref":"developer/subgraphs.md","articles":[]},{"title":"Контракты на развертывание","level":"1.11.4","depth":2,"path":"developer/contracts.md","ref":"developer/contracts.md","articles":[]},{"title":"Процесс подключения маркетмейкеров","level":"1.11.5","depth":2,"path":"developer/marketmaker-onboarding-process.md","ref":"developer/marketmaker-onboarding-process.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ru","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"developer/marketmaker-open-apis.md","mtime":"2026-12-04T09:01:40.761Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ru"}});
+            gitbook.page.hasChanged({"page":{"description":"Наша RFQ-платформа требует подписи партнера для одобрения запросов, после чего следует процедура проверки.","title":"Открытые API для маркетмейкеров","level":"1.11.1","depth":2,"next":{"title":"Открытые API для DAPP","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[{"title":"DNT","level":"1.11.2.1","depth":3,"path":"developer/dapp-open-apis-dnt.md","ref":"developer/dapp-open-apis-dnt.md","articles":[]},{"title":"Smart Trend","level":"1.11.2.2","depth":3,"path":"developer/dapp-open-apis-smart-trend.md","ref":"developer/dapp-open-apis-smart-trend.md","articles":[]},{"title":"Общий интерфейс","level":"1.11.2.3","depth":3,"path":"developer/dapp-open-apis-generic.md","ref":"developer/dapp-open-apis-generic.md","articles":[]}]},"previous":{"title":"Документация для разработчиков","level":"1.11","depth":1,"path":"developer/README.md","ref":"developer/README.md","articles":[{"title":"Открытые API для маркетмейкеров","level":"1.11.1","depth":2,"path":"developer/marketmaker-open-apis.md","ref":"developer/marketmaker-open-apis.md","articles":[]},{"title":"Открытые API для DAPP","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[{"title":"DNT","level":"1.11.2.1","depth":3,"path":"developer/dapp-open-apis-dnt.md","ref":"developer/dapp-open-apis-dnt.md","articles":[]},{"title":"Smart Trend","level":"1.11.2.2","depth":3,"path":"developer/dapp-open-apis-smart-trend.md","ref":"developer/dapp-open-apis-smart-trend.md","articles":[]},{"title":"Общий интерфейс","level":"1.11.2.3","depth":3,"path":"developer/dapp-open-apis-generic.md","ref":"developer/dapp-open-apis-generic.md","articles":[]}]},{"title":"Субграфы","level":"1.11.3","depth":2,"path":"developer/subgraphs.md","ref":"developer/subgraphs.md","articles":[]},{"title":"Развернутые контракты","level":"1.11.4","depth":2,"path":"developer/contracts.md","ref":"developer/contracts.md","articles":[]},{"title":"Процесс подключения маркетмейкеров","level":"1.11.5","depth":2,"path":"developer/marketmaker-onboarding-process.md","ref":"developer/marketmaker-onboarding-process.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ru","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"developer/marketmaker-open-apis.md","mtime":"2026-12-04T09:59:20.107Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ru"}});
         });
     </script>
 </div>

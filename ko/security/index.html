@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>보안 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="보안은 모든 분산 플랫폼의 초석이자 기반입니다. 우리는 프로토콜 보안을 자산 안전, 개인 정보 보호 및 스마트 계약 신뢰성을 포함하는 것으로 정의합니다.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -67,7 +67,7 @@
     <link rel="next" href="bug-bounty.html" />
     
     
-    <link rel="prev" href="../technical-design/automator.html" />
+    <link rel="prev" href="../technical-design/dual.html" />
     
 
     </head>
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA 프로토콜에 오신 것을 환영합니다 🌏
+                    SOFA 프로토콜에 오신 것을 환영합니다
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    수익 얻기
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    서지
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 보상 청구하기! 🎁
+                    $RCH 보상 청구하기!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    자동화기
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    이중 통화
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    스마트 트렌드
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    일반 인터페이스
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="../developer/subgraphs.html">
@@ -564,32 +622,32 @@
                                 <h1 id="보안">보안</h1>
 <p>보안은 모든 분산 플랫폼의 초석이자 기반입니다. 우리는 프로토콜 보안을 자산 안전, 개인 정보 보호 및 스마트 계약 신뢰성을 포함하는 것으로 정의합니다. 이러한 고려 사항에 대응하여, 우리는 계약 설계에서 프로토콜 모니터링에 이르기까지 일련의 엄격한 보안 조치를 구현했습니다.</p>
 <h2 id="단순함이-더-안전하다">단순함이 더 안전하다</h2>
-<p>플랫폼의 핵심 기능을 담당하는 SOFA의 스마트 계약은 "<strong>단순함이 더 안전하다</strong>"는 원칙을 따릅니다. 이 원칙은 잠재적인 보안 위험을 줄이기 위해 불필요한 복잡성을 피하는 것을 목표로 합니다. 스마트 계약 간의 상호작용은 오류와 취약성의 가능성을 최소화하기 위해 신중하게 설계되어 명확하고 간결한 논리적 프로세스를 보장합니다. 또한, <strong>프로토콜의 모든 스마트 계약은 오픈 소스이며 투명하여 모든 제3자 관찰자가 완전한 감사 추적을 제공받을 수 있습니다.</strong></p>
+<p>플랫폼의 핵심 기능을 담당하는 SOFA의 스마트 계약은 "<strong>단순함이 더 안전하다</strong>"는 원칙을 따릅니다. 이 원칙은 잠재적인 보안 위험을 줄이기 위해 불필요한 복잡성을 피하는 것을 목표로 합니다. 스마트 계약 간의 상호작용은 오류와 취약성의 가능성을 최소화하기 위해 신중하게 설계되어 명확하고 간결한 논리적 프로세스를 보장합니다. 또한, 프로토콜의 모든 스마트 계약은 오픈 소스이며 투명하여 모든 제3자 관찰자가 완전한 감사 추적을 제공받을 수 있습니다.</p>
 <h2 id="업그레이드-메커니즘">업그레이드 메커니즘</h2>
-<p>모든 Vault 계약은 OpenZepplin의 업그레이드 가능한 계약을 상속받습니다. 거버넌스 투표 승인을 받은 후, <strong>계약은 자산 안전을 보장하기 위해 계약 지갑 주소를 변경하지 않고 논리적으로 업그레이드될 수 있습니다.</strong> 이 메커니즘은 최소한의 중단으로 취약성 수정 및 기능 최적화를 가능하게 합니다.</p>
+<p>모든 Vault 계약은 OpenZepplin의 업그레이드 가능한 계약을 상속받습니다. 거버넌스 투표 승인을 받은 후, 계약은 자산 안전을 보장하기 위해 계약 지갑 주소를 변경하지 않고 논리적으로 업그레이드될 수 있습니다. 이 메커니즘은 최소한의 중단으로 취약성 수정 및 기능 최적화를 가능하게 합니다.</p>
 <h3 id="다수의-스마트-계약-감사">다수의 스마트 계약 감사</h3>
-<p><strong>SOFA는 업계 최고의 보안 회사로부터 전문 스마트 계약 감사 확인을 지속적으로 요청하여 잠재적인 보안 결함을 식별하고 수정할 것입니다.</strong> 프로젝트 출시 시점까지 SOFA의 계약 코드는 가장 높은 보안 감사 기준을 충족하기 위해 여러 차례의 엄격한 검사를 거쳤습니다. 또한, 중요한 프로토콜 또는 기능 업그레이드가 있을 경우 동일한 엄격한 감사 프로세스가 반복될 것입니다.</p>
+<p>SOFA는 업계 최고의 보안 회사로부터 전문 스마트 계약 감사 확인을 지속적으로 요청하여 잠재적인 보안 결함을 식별하고 수정할 것입니다. 프로젝트 출시 시점까지 SOFA의 계약 코드는 가장 높은 보안 감사 기준을 충족하기 위해 여러 차례의 엄격한 검사를 거쳤습니다. 또한, 중요한 프로토콜 또는 기능 업그레이드가 있을 경우 동일한 엄격한 감사 프로세스가 반복될 것입니다.</p>
 <p>감사 보고서를 여기에서 확인하세요.</p>
 <ul>
 <li><a href="https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20%28May%202024%29.pdf" target="_blank">Code4rena(Zenith)</a></li>
 <li><a href="https://github.com/peckshield/publications/blob/master/audit_reports/PeckShield-Audit-Report-Sofa-v1.0.pdf" target="_blank">Peckshield</a></li>
 <li><a href="https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf" target="_blank">SigmaPrime</a></li>
-<li><a href="https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf" target="_blank">Automator audited by Code4rena(Zenith)</a></li>
-<li><a href="https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf" target="_blank">Automator2.0 audited by Code4rena(Zenith)</a></li>
-<li><a href="https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol" target="_blank">Automator2.0 &amp; Dual Currency audited by yAudit</a></li>
+<li><a href="https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20Automator%28Oct%202024%29.pdf" target="_blank">Code4rena(Zenith)에서 감사한 Automator</a></li>
+<li><a href="https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Sofa%20Automator%202.0.pdf" target="_blank">Code4rena(Zenith)에서 감사한 Automator2.0</a></li>
+<li><a href="https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol" target="_blank">yAudit에서 감사한 Automator2.0 및 이중 통화</a></li>
 </ul>
 <h2 id="247-이상-활동-모니터링">24/7 이상 활동 모니터링</h2>
-<p>자산 안전을 지속적으로 보장하기 위해, <strong>SOFA는 전체 프로토콜에 대해 24/7 이상 활동 모니터링 시스템을 구현했습니다.</strong> 이 시스템은 잠재적인 보안 공격이나 비정상적인 자금 흐름과 같은 비정상적인 거래 패턴이나 행동을 실시간으로 감지하고 대응할 수 있습니다. 위협을 감지하면, 우리의 모니터링 시스템은 신속하게 경고를 발령하고 프로토콜 손상을 방지하기 위한 필요한 조치를 취할 수 있습니다.</p>
+<p>자산 안전을 지속적으로 보장하기 위해, SOFA는 전체 프로토콜에 대해 24/7 이상 활동 모니터링 시스템을 구현했습니다. 이 시스템은 잠재적인 보안 공격이나 비정상적인 자금 흐름과 같은 비정상적인 거래 패턴이나 행동을 실시간으로 감지하고 대응할 수 있습니다. 위협을 감지하면, 우리의 모니터링 시스템은 신속하게 경고를 발령하고 프로토콜 손상을 방지하기 위한 필요한 조치를 취할 수 있습니다.</p>
 <h2 id="분산-공격-저항">분산 공격 저항</h2>
-<p>네이티브 DeFi 프로토콜인 SOFA는 분산 서버 네트워크에서 운영되므로 <strong>단일 실패 지점으로 인한 시스템 다운타임의 위험이 최소화됩니다.</strong> 블록체인의 분산 아키텍처를 통해 데이터는 다양한 노드에 복제 및 저장되어 시스템의 복원력과 사이버 공격에 대한 저항력을 강화합니다.</p>
+<p>네이티브 DeFi 프로토콜인 SOFA는 분산 서버 네트워크에서 운영되므로 단일 실패 지점으로 인한 시스템 다운타임의 위험이 최소화됩니다. 블록체인의 분산 아키텍처를 통해 데이터는 다양한 노드에 복제 및 저장되어 시스템의 복원력과 사이버 공격에 대한 저항력을 강화합니다.</p>
 <p>분산 서버 솔루션은 기존 데이터 서버에 비해 다음과 같은 이점을 제공합니다:</p>
 <ul>
 <li><strong>향상된 안정성</strong>: 서비스 노드를 전 세계에 분산시킴으로써 웹사이트와 dApp 서비스의 높은 신뢰성을 보장하여 프로토콜 사용자에게 중단 없는 서비스를 제공합니다.</li>
 <li><strong>개선된 가용성</strong>: 분산 구조는 병목 현상이나 단일 실패 지점이 될 수 있는 중앙 노드가 없도록 보장합니다.</li>
-<li><strong>공격 저항</strong>: 악의적인 행위자는 서비스를 영향을 미치기 위해 여러 노드를 동시에 손상시켜야 하므로 성공 가능성이 크게 낮아지고 프로토콜 안전성이 강화됩니다.</li>
+<li><strong>공격 저항</strong>: 악의적인 행위자는 서비스에 영향을 미치기 위해 여러 노드를 동시에 손상시켜야 하므로 성공 가능성이 크게 낮아지고 프로토콜 안전성이 강화됩니다.</li>
 </ul>
 <h2 id="사용자-프라이버시-보호">사용자 프라이버시 보호</h2>
-<p>탈중앙화 원칙을 지키는 것 외에도, SOFA는 사용자 프라이버시와 데이터 보호의 강력한 지지자입니다. <strong>프로토콜은 사용자 지갑 주소 외부에서 사용자를 식별하는 데 사용할 수 있는 개인 정보를 수집하거나 저장하지 않습니다</strong>.</p>
+<p>탈중앙화 원칙을 지키는 것 외에도, SOFA는 사용자 프라이버시와 데이터 보호의 강력한 지지자입니다. 프로토콜은 지갑 주소 외에는 사용자를 식별하는 데 사용할 수 있는 개인 정보를 수집하거나 저장하지 않습니다.</p>
 <p>신중한 계약 설계, 전문 감사 검증, 24시간 모니터링 및 탈중앙화 운영을 통해 SOFA는 모든 DeFi 사용자에게 안전하고 신뢰할 수 있으며 프라이버시를 보호하는 환경을 제공하는 데 전념하고 있습니다.</p>
 
                                 
@@ -618,7 +676,7 @@
 
             
                 
-                <a href="../technical-design/automator.html" class="navigation navigation-prev " aria-label="Previous page: 자동화기">
+                <a href="../technical-design/dual.html" class="navigation navigation-prev " aria-label="Previous page: 이중 통화">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
@@ -634,7 +692,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"보안","level":"1.7","depth":1,"next":{"title":"버그 바운티 프로그램","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"previous":{"title":"자동화기","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"articles":[{"title":"버그 바운티 프로그램","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"거버넌스 프레임워크","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"외부 비상 사태 및 위험 요소","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ko","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/README.md","mtime":"2026-12-04T09:01:40.759Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ko"}});
+            gitbook.page.hasChanged({"page":{"description":"보안은 모든 분산 플랫폼의 초석이자 기반입니다. 우리는 프로토콜 보안을 자산 안전, 개인 정보 보호 및 스마트 계약 신뢰성을 포함하는 것으로 정의합니다.","title":"보안","level":"1.7","depth":1,"next":{"title":"버그 바운티 프로그램","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"previous":{"title":"이중 통화","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]},"articles":[{"title":"버그 바운티 프로그램","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"거버넌스 프레임워크","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"외부 비상 사태 및 위험 요소","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ko","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/README.md","mtime":"2026-12-04T09:59:20.106Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ko"}});
         });
     </script>
 </div>

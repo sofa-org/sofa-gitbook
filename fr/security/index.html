@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Sécurité · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="La sécurité est la pierre angulaire et le fondement de toute plateforme décentralisée. Nous définissons la sécurité des protocoles comme englobant la sécurité des actifs, la protection des informations…">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -67,7 +67,7 @@
     <link rel="next" href="bug-bounty.html" />
     
     
-    <link rel="prev" href="../technical-design/automator.html" />
+    <link rel="prev" href="../technical-design/dual.html" />
     
 
     </head>
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Bienvenue dans les Protocoles SOFA 🌏
+                    Bienvenue dans les Protocoles SOFA
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    Gagner
+                    Earn
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Réclamer vos récompenses $RCH ! 🎁
+                    Réclamer vos récompenses $RCH !
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    Automatisateur
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    Dual Currency
             
                 </a>
             
@@ -380,7 +393,7 @@
                 <a href="../tokenomics/rch-scenario.html">
             
                     
-                    Scénario hypothétique de flottement $RCH (LP + Airdrops cumulés)
+                    Scénario hypothétique de flottant $RCH (LP + Airdrops cumulés)
             
                 </a>
             
@@ -456,6 +469,51 @@
                 </a>
             
 
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    Smart Trend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    Interface générique
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -564,11 +622,11 @@
                                 <h1 id="sécurité">Sécurité</h1>
 <p>La sécurité est la pierre angulaire et le fondement de toute plateforme décentralisée. Nous définissons la sécurité des protocoles comme englobant la sécurité des actifs, la protection des informations personnelles et la fiabilité des contrats intelligents. En réponse à ces considérations, nous avons mis en œuvre une série de mesures de sécurité strictes, de la conception des contrats à la surveillance des protocoles.</p>
 <h2 id="simple-est-plus-sûr">Simple est Plus Sûr</h2>
-<p>Les contrats intelligents de SOFA, qui portent les fonctionnalités essentielles de la plateforme, suivent le principe de "<strong>simple est plus sûr</strong>". Ce principe vise à éviter une complexité inutile pour réduire les risques de sécurité potentiels. L'interaction entre les contrats intelligents est méticuleusement conçue pour garantir un processus logique clair et rationalisé, minimisant ainsi la possibilité d'erreurs et de vulnérabilités. De plus, <strong>tous les contrats intelligents du protocole sont open source et transparents, fournissant un procès auditable complet</strong> à tout observateur tiers.</p>
+<p>Les contrats intelligents de SOFA, qui portent les fonctionnalités essentielles de la plateforme, suivent le principe de "<strong>simple est plus sûr</strong>". Ce principe vise à éviter une complexité inutile pour réduire les risques de sécurité potentiels. L'interaction entre les contrats intelligents est méticuleusement conçue pour garantir un processus logique clair et rationalisé, minimisant ainsi la possibilité d'erreurs et de vulnérabilités. De plus, tous les contrats intelligents du protocole sont open source et transparents, fournissant une piste d'audit complète à tout observateur tiers.</p>
 <h2 id="mécanisme-de-mise-à-niveau">Mécanisme de Mise à Niveau</h2>
-<p>Tous les contrats Vault hériteront des contrats évolutifs d'OpenZepplin. Après approbation par vote de gouvernance, <strong>les contrats peuvent être logiquement mis à niveau sans changer l'adresse du portefeuille du contrat pour garantir la sécurité des actifs</strong>. Ce mécanisme permet de corriger les vulnérabilités et d'optimiser les fonctions avec un minimum de perturbations.</p>
+<p>Tous les contrats Vault hériteront des contrats évolutifs d'OpenZepplin. Après approbation par vote de gouvernance, les contrats peuvent être logiquement mis à niveau sans changer l'adresse du portefeuille du contrat pour garantir la sécurité des actifs. Ce mécanisme permet de corriger les vulnérabilités et d'optimiser les fonctions avec un minimum de perturbations.</p>
 <h3 id="audits-multiples-de-contrats-intelligents">Audits Multiples de Contrats Intelligents</h3>
-<p><strong>SOFA continuera de rechercher des confirmations d'audits professionnels de contrats intelligents auprès des meilleures entreprises de sécurité du secteur</strong> pour identifier et corriger les éventuelles failles de sécurité. Au moment du lancement du projet, le code des contrats de SOFA aura subi plusieurs rondes d'inspections strictes pour répondre aux normes les plus élevées des audits de sécurité disponibles. De plus, le même processus d'audit rigoureux sera répété lors de toute mise à niveau significative du protocole ou de la fonctionnalité.</p>
+<p>SOFA continuera de rechercher des confirmations d'audits professionnels de contrats intelligents auprès des meilleures entreprises de sécurité du secteur pour identifier et corriger les éventuelles failles de sécurité. Au moment du lancement du projet, le code des contrats de SOFA aura subi plusieurs rondes d'inspections strictes pour répondre aux normes les plus élevées des audits de sécurité disponibles. De plus, le même processus d'audit rigoureux sera répété lors de toute mise à niveau significative du protocole ou de la fonctionnalité.</p>
 <p>Trouvez nos rapports d'audit ici.</p>
 <ul>
 <li><a href="https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20%28May%202024%29.pdf" target="_blank">Code4rena(Zenith)</a></li>
@@ -579,9 +637,9 @@
 <li><a href="https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol" target="_blank">Automator2.0 &amp; Dual Currency audité par yAudit</a></li>
 </ul>
 <h2 id="surveillance-247-des-activités-anormales">Surveillance 24/7 des Activités Anormales</h2>
-<p>Pour garantir en continu la sécurité des actifs, <strong>SOFA a mis en place un système de surveillance des activités anormales 24/7</strong> pour l'ensemble du protocole. Ce système peut détecter et répondre en temps réel à des modèles ou comportements de transaction inhabituels, tels que des attaques de sécurité potentielles ou des flux de fonds anormaux. Lors de la détection de menaces, notre système de surveillance peut rapidement déclencher des alertes et prendre les mesures nécessaires pour prévenir les dommages au protocole.</p>
+<p>Pour garantir en continu la sécurité des actifs, SOFA a mis en place un système de surveillance des activités anormales 24/7 pour l'ensemble du protocole. Ce système peut détecter et répondre en temps réel à des modèles ou comportements de transaction inhabituels, tels que des attaques de sécurité potentielles ou des flux de fonds anormaux. Lors de la détection de menaces, notre système de surveillance peut rapidement déclencher des alertes et prendre les mesures nécessaires pour prévenir les dommages au protocole.</p>
 <h2 id="résistance-aux-attaques-décentralisées">Résistance aux Attaques Décentralisées</h2>
-<p>En tant que protocole DeFi natif, SOFA fonctionne sur un réseau de serveurs décentralisés, ce qui signifie qu'il y a <strong>un risque minimal de temps d'arrêt du système en raison d'un point de défaillance unique</strong>. Avec l'architecture distribuée de la blockchain, les données sont répliquées et stockées sur divers nœuds, renforçant la résilience du système et sa résistance aux cyberattaques.</p>
+<p>En tant que protocole DeFi natif, SOFA fonctionne sur un réseau de serveurs décentralisés, ce qui signifie qu'il y a un risque minimal de temps d'arrêt du système en raison d'un point de défaillance unique. Avec l'architecture distribuée de la blockchain, les données sont répliquées et stockées sur divers nœuds, renforçant la résilience du système et sa résistance aux cyberattaques.</p>
 <p>Les solutions de serveurs décentralisés offrent les avantages suivants par rapport aux serveurs de données conventionnels :</p>
 <ul>
 <li><strong>Stabilité Améliorée</strong> : En dispersant les nœuds de service dans le monde entier, nous pouvons garantir une haute fiabilité pour nos sites Web et services dApp, fournissant des services ininterrompus aux utilisateurs du protocole.</li>
@@ -589,7 +647,7 @@
 <li><strong>Résistance aux Attaques</strong> : Les malfaiteurs devraient compromettre plusieurs nœuds simultanément pour affecter le service, réduisant considérablement la chance de succès et renforçant la sécurité du protocole.</li>
 </ul>
 <h2 id="protection-de-la-vie-privée-des-utilisateurs">Protection de la Vie Privée des Utilisateurs</h2>
-<p>En plus de défendre nos principes de décentralisation, SOFA est un grand partisan de la vie privée des utilisateurs et de la protection des données. <strong>Le protocole ne collecte ni ne stocke d'informations personnelles pouvant être utilisées pour identifier les utilisateurs en dehors de leurs adresses de portefeuille</strong>.</p>
+<p>En plus de défendre nos principes de décentralisation, SOFA est un grand partisan de la vie privée des utilisateurs et de la protection des données. Le protocole ne collecte ni ne stocke d'informations personnelles pouvant être utilisées pour identifier les utilisateurs en dehors de leurs adresses de portefeuille.</p>
 <p>Avec une conception de contrat judicieuse, une validation d'audit professionnelle, une surveillance 24 heures sur 24 et des opérations décentralisées, SOFA s'engage à fournir un environnement sûr, fiable et respectueux de la vie privée pour tous les utilisateurs de DeFi.</p>
 
                                 
@@ -618,7 +676,7 @@
 
             
                 
-                <a href="../technical-design/automator.html" class="navigation navigation-prev " aria-label="Previous page: Automatisateur">
+                <a href="../technical-design/dual.html" class="navigation navigation-prev " aria-label="Previous page: Dual Currency">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
@@ -634,7 +692,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Sécurité","level":"1.7","depth":1,"next":{"title":"Programme de récompense pour bugs","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"previous":{"title":"Automatisateur","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"articles":[{"title":"Programme de récompense pour bugs","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"Cadre de gouvernance","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"Contingences externes et facteurs de risque","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"fr","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/README.md","mtime":"2026-12-04T09:01:40.755Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"fr"}});
+            gitbook.page.hasChanged({"page":{"description":"La sécurité est la pierre angulaire et le fondement de toute plateforme décentralisée. Nous définissons la sécurité des protocoles comme englobant la sécurité des actifs, la protection des informations…","title":"Sécurité","level":"1.7","depth":1,"next":{"title":"Programme de récompense pour bugs","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"previous":{"title":"Dual Currency","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]},"articles":[{"title":"Programme de récompense pour bugs","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"Cadre de gouvernance","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"Contingences externes et facteurs de risque","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"fr","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/README.md","mtime":"2026-12-04T09:59:20.102Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"fr"}});
         });
     </script>
 </div>

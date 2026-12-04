@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Protokollgebühren · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="Bei SOFA verpflichten wir uns, ein faires und transparentes Finanzökosystem zu schaffen, in dem Benutzer demokratisch eine breite Palette von strukturierten…">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Willkommen zu den SOFA-Protokollen 🌏
+                    Willkommen zu den SOFA-Protokollen
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    Verdienen
+                    Earn
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Ihre $RCH Belohnungen beanspruchen! 🎁
+                    Ihre $RCH Belohnungen beanspruchen!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="automator.html">
             
                     
-                    Automatisierer
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    Dual Currency
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    Smart Trend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    Generische Schnittstelle
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="../developer/subgraphs.html">
@@ -562,16 +620,59 @@
                                 <section class="normal markdown-section">
                                 
                                 <h1 id="protokollgebühren">Protokollgebühren</h1>
-<p>Bei SOFA verpflichten wir uns, ein faires und transparentes Finanzökosystem zu schaffen, in dem Benutzer demokratisch eine breite Palette von strukturierten Produkten zu transparenten und fairen Preisen von Market Makern erwerben können. Darüber hinaus <strong>möchten wir als vollständig dezentrales Projekt sicherstellen, dass alle Protokollgewinne hauptsächlich mit unseren zugrunde liegenden Nutzern geteilt werden</strong>, um eine vollständige Anreizausrichtung zu gewährleisten und nicht privilegierte Auszahlungen an Interessengruppen zu ermöglichen. Daher haben wir eine Reihe von Gebührenstrukturen mit <strong>'Fair-Launch'-Tokenomics entwickelt, um eine angemessene Wertakkumulation sicherzustellen und die langfristige Langlebigkeit der Plattform zu unterstützen</strong>. Es wird keine VC-Joyriding oder Exit-Liquiditätsdumping innerhalb von SOFA geben.</p>
+<p>Bei SOFA verpflichten wir uns, ein faires und transparentes Finanzökosystem zu schaffen, in dem Benutzer demokratisch eine breite Palette von strukturierten Produkten zu transparenten und fairen Preisen von Market Makern erwerben können. Darüber hinaus möchten wir als vollständig dezentrales Projekt sicherstellen, dass alle Protokollgewinne hauptsächlich mit unseren zugrunde liegenden Nutzern geteilt werden, um eine vollständige Anreizausrichtung zu gewährleisten und nicht privilegierte Auszahlungen an Interessengruppen zu ermöglichen. Daher haben wir eine Reihe von Gebührenstrukturen mit 'Fair-Launch'-Tokenomics entwickelt, um eine angemessene Wertakkumulation sicherzustellen und die langfristige Langlebigkeit der Plattform zu unterstützen. Es wird keine VC-Joyriding oder Exit-Liquiditätsdumping innerhalb von SOFA geben.</p>
 <h2 id="protokollgebühren">Protokollgebühren</h2>
 <blockquote>
-<p>💰 SOFA wird 15% der Optionsprämie des Nutzers als Basis-Handelsgebühr erheben. Darüber hinaus wird im Falle einer 'gewinnenden' Auszahlung für den Nutzer eine weitere 5%ige Abwicklungsgebühr auf die gesamte Brutto-Upside-Auszahlung erhoben.</p>
+<p>💰 Für Earn- und Surge-Produkte erhebt SOFA 15% der Optionsprämie des Nutzers als Basis-Handelsgebühr. Darüber hinaus wird im Falle einer 'gewinnenden' Auszahlung für den Nutzer eine weitere 5%ige Abwicklungsgebühr auf die gesamte Brutto-Upside-Auszahlung erhoben.</p>
 </blockquote>
+<p>Die Gebühren hängen vom Produkttyp ab. Die Sätze der Handels- und Abwicklungsgebühr sind on-chain gespeicherte Protokollparameter: Jeder Vault liest sie aus dem Fee-Collector-Vertrag, auf den er verweist, sodass die aktuellen Werte durch Aufruf von <code>tradingFeeRate()</code> und <code>settlementFeeRate()</code> auf dem <code>feeCollector</code> des Vaults überprüft werden können. Die Sätze können sich zwischen Vault-Gruppen unterscheiden.</p>
+<table>
+<thead>
+<tr>
+<th><strong>Produkt</strong></th>
+<th><strong>Bei Eröffnung der Position erhoben</strong></th>
+<th><strong>Bei der Abwicklung erhoben</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Surge</td>
+<td>Handelsgebührensatz × Kaufbetrag des Nutzers (die Optionsprämie)</td>
+<td>Abwicklungsgebührensatz × Brutto-Auszahlung des Nutzers</td>
+</tr>
+<tr>
+<td>Earn</td>
+<td>Handelsgebührensatz × die aus der Einzahlung finanzierte Optionsprämie (der riskierte Betrag, abzüglich der Sicherheiten des Market Makers)</td>
+<td>Abwicklungsgebührensatz × Optionsauszahlung; das geschützte Kapital und dessen Basisrendite werden nicht belastet</td>
+</tr>
+<tr>
+<td>Leverage Earn</td>
+<td>Eine Spread-Gebühr: Kapital × Hebelverhältnis × Spread-Satz × Zeit bis zum Ablauf.  Sie wird aus den Kreditkosten entnommen, die der Nutzer im Voraus zahlt; der Rest der Kreditkosten finanziert die Optionsprämie.  Keine Handelsgebühr</td>
+<td>Keine</td>
+</tr>
+<tr>
+<td>Dual (CRV)</td>
+<td>Keine</td>
+<td>Handelsgebührensatz × Prämienprozentsatz der Position × erhaltener Betrag, in dem Token, der ausgezahlt wird</td>
+</tr>
+<tr>
+<td>Dual (USDT, crvUSD, RCH)</td>
+<td>Keine</td>
+<td>Von der Auszahlung wird nichts abgezogen.  Die Rendite, die die gesperrte Einzahlung erwirtschaftet (Aave, Curve Savings oder $RCH-Staking), wird als Protokollgebühr einbehalten</td>
+</tr>
+<tr>
+<td>Automator</td>
+<td>Keine</td>
+<td>Handelsgebührensatz × Gewinn jeder abgewickelten Position, zuzüglich der eigenen Gebühr des Optivisors (siehe <a href="automator.html">Automator</a>)</td>
+</tr>
+</tbody>
+</table>
+<p>Vaults, über die Automators handeln, erheben selbst keine Handels- oder Abwicklungsgebühren; stattdessen gilt die oben genannte Gebühr auf Automator-Ebene.</p>
 <h2 id="gebührenberechnungen">Gebührenberechnungen</h2>
-<p>Für volle Transparenz sehen Sie bitte das folgende Beispiel, wie Gebühren und Auszahlungen in unseren Protokollen berechnet werden.</p>
+<p>Für volle Transparenz sehen Sie bitte das folgende Beispiel, wie Gebühren und Auszahlungen für ein Earn-Produkt berechnet werden.</p>
 <p><strong>Definitionen:</strong></p>
 <p><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mi>P</mi><mi>r</mi><mi>e</mi><mi>m</mi><mi>i</mi><mi>u</mi><mi>m</mi><mo>=</mo><mi>N</mi><mi>o</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi><mi>a</mi><msub><mi>l</mi><mrow><mi>D</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi></mrow></msub><mo>∗</mo><mo>(</mo><mn>1</mn><mo>+</mo><mi>A</mi><mi>A</mi><mi>V</mi><msub><mi>E</mi><mrow><mn>1</mn><mi>M</mi><mi>o</mi><mi>n</mi><mi>t</mi><mi>h</mi><mi>A</mi><mi>v</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>g</mi><mi>e</mi></mrow></msub><mo>−</mo><mi>B</mi><mi>a</mi><mi>s</mi><mi>e</mi><mi>Y</mi><mi>i</mi><mi>e</mi><mi>l</mi><mi>d</mi><msup><mo>)</mo><mrow><mi>F</mi><mi>u</mi><mi>l</mi><mi>l</mi><mi>D</mi><mi>a</mi><mi>y</mi><mi>s</mi><mi mathvariant="normal">/</mi><mn>3</mn><mn>6</mn><mn>5</mn></mrow></msup><mo>−</mo><mi>N</mi><mi>o</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi><mi>a</mi><msub><mi>l</mi><mrow><mi>D</mi><mi>e</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">Premium = Notional_{Deposit} * (1 + AAVE_{1MonthAverage} - BaseYield)^{Full Days/365} - Notional_{Deposit}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.8879999999999999em;"></span><span class="strut bottom" style="height:1.174108em;vertical-align:-0.286108em;"></span><span class="base textstyle uncramped"><span class="mord mathit" style="margin-right:0.13889em;">P</span><span class="mord mathit" style="margin-right:0.02778em;">r</span><span class="mord mathit">e</span><span class="mord mathit">m</span><span class="mord mathit">i</span><span class="mord mathit">u</span><span class="mord mathit">m</span><span class="mrel">=</span><span class="mord mathit" style="margin-right:0.10903em;">N</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">i</span><span class="mord mathit">o</span><span class="mord mathit">n</span><span class="mord mathit">a</span><span class="mord"><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="msupsub"><span class="vlist"><span style="top:0.15em;margin-right:0.05em;margin-left:-0.01968em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle cramped mtight"><span class="mord scriptstyle cramped mtight"><span class="mord mathit mtight" style="margin-right:0.02778em;">D</span><span class="mord mathit mtight">e</span><span class="mord mathit mtight">p</span><span class="mord mathit mtight">o</span><span class="mord mathit mtight">s</span><span class="mord mathit mtight">i</span><span class="mord mathit mtight">t</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span><span class="mbin">∗</span><span class="mopen">(</span><span class="mord mathrm">1</span><span class="mbin">+</span><span class="mord mathit">A</span><span class="mord mathit">A</span><span class="mord mathit" style="margin-right:0.22222em;">V</span><span class="mord"><span class="mord mathit" style="margin-right:0.05764em;">E</span><span class="msupsub"><span class="vlist"><span style="top:0.15em;margin-right:0.05em;margin-left:-0.05764em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle cramped mtight"><span class="mord scriptstyle cramped mtight"><span class="mord mathrm mtight">1</span><span class="mord mathit mtight" style="margin-right:0.10903em;">M</span><span class="mord mathit mtight">o</span><span class="mord mathit mtight">n</span><span class="mord mathit mtight">t</span><span class="mord mathit mtight">h</span><span class="mord mathit mtight">A</span><span class="mord mathit mtight" style="margin-right:0.03588em;">v</span><span class="mord mathit mtight">e</span><span class="mord mathit mtight" style="margin-right:0.02778em;">r</span><span class="mord mathit mtight">a</span><span class="mord mathit mtight" style="margin-right:0.03588em;">g</span><span class="mord mathit mtight">e</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.05017em;">B</span><span class="mord mathit">a</span><span class="mord mathit">s</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.22222em;">Y</span><span class="mord mathit">i</span><span class="mord mathit">e</span><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="mord mathit">d</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist"><span style="top:-0.363em;margin-right:0.05em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle uncramped mtight"><span class="mord scriptstyle uncramped mtight"><span class="mord mathit mtight" style="margin-right:0.13889em;">F</span><span class="mord mathit mtight">u</span><span class="mord mathit mtight" style="margin-right:0.01968em;">l</span><span class="mord mathit mtight" style="margin-right:0.01968em;">l</span><span class="mord mathit mtight" style="margin-right:0.02778em;">D</span><span class="mord mathit mtight">a</span><span class="mord mathit mtight" style="margin-right:0.03588em;">y</span><span class="mord mathit mtight">s</span><span class="mord mathrm mtight">/</span><span class="mord mathrm mtight">3</span><span class="mord mathrm mtight">6</span><span class="mord mathrm mtight">5</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span><span class="mbin">−</span><span class="mord mathit" style="margin-right:0.10903em;">N</span><span class="mord mathit">o</span><span class="mord mathit">t</span><span class="mord mathit">i</span><span class="mord mathit">o</span><span class="mord mathit">n</span><span class="mord mathit">a</span><span class="mord"><span class="mord mathit" style="margin-right:0.01968em;">l</span><span class="msupsub"><span class="vlist"><span style="top:0.15em;margin-right:0.05em;margin-left:-0.01968em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle cramped mtight"><span class="mord scriptstyle cramped mtight"><span class="mord mathit mtight" style="margin-right:0.02778em;">D</span><span class="mord mathit mtight">e</span><span class="mord mathit mtight">p</span><span class="mord mathit mtight">o</span><span class="mord mathit mtight">s</span><span class="mord mathit mtight">i</span><span class="mord mathit mtight">t</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span></span></span></span></span></p>
-<p><em>MM's Sicherheiten = Vault-gesperrte Sicherheiten vom Market Maker</em></p>
+<p><em>MM's Sicherheiten = Vault-gesperrte Sicherheiten vom Market Maker </em></p>
 <p><strong>Beobachtungsfenster:</strong></p>
 <p>Vom <em>nächsten 16:00 (UTC+8) bis zum Ablaufdatum 16:00 (UTC+8)</em></p>
 <p><strong>Benutzer-Auszahlungen bei Ablauf:</strong></p>
@@ -584,16 +685,16 @@
 </li>
 </ol>
 <h3 id="numerisches-beispiel-rangebound">Numerisches Beispiel (Rangebound)</h3>
-<p><img src="../../static/fees_formula.png" alt=""></img></p>
+<p><img src="../../static/fees_formula.png" alt="Numerisches Beispiel (Rangebound)"></img></p>
 <h3 id="verteilungs-wasserfall-usdt">Verteilungs-Wasserfall (USDT)</h3>
-<p><img src="../../static/distribution_waterfall.png" alt=""></img></p>
+<p><img src="../../static/distribution_waterfall.png" alt="Verteilungs-Wasserfall (USDT)"></img></p>
 <h3 id="native-token-rch-rückkauf">Native Token ($RCH) Rückkauf</h3>
 <blockquote>
 <p><strong>Ausrichtung des Protokollerfolgs mit der Token-Performance</strong></p>
 </blockquote>
-<p>Bei SOFA glauben wir, dass der <strong>einfachste Weg, die Anreize von Nutzern und Hodlern in Einklang zu bringen, durch Token-Rückkäufe</strong> erfolgt, wobei $RCH unser nativer Utility-Token ist. Wir werden <strong>alle Protokolleinnahmen ausschließlich für $RCH-Rückkäufe verwenden</strong>, wodurch ein positiver Kreislauf von Preisgewinnen des Tokens, die durch die Nutzung des Protokolls angetrieben werden, entsteht.</p>
-<p>Mit einem <strong>festen deflationären Angebot, einem methodischen Veröffentlichungszeitplan und nutzungsbasierten Airdrops ist die langfristige Wertsteigerung von $RCH weitgehend eine Funktion der Protokolleinnahmen,</strong> die selbst ein direktes Maß für den Erfolg der Adoption ist. Darüber hinaus können wir mit <strong>Token-Airdrops, die ausschließlich auf Protokollnutzer und Unterstützer beschränkt sind, sicherstellen, dass sie am besten von SOFAs langfristigem Erfolg profitieren, und dabei den kommerziellen Idealen von DeFi treu bleiben, 'den wahren Kernnutzern und frühen Anwendern etwas zurückzugeben'.</strong></p>
-<p><strong>Die Logik des Token-Rückkaufs ist ein integraler Bestandteil des Smart Contracts des SOFA-Protokolls</strong>. Die Protokolladministratoren werden diesen Prozess regelmäßig auslösen, um $RCH mit den Protokolleinnahmen über unterstützte DEX-Plattformen zu kaufen und zu verbrennen. Zerstörtes $RCH wird nicht mehr in den Umlauf gelangen, und die Gesamtmenge an $RCH wird im Laufe der Zeit mit steigender Protokollnutzung allmählich abnehmen.</p>
+<p>Bei SOFA glauben wir, dass der einfachste Weg, die Anreize von Nutzern und Hodlern in Einklang zu bringen, durch Token-Rückkäufe erfolgt, wobei $RCH unser nativer Utility-Token ist. Wir werden alle Protokolleinnahmen ausschließlich für $RCH-Rückkäufe verwenden, wodurch ein positiver Kreislauf von Preisgewinnen des Tokens, die durch die Nutzung des Protokolls angetrieben werden, entsteht.</p>
+<p>Mit einem festen deflationären Angebot, einem methodischen Veröffentlichungszeitplan und nutzungsbasierten Airdrops ist die langfristige Wertsteigerung von $RCH weitgehend eine Funktion der Protokolleinnahmen, die selbst ein direktes Maß für den Erfolg der Adoption ist. Darüber hinaus können wir mit Token-Airdrops, die ausschließlich auf Protokollnutzer und Unterstützer beschränkt sind, sicherstellen, dass sie am besten von SOFAs langfristigem Erfolg profitieren, und dabei den kommerziellen Idealen von DeFi treu bleiben, 'den wahren Kernnutzern und frühen Anwendern etwas zurückzugeben'.</p>
+<p>Die Logik des Token-Rückkaufs ist ein integraler Bestandteil des Smart Contracts des SOFA-Protokolls. Die Protokolladministratoren werden diesen Prozess regelmäßig auslösen, um $RCH mit den Protokolleinnahmen über unterstützte DEX-Plattformen zu kaufen und zu verbrennen. Zerstörtes $RCH wird nicht mehr in den Umlauf gelangen, und die Gesamtmenge an $RCH wird im Laufe der Zeit mit steigender Protokollnutzung allmählich abnehmen.</p>
 <p>Weitere Details zu unserem Tokenomics-Modell werden in einem eigenen Abschnitt weiter unten behandelt.</p>
 
                                 
@@ -627,7 +728,7 @@
                 </a>
                 
                 
-                <a href="automator.html" class="navigation navigation-next " aria-label="Next page: Automatisierer">
+                <a href="automator.html" class="navigation navigation-next " aria-label="Next page: Automator">
                     <i class="fa fa-angle-right"></i>
                 </a>
                 
@@ -638,7 +739,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Protokollgebühren","level":"1.6.5","depth":2,"next":{"title":"Automatisierer","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"previous":{"title":"On-Chain Abrechnungsüberlegungen","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"de","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/fees.md","mtime":"2026-12-04T09:01:40.751Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"de"}});
+            gitbook.page.hasChanged({"page":{"description":"Bei SOFA verpflichten wir uns, ein faires und transparentes Finanzökosystem zu schaffen, in dem Benutzer demokratisch eine breite Palette von strukturierten…","title":"Protokollgebühren","level":"1.6.5","depth":2,"next":{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"previous":{"title":"On-Chain Abrechnungsüberlegungen","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"de","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/fees.md","mtime":"2026-12-04T09:59:20.099Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"de"}});
         });
     </script>
 </div>

@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>外部の不測の事態とリスク要因 · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="私たちは SOFA プロトコルを「リスクフリー」となるように設計する努力をしてきましたが、予期しない「不可抗力」タイプのリスクが常にわずかな可能性として存在することを認識しています。">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA プロトコルへようこそ 🌏
+                    SOFA プロトコルへようこそ
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    稼ぐ
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    サージ
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 報酬の請求！ 🎁
+                    $RCH 報酬の請求！
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    オートメーター
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    デュアルカレンシー
             
                 </a>
             
@@ -438,7 +451,7 @@
                 <a href="../developer/marketmaker-open-apis.html">
             
                     
-                    マーケットメイカーオープンAPI
+                    マーケットメイカーオープン API
             
                 </a>
             
@@ -451,11 +464,56 @@
                 <a href="../developer/dapp-open-apis.html">
             
                     
-                    DAPP オープンAPI
+                    DAPP オープン API
             
                 </a>
             
 
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    スマートトレンド
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    汎用インターフェース
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -477,7 +535,7 @@
                 <a href="../developer/contracts.html">
             
                     
-                    デプロイメント契約
+                    デプロイ済みコントラクト
             
                 </a>
             
@@ -561,44 +619,48 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="外部の偶発事象とリスク要因">外部の偶発事象とリスク要因</h1>
-<p>私たちはSOFAプロトコルを「リスクフリー」となるように設計する努力をしてきましたが、予期しない「不可抗力」タイプのリスクが常に遠くの可能性として存在することを認識しています。さらに、すべての設計決定には自然に妥協が伴い、ここに予想されるリスク要因や「エッジケース」をできる限りリストアップしました。</p>
+                                <h1 id="外部の不測の事態とリスク要因">外部の不測の事態とリスク要因</h1>
+<p>私たちは SOFA プロトコルを「リスクフリー」となるように設計する努力をしてきましたが、予期しない「不可抗力」タイプのリスクが常にわずかな可能性として存在することを認識しています。さらに、すべての設計決定にはトレードオフとして何らかの妥協が自然に伴うため、ここに予想されるリスク要因や「エッジケース」のリスク要因をできる限りリストアップしました。</p>
 <ol>
-<li><p><strong>不利なペイオフ結果と変動性</strong></p>
-<ul>
-<li>サージベースの製品の場合、実際の資産価格の動きが製品の条件（例：バリアの外）に対して不利に動いた場合、元本全体を失うリスクがあります。</li>
-<li>アーンベースの製品の場合、構造の正確な利息支払いは、基礎資産の価格の動きと満期日の価値に依存します。</li>
+<li><strong>不利なペイオフ結果と変動性</strong><ul>
+<li>Surge ベースの商品の場合、実際の資産価格の動きが商品の条件に対して不利に動いた場合（例：バリアの外）、元本全体を失うリスクがあります。</li>
+<li>Earn ベースの商品の場合、構造の正確な利息支払いは、基礎資産の価格の動きと満期日の価値に依存します。</li>
 </ul>
 </li>
-<li><p><strong>早期引き出しの考慮事項</strong></p>
-<ul>
-<li>早期終了機能（すなわち、価格がいずれかのバリアに触れるか、超える場合、いわゆるノックアウト）を持つ特定の製品、例えばレンジバウンド製品の場合、取引が指定された満期日よりも前に「早期終了」する可能性があります。</li>
-<li>ユーザーがボールトから預けた資本を早期に引き出すことを決定した場合（再度強調しますが、これは選択肢であり、義務ではありません）、返還される資本が期待される基準利回りよりも少なくなる可能性があり、稀なケースでは元の預け入れ額を下回ることもあります。</li>
-<li>派生する支払いは、取引が「ノックアウト」されるタイミングと満期の長さ、さらに利息計算のためのAaveの現在の金利によって完全に決まります。</li>
+</ol>
+<ol>
+<li><strong>早期引き出しの考慮事項</strong><ul>
+<li>早期終了機能（すなわち、価格がいずれかのバリアに触れるか、超える場合、いわゆるノックアウト）を持つ特定の商品、例えばレンジバウンド商品の場合、取引が指定された満期日よりも前に「早期終了」する可能性があります。</li>
+<li>ユーザーがボールトから預けた資本を早期に引き出すことを決定した場合（再度強調しますが、これは選択肢であり、義務では<strong>ありません</strong>）、返還される資本が期待される基本リターンよりも少なくなる可能性があり、稀なケースでは元の預け入れ額を下回ることもあります。</li>
+<li>派生する支払いは、取引が「ノックアウト」されるタイミングと満期の長さ、さらに利息計算のための Aave の現在の金利によって完全に決まります。</li>
 </ul>
 </li>
-<li><p><strong>外部プロトコルとのDeFi拡張リスク</strong></p>
-<ul>
-<li>SOFA.orgは、私たちのステーキング活動において、Aaveのような信頼性が高く、安全で実績のあるプロトコルを使用する非常に保守的で慎重なアプローチを採用しています。しかし、これらの確立されたプロトコルにおいて、私たちの制御を超えた外部の第三者リスクや悪用が常に発生する可能性があります。</li>
-<li>パートナープロトコルのネットワークは、SOFAエコシステムおよびDeFi業界全体とともに成長する可能性があります。</li>
+</ol>
+<ol>
+<li><strong>外部プロトコルとの DeFi 拡張リスク</strong><ul>
+<li>SOFA.org は、私たちのステーキング活動において、Aave のような信頼性が高く、安全で実績のあるプロトコルを使用する非常に保守的で慎重なアプローチを採用しています。しかし、これらの確立されたプロトコルにおいて、私たちの制御を超えた外部の第三者リスクや悪用が常に発生する可能性があります。</li>
+<li>パートナープロトコルのネットワークは、SOFA エコシステムおよび DeFi 業界全体とともに成長する可能性があります。</li>
 </ul>
 </li>
-<li><p><strong>ステーキング収益の不足</strong></p>
-<ul>
-<li>ほとんどのアーンベースの製品において、「ベース収益」リターンと埋め込まれたオプションプレミアムは、Aaveから得られるステーキング収入によって直接資金提供されます。SOFAプロトコルは期待される収入の一部のみをオプションプレミアムのバッファとして使用しますが、Aaveの利回りが想像を超えた「ブラックスワン」タイプのイベントとして0%に崩壊した場合、製品は収入不足に苦しむ可能性があります。</li>
-<li>その場合、ユーザーに返還される預金は、彼らが預けた金額よりもわずかに少なくなる可能性があり、その差はAaveの利回り不足に起因します。</li>
+</ol>
+<ol>
+<li><strong>ステーキング収益の不足</strong><ul>
+<li>ほとんどの Earn ベースの商品において、「基本利回り」リターンと埋め込まれたオプションプレミアムは、Aave から得られるステーキング収入によって直接資金提供されます。SOFA プロトコルはバッファとして、期待される収入の<em>一部</em>のみをオプションプレミアムの資金に使用しますが、想像を超えた「ブラックスワン」タイプのイベントとして Aave の利回りが例えば 0% に崩壊した場合、商品は収入不足に苦しむ可能性があります。</li>
+<li>その場合、ユーザーに返還される預金は、彼らが預けた金額よりもごくわずかに少なくなる可能性があり、その差は Aave の利回り不足に起因します。</li>
 </ul>
 </li>
-<li><p><strong>ブロックチェーンのシステムリスク</strong></p>
-<ul>
-<li>初期のSOFAプロトコルは、最初にEthereumおよびEVM互換のブロックチェーンに展開され、自然にそれらのプルーフ・オブ・ステーキングフレームワークに依存します。</li>
-<li>ブロックチェーンのセキュリティにおける予測不可能な妥協やその他のハッキングは、SOFAを含むすべてのDeFiプロトコルの整合性を危うくします。</li>
+</ol>
+<ol>
+<li><strong>ブロックチェーンのシステミックリスク</strong><ul>
+<li>初期の SOFA プロトコルは、最初に Ethereum および EVM 互換のブロックチェーンに展開され、自然にそれらのプルーフ・オブ・ステーキングフレームワークに依存します</li>
+<li>ブロックチェーンのセキュリティにおける想像を絶する侵害やその他のハッキングは、SOFA を含むすべての DeFi プロトコルの整合性を危うくします。</li>
 </ul>
 </li>
-<li><p><strong>スマートコントラクトコードの整合性</strong></p>
-<ul>
-<li><a href="http://SOFA.org" target="_blank">SOFA.org</a>は、私たちの契約を監査するために業界で最も信頼性が高く専門的なセキュリティ企業と関与しており、今後も関与していく予定です。私たちは監査を継続的なプロセスと見なし、プロトコルが進化するにつれてさらに多くの監査人を招待し続けます。</li>
-<li>初期のSOFAプロトコルは、完全なチェーン監査を通過しました。<ul>
+</ol>
+<ol>
+<li><strong>スマートコントラクトコードの整合性</strong><ul>
+<li><a href="http://SOFA.org" target="_blank">SOFA.org</a> は、私たちのコントラクトを監査するために業界で最も信頼性が高く専門的なセキュリティ企業と関与しており、今後も関与していく予定です。私たちは監査を継続的なプロセスと見なし、プロトコルが進化するにつれてさらに多くの監査人を招待し続けます。</li>
+<li>初期の SOFA プロトコルは、完全なチェーン監査を通過しました。<ul>
 <li><a href="https://code4rena.com/reports/2024-05-sofa-pro-league" target="_blank">Code4rena</a></li>
 <li><a href="https://github.com/peckshield/publications/blob/master/audit_reports/PeckShield-Audit-Report-Sofa-v1.0.pdf" target="_blank">Peckshield</a></li>
 <li><a href="https://github.com/sigp/public-audits/blob/master/reports/sofa/review.pdf" target="_blank">SigmaPrime</a></li>
@@ -650,7 +712,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"外部の不測の事態とリスク要因","level":"1.7.3","depth":2,"next":{"title":"トークノミクス","level":"1.8","depth":1,"path":"tokenomics/README.md","ref":"tokenomics/README.md","articles":[{"title":"仮想の $RCH フロートシナリオ (LP + 累積エアドロップ)","level":"1.8.1","depth":2,"path":"tokenomics/rch-scenario.md","ref":"tokenomics/rch-scenario.md","articles":[]}]},"previous":{"title":"ガバナンスフレームワーク","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/external.md","mtime":"2026-12-04T09:01:40.758Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ja"}});
+            gitbook.page.hasChanged({"page":{"description":"私たちは SOFA プロトコルを「リスクフリー」となるように設計する努力をしてきましたが、予期しない「不可抗力」タイプのリスクが常にわずかな可能性として存在することを認識しています。","title":"外部の不測の事態とリスク要因","level":"1.7.3","depth":2,"next":{"title":"トークノミクス","level":"1.8","depth":1,"path":"tokenomics/README.md","ref":"tokenomics/README.md","articles":[{"title":"仮想の $RCH フロートシナリオ (LP + 累積エアドロップ)","level":"1.8.1","depth":2,"path":"tokenomics/rch-scenario.md","ref":"tokenomics/rch-scenario.md","articles":[]}]},"previous":{"title":"ガバナンスフレームワーク","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/external.md","mtime":"2026-12-04T09:59:20.104Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ja"}});
         });
     </script>
 </div>

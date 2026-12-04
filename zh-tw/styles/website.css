@@ -78,6 +78,7 @@ html[lang="ar"] .markdown-section {
 
 html[lang="ar"] .markdown-section pre,
 html[lang="ar"] .markdown-section code,
+html[lang="ar"] .markdown-section .katex-display,
 html[lang="ar"] .markdown-section table {
     direction: ltr;
     text-align: left;

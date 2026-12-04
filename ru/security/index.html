@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Безопасность · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="Безопасность является краеугольным камнем и основой любой децентрализованной платформы. Мы определяем безопасность протокола как охватывающую безопасность активов, защиту личной информации…">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -67,7 +67,7 @@
     <link rel="next" href="bug-bounty.html" />
     
     
-    <link rel="prev" href="../technical-design/automator.html" />
+    <link rel="prev" href="../technical-design/dual.html" />
     
 
     </head>
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Добро пожаловать в протоколы SOFA 🌏
+                    Добро пожаловать в протоколы SOFA
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    Заработок
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    Скачок
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Получение ваших вознаграждений $RCH! 🎁
+                    Получение ваших вознаграждений $RCH!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    Автоматизатор
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    Dual Currency
             
                 </a>
             
@@ -380,7 +393,7 @@
                 <a href="../tokenomics/rch-scenario.html">
             
                     
-                    Гипотетический сценарий $RCH (LP + Кумулятивныеairdrops)
+                    Гипотетический сценарий обращения $RCH (LP + накопленные аирдропы)
             
                 </a>
             
@@ -398,7 +411,7 @@
                 <a href="../sofa-point/">
             
                     
-                    $SOFA Очки
+                    Очки $SOFA
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    Smart Trend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    Общий интерфейс
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="../developer/subgraphs.html">
@@ -477,7 +535,7 @@
                 <a href="../developer/contracts.html">
             
                     
-                    Контракты на развертывание
+                    Развернутые контракты
             
                 </a>
             
@@ -563,13 +621,13 @@
                                 
                                 <h1 id="безопасность">Безопасность</h1>
 <p>Безопасность является краеугольным камнем и основой любой децентрализованной платформы. Мы определяем безопасность протокола как охватывающую безопасность активов, защиту личной информации и надежность смарт-контрактов. В ответ на эти соображения мы внедрили ряд строгих мер безопасности, начиная от проектирования контрактов и заканчивая мониторингом протокола.</p>
-<h2 id="простота-—-это-более-безопасно">Простота — это более безопасно</h2>
-<p>Смарт-контракты SOFA, которые обеспечивают основные функции платформы, следуют принципу "<strong>простота — это более безопасно</strong>". Этот принцип стремится избежать ненужной сложности, чтобы снизить потенциальные риски безопасности. Взаимодействие между смарт-контрактами тщательно спроектировано, чтобы обеспечить упрощенный и ясный логический процесс, тем самым минимизируя возможность ошибок и уязвимостей. Более того, <strong>все смарт-контракты протокола являются открытыми и прозрачными, предоставляя полный аудит для любого стороннего наблюдателя</strong>.</p>
+<h2 id="чем-проще-тем-безопаснее">Чем проще, тем безопаснее</h2>
+<p>Смарт-контракты SOFA, которые обеспечивают основные функции платформы, следуют принципу «<strong>чем проще, тем безопаснее</strong>». Этот принцип стремится избежать ненужной сложности, чтобы снизить потенциальные риски безопасности. Взаимодействие между смарт-контрактами тщательно спроектировано, чтобы обеспечить упрощенный и ясный логический процесс, тем самым минимизируя возможность ошибок и уязвимостей. Более того, все смарт-контракты протокола являются открытыми и прозрачными, предоставляя полный аудиторский след любому стороннему наблюдателю.</p>
 <h2 id="механизм-обновления">Механизм обновления</h2>
-<p>Все контракты Vault будут наследовать обновляемые контракты OpenZepplin. После одобрения голосования управления <strong>контракты могут быть логически обновлены без изменения адреса кошелька контракта для обеспечения безопасности активов</strong>. Этот механизм позволяет исправлять уязвимости и оптимизировать функции с минимальными перебоями.</p>
+<p>Все контракты хранилищ будут наследовать обновляемые контракты OpenZepplin. После одобрения голосованием в рамках управления логика контрактов может быть обновлена без изменения адреса кошелька контракта для обеспечения безопасности активов. Этот механизм позволяет исправлять уязвимости и оптимизировать функции с минимальными перебоями.</p>
 <h3 id="множественные-аудиты-смарт-контрактов">Множественные аудиты смарт-контрактов</h3>
-<p><strong>SOFA продолжит искать подтверждения профессиональных аудитов смарт-контрактов от ведущих компаний в области безопасности</strong> для выявления и исправления потенциальных уязвимостей. К моменту запуска проекта код контрактов SOFA пройдет несколько раундов строгих проверок, чтобы соответствовать самым высоким стандартам аудитов безопасности. Более того, тот же строгий процесс аудита будет повторяться при любых значительных обновлениях протокола или функциональности.</p>
-<p>Найдите наши отчеты об аудите здесь.</p>
+<p>SOFA продолжит обращаться за профессиональными аудитами смарт-контрактов к ведущим компаниям отрасли в области безопасности для выявления и исправления потенциальных уязвимостей. К моменту запуска проекта код контрактов SOFA пройдет несколько раундов строгих проверок, чтобы соответствовать самым высоким из доступных стандартов аудита безопасности. Более того, тот же строгий процесс аудита будет повторяться при любых значительных обновлениях протокола или функциональности.</p>
+<p>Наши отчеты об аудите можно найти здесь.</p>
 <ul>
 <li><a href="https://github.com/zenith-security/reports/blob/main/reports/Audit%20Report%20-%20Sofa%20%28May%202024%29.pdf" target="_blank">Code4rena(Zenith)</a></li>
 <li><a href="https://github.com/peckshield/publications/blob/master/audit_reports/PeckShield-Audit-Report-Sofa-v1.0.pdf" target="_blank">Peckshield</a></li>
@@ -579,18 +637,18 @@
 <li><a href="https://reports.yaudit.dev/reports/01-2025-Sofa-Protocol" target="_blank">Automator2.0 и Dual Currency, проверенные yAudit</a></li>
 </ul>
 <h2 id="мониторинг-аномальной-активности-247">Мониторинг аномальной активности 24/7</h2>
-<p>Чтобы постоянно обеспечивать безопасность активов, <strong>SOFA внедрила систему мониторинга аномальной активности 24/7</strong> для всего протокола. Эта система может обнаруживать и реагировать на необычные паттерны или поведения транзакций в реальном времени, такие как потенциальные атаки безопасности или аномальные потоки средств. При обнаружении угроз наша система мониторинга может быстро срабатывать и принимать необходимые меры для предотвращения ущерба протоколу.</p>
-<h2 id="устойчивость-к-децентрализованным-атакам">Устойчивость к децентрализованным атакам</h2>
-<p>Как родной DeFi протокол, SOFA работает на децентрализованной сети серверов, что означает, что существует <strong>минимальный риск простоя системы из-за единой точки отказа</strong>. Благодаря распределенной архитектуре блокчейна данные реплицируются и хранятся на различных узлах, что повышает устойчивость системы и сопротивляемость кибератакам.</p>
+<p>Чтобы постоянно обеспечивать безопасность активов, SOFA внедрила систему мониторинга аномальной активности 24/7 для всего протокола. Эта система может в реальном времени обнаруживать необычные паттерны транзакций или поведение, такие как потенциальные атаки или аномальные потоки средств, и реагировать на них. При обнаружении угроз наша система мониторинга может быстро подать оповещения и принять необходимые меры для предотвращения ущерба протоколу.</p>
+<h2 id="устойчивость-к-атакам-благодаря-децентрализации">Устойчивость к атакам благодаря децентрализации</h2>
+<p>Как нативный DeFi-протокол, SOFA работает на децентрализованной сети серверов, что означает минимальный риск простоя системы из-за единой точки отказа. Благодаря распределенной архитектуре блокчейна данные реплицируются и хранятся на различных узлах, что повышает устойчивость системы и сопротивляемость кибератакам.</p>
 <p>Децентрализованные серверные решения предлагают следующие преимущества по сравнению с традиционными серверами данных:</p>
 <ul>
-<li><strong>Увеличенная стабильность</strong>: Распределяя сервисные узлы по всему миру, мы можем обеспечить высокую надежность для наших веб-сайтов и dApp-сервисов, предоставляя непрерывные услуги пользователям протокола.</li>
+<li><strong>Повышенная стабильность</strong>: Распределяя сервисные узлы по всему миру, мы можем обеспечить высокую надежность наших веб-сайтов и dApp-сервисов, предоставляя бесперебойные услуги пользователям протокола.</li>
 <li><strong>Улучшенная доступность</strong>: Децентрализованная структура гарантирует, что нет центральных узлов, которые могли бы стать узкими местами или единственными точками отказа.</li>
 <li><strong>Сопротивляемость атакам</strong>: Злоумышленникам потребуется скомпрометировать несколько узлов одновременно, чтобы повлиять на сервис, что значительно снижает вероятность успеха и укрепляет безопасность протокола.</li>
 </ul>
 <h2 id="защита-конфиденциальности-пользователей">Защита конфиденциальности пользователей</h2>
-<p>В дополнение к соблюдению наших принципов децентрализации, SOFA активно поддерживает конфиденциальность пользователей и защиту данных. <strong>Протокол не собирает и не хранит никакой личной информации, которая может быть использована для идентификации пользователей за пределами их адресов кошельков</strong>.</p>
-<p>С помощью продуманного проектирования контрактов, профессиональной проверки аудита, круглосуточного мониторинга и децентрализованных операций, SOFA стремится предоставить безопасную, надежную и защищающую конфиденциальность среду для всех пользователей DeFi.</p>
+<p>В дополнение к соблюдению наших принципов децентрализации, SOFA активно поддерживает конфиденциальность пользователей и защиту данных. Протокол не собирает и не хранит никакой личной информации, которая может быть использована для идентификации пользователей, кроме адресов их кошельков.</p>
+<p>Благодаря продуманному проектированию контрактов, профессиональной аудиторской проверке, круглосуточному мониторингу и децентрализованной работе SOFA стремится предоставить безопасную, надежную и защищающую конфиденциальность среду для всех пользователей DeFi.</p>
 
                                 
                                 </section>
@@ -618,7 +676,7 @@
 
             
                 
-                <a href="../technical-design/automator.html" class="navigation navigation-prev " aria-label="Previous page: Автоматизатор">
+                <a href="../technical-design/dual.html" class="navigation navigation-prev " aria-label="Previous page: Dual Currency">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
@@ -634,7 +692,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Безопасность","level":"1.7","depth":1,"next":{"title":"Программа поощрения за обнаружение ошибок","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"previous":{"title":"Автоматизатор","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},"articles":[{"title":"Программа поощрения за обнаружение ошибок","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"Рамки управления","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"Внешние непредвиденные обстоятельства и факторы риска","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ru","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/README.md","mtime":"2026-12-04T09:01:40.762Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ru"}});
+            gitbook.page.hasChanged({"page":{"description":"Безопасность является краеугольным камнем и основой любой децентрализованной платформы. Мы определяем безопасность протокола как охватывающую безопасность активов, защиту личной информации…","title":"Безопасность","level":"1.7","depth":1,"next":{"title":"Программа поощрения за обнаружение ошибок","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"previous":{"title":"Dual Currency","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]},"articles":[{"title":"Программа поощрения за обнаружение ошибок","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},{"title":"Рамки управления","level":"1.7.2","depth":2,"path":"security/governance.md","ref":"security/governance.md","articles":[]},{"title":"Внешние непредвиденные обстоятельства и факторы риска","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]}],"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ru","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/README.md","mtime":"2026-12-04T09:59:20.107Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ru"}});
         });
     </script>
 </div>

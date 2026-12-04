@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>サブグラフ · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="The Graph のインデックスプロトコルを使用して、リアルタイムで正確なブロックチェーンデータアクセスを提供し、効率的で応答性の高いアプリケーションの開発をサポートしています。">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -67,7 +67,7 @@
     <link rel="next" href="contracts.html" />
     
     
-    <link rel="prev" href="dapp-open-apis.html" />
+    <link rel="prev" href="dapp-open-apis-generic.html" />
     
 
     </head>
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA プロトコルへようこそ 🌏
+                    SOFA プロトコルへようこそ
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    稼ぐ
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    サージ
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 報酬の請求！ 🎁
+                    $RCH 報酬の請求！
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    オートメーター
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    デュアルカレンシー
             
                 </a>
             
@@ -438,7 +451,7 @@
                 <a href="marketmaker-open-apis.html">
             
                     
-                    マーケットメイカーオープンAPI
+                    マーケットメイカーオープン API
             
                 </a>
             
@@ -451,11 +464,56 @@
                 <a href="dapp-open-apis.html">
             
                     
-                    DAPP オープンAPI
+                    DAPP オープン API
             
                 </a>
             
 
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="dapp-open-apis-dnt.html">
+            
+                <a href="dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="dapp-open-apis-smart-trend.html">
+            
+                <a href="dapp-open-apis-smart-trend.html">
+            
+                    
+                    スマートトレンド
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="dapp-open-apis-generic.html">
+            
+                <a href="dapp-open-apis-generic.html">
+            
+                    
+                    汎用インターフェース
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -477,7 +535,7 @@
                 <a href="contracts.html">
             
                     
-                    デプロイメント契約
+                    デプロイ済みコントラクト
             
                 </a>
             
@@ -562,13 +620,13 @@
                                 <section class="normal markdown-section">
                                 
                                 <h1 id="サブグラフ">サブグラフ</h1>
-<p>私たちは、<a href="https://thegraph.com/" target="_blank">The Graph</a>のインデックスプロトコルを使用することで、リアルタイムで正確なブロックチェーンデータアクセスを提供し、効率的で応答性の高いアプリケーションの開発をサポートしています。サブグラフは、Ethereumに保存されたデータをインデックス化し、このデータをGraphQLを介してクエリするための強力なツールです。</p>
+<p>私たちは、<a href="https://thegraph.com/" target="_blank">The Graph</a> のインデックスプロトコルを使用することで、リアルタイムで正確なブロックチェーンデータアクセスを提供し、効率的で応答性の高いアプリケーションの開発をサポートしています。サブグラフは、Ethereum に保存されたデータをインデックス化し、このデータを GraphQL を介してクエリするための強力なツールです。</p>
 <p>以下は、カスタムサブグラフを利用してプロトコル内の関連データをクエリする方法です。</p>
 <table>
 <thead>
 <tr>
 <th>サブグラフ</th>
-<th>クエリURL</th>
+<th>クエリ URL</th>
 </tr>
 </thead>
 <tbody>
@@ -603,15 +661,15 @@
 </tbody>
 </table>
 <h2 id="サブグラフへのアクセス">サブグラフへのアクセス</h2>
-<p>私たちはプロトコルのデータのために特定のサブグラフを作成しました。これらのサブグラフには、トランザクション、アカウント、私たちのDeFi製品に関連する特定のイベントなど、ブロックチェーンからインデックス化されたさまざまなエンティティが含まれています。以下の手順に従って、サブグラフ内のデータをクエリできます。</p>
-<h3 id="ステップ1-エンドポイントを見つける">ステップ1: エンドポイントを見つける</h3>
-<p>インタラクションしたいサブグラフに対応するGraphQLエンドポイントURLを見つけます。これは通常、ウェブアドレスリンクとして表示されます。最新のエンドポイントを使用していることを確認してください。</p>
-<h3 id="ステップ2-スキーマを理解する">ステップ2: スキーマを理解する</h3>
+<p>私たちはプロトコルのデータのために特定のサブグラフを作成しました。これらのサブグラフには、トランザクション、アカウント、私たちの DeFi 商品に関連する特定のイベントなど、ブロックチェーンからインデックス化されたさまざまなエンティティが含まれています。以下の手順に従って、サブグラフ内のデータをクエリできます：</p>
+<h3 id="ステップ-1-エンドポイントを見つける">ステップ 1: エンドポイントを見つける</h3>
+<p>インタラクションしたいサブグラフに対応する GraphQL エンドポイント URL を見つけます。これは通常、ウェブアドレスリンクとして表示されます。最新のエンドポイントを使用していることを確認してください。</p>
+<h3 id="ステップ-2-スキーマを理解する">ステップ 2: スキーマを理解する</h3>
 <p>スキーマは、サブグラフ内のエンティティと実行可能なクエリのタイプを説明します。スキーマを理解することは、効率的なクエリを書くために重要です。</p>
-<h3 id="ステップ3-graphqlクエリを書く">ステップ3: GraphQLクエリを書く</h3>
-<p>スキーマに基づいて、サブグラフからデータをクエリするためのGraphQLクエリを書き始めることができます。GraphQLは非常に特定のクエリを可能にし、興味のあるフィールドのみを要求します。たとえば、各トランザクションの詳細情報をクエリしたい場合、次のようなクエリを書くことができます：</p>
-<pre><code>{
-  transactions(first: 5) {
+<h3 id="ステップ-3-graphql-クエリを書く">ステップ 3: GraphQL クエリを書く</h3>
+<p>スキーマに基づいて、サブグラフからデータをクエリするための GraphQL クエリを書き始めることができます。GraphQL は非常に特定のクエリを可能にし、興味のあるフィールドのみを要求します。たとえば、各トランザクションの詳細情報をクエリしたい場合、次のようなクエリを書くことができます：</p>
+<pre><code class="lang-graphql"><span class="hljs-punctuation">{</span>
+  transactions<span class="hljs-punctuation">(</span><span class="hljs-symbol">first</span><span class="hljs-punctuation">:</span> <span class="hljs-number">5</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
     vault
     tradingFeeRate
     totalCollateral
@@ -628,21 +686,24 @@
     collateralAtRiskPercentage
     borrowAPR
     anchorPrices
-}
-</code></pre><p>これにより、ブロックチェーン上の最初の5件の取引とその関連詳細が返されます。</p>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>これにより、ブロックチェーン上の最初の 5 件の取引とその関連詳細が返されます。</p>
 <h3 id="ステップ-4-クエリリクエストを送信">ステップ 4: クエリリクエストを送信</h3>
-<p>GraphQLをサポートする任意のHTTPクライアントを使用してクエリリクエストを送信します。curlのようなコマンドラインツールや、apollo-clientのようなアプリケーションに統合されたライブラリを使用できます。通常、リクエストはエンドポイントURLに対してPOSTリクエストとして送信されます。</p>
-<p>curlを使用した例コードは以下の通りです：</p>
-<pre><code>curl -X POST -H "Content-Type: application/json" --data '{"query": "{ transactions(first: 5) { id vault totalCollateral minter timestamp } }"}'  https://api.studio.thegraph.com/query/77961/sofa-mainnet/version/latest
-</code></pre><p>実際の状況に基づいてURLを置き換えてください。</p>
+<p>GraphQL をサポートする任意の HTTP クライアントを使用してクエリリクエストを送信します。curl のようなコマンドラインツールや、apollo-client のようなアプリケーションに統合されたライブラリを使用できます。通常、リクエストはエンドポイント URL に対して POST リクエストとして送信されます。</p>
+<p>curl を使用したコード例は以下の通りです：</p>
+<pre><code class="lang-bash">curl -X POST -H <span class="hljs-string">"Content-Type: application/json"</span> --data <span class="hljs-string">'{"query": "{ transactions(first: 5) { id vault totalCollateral minter timestamp } }"}'</span>  https://api.studio.thegraph.com/query/77961/sofa-mainnet/version/latest
+</code></pre>
+<p>実際の状況に基づいて URL を置き換えてください。</p>
 <h3 id="ステップ-5-レスポンスを分析して使用する">ステップ 5: レスポンスを分析して使用する</h3>
-<p>クエリリクエストが送信されると、GraphQLサービスはJSON形式でレスポンスを返します。このデータをアプリケーション内で処理するか、フロントエンドでユーザーに直接表示できます。</p>
+<p>クエリリクエストが送信されると、GraphQL サービスは JSON 形式でレスポンスを返します。このデータをアプリケーション内で処理するか、フロントエンドでユーザーに直接表示できます。</p>
 <h2 id="ベストプラクティス">ベストプラクティス</h2>
 <ul>
 <li><strong>クエリ変数を使用する</strong>: 同じ構造のクエリを異なるパラメータで頻繁に実行する必要がある場合、クエリ変数を使用するとクエリの再利用が容易になります。</li>
-<li><strong>エラーを処理する</strong>: 通常のレスポンスに加えて、GraphQLはエラー情報も返すことがあります。クライアントコードがこれらの状況を適切に処理できるようにしてください。</li>
+<li><strong>エラーを処理する</strong>: 通常のレスポンスに加えて、GraphQL はエラー情報も返すことがあります。クライアントコードがこれらの状況を適切に処理できるようにしてください。</li>
 </ul>
-<p>上記の手順に従うことで、SOFAプロトコルに関するデータをクエリするためにThe Graphを効果的に使用し、開発プロジェクトをサポートできます。さらなる情報については、残りの開発者ドキュメントやサブグラフ関連リソースを参照してください。</p>
+<p>上記の手順に従うことで、SOFA プロトコルに関するデータをクエリするために The Graph を効果的に使用し、開発プロジェクトをサポートできます。さらなる情報については、残りの開発者ドキュメントやサブグラフ関連リソースを参照してください。</p>
 
                                 
                                 </section>
@@ -670,12 +731,12 @@
 
             
                 
-                <a href="dapp-open-apis.html" class="navigation navigation-prev " aria-label="Previous page: DAPP オープンAPI">
+                <a href="dapp-open-apis-generic.html" class="navigation navigation-prev " aria-label="Previous page: 汎用インターフェース">
                     <i class="fa fa-angle-left"></i>
                 </a>
                 
                 
-                <a href="contracts.html" class="navigation navigation-next " aria-label="Next page: デプロイメント契約">
+                <a href="contracts.html" class="navigation navigation-next " aria-label="Next page: デプロイ済みコントラクト">
                     <i class="fa fa-angle-right"></i>
                 </a>
                 
@@ -686,7 +747,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"サブグラフ","level":"1.11.3","depth":2,"next":{"title":"デプロイメント契約","level":"1.11.4","depth":2,"path":"developer/contracts.md","ref":"developer/contracts.md","articles":[]},"previous":{"title":"DAPP オープンAPI","level":"1.11.2","depth":2,"path":"developer/dapp-open-apis.md","ref":"developer/dapp-open-apis.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"developer/subgraphs.md","mtime":"2026-12-04T09:01:40.757Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ja"}});
+            gitbook.page.hasChanged({"page":{"description":"The Graph のインデックスプロトコルを使用して、リアルタイムで正確なブロックチェーンデータアクセスを提供し、効率的で応答性の高いアプリケーションの開発をサポートしています。","title":"サブグラフ","level":"1.11.3","depth":2,"next":{"title":"デプロイ済みコントラクト","level":"1.11.4","depth":2,"path":"developer/contracts.md","ref":"developer/contracts.md","articles":[]},"previous":{"title":"汎用インターフェース","level":"1.11.2.3","depth":3,"path":"developer/dapp-open-apis-generic.md","ref":"developer/dapp-open-apis-generic.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"developer/subgraphs.md","mtime":"2026-12-04T09:59:20.104Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ja"}});
         });
     </script>
 </div>

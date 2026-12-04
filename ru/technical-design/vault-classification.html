@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>Классификация хранилищ · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="Контракт хранилища использует стандарт ERC-1155 для поддержки взаимозаменяемости Токенов Позиции с одинаковой ценой страйка и временем истечения.">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 Добро пожаловать в протоколы SOFA 🌏
+                    Добро пожаловать в протоколы SOFA
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    Заработок
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    Скачок
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    Получение ваших вознаграждений $RCH! 🎁
+                    Получение ваших вознаграждений $RCH!
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="automator.html">
             
                     
-                    Автоматизатор
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="dual.html">
+            
+                <a href="dual.html">
+            
+                    
+                    Dual Currency
             
                 </a>
             
@@ -380,7 +393,7 @@
                 <a href="../tokenomics/rch-scenario.html">
             
                     
-                    Гипотетический сценарий $RCH (LP + Кумулятивныеairdrops)
+                    Гипотетический сценарий обращения $RCH (LP + накопленные аирдропы)
             
                 </a>
             
@@ -398,7 +411,7 @@
                 <a href="../sofa-point/">
             
                     
-                    $SOFA Очки
+                    Очки $SOFA
             
                 </a>
             
@@ -457,6 +470,51 @@
             
 
             
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    Smart Trend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    Общий интерфейс
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
         </li>
     
         <li class="chapter " data-level="1.11.3" data-path="../developer/subgraphs.html">
@@ -477,7 +535,7 @@
                 <a href="../developer/contracts.html">
             
                     
-                    Контракты на развертывание
+                    Развернутые контракты
             
                 </a>
             
@@ -561,34 +619,127 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="классификация-хранилищ">Классификация Хранилищ</h1>
-<p>Контракт Хранилища использует стандарт ERC-1155 для <strong>поддержки взаимозаменяемости Токенов Позиции с одинаковой ценой исполнения и временем истечения</strong>. Токены с разными ценами исполнения или временем истечения будут иметь разные идентификаторы токенов (т.е. как NFT), оставаясь при этом под одним и тем же контрактом Хранилища.</p>
-<p>Протокол SOFA разработан с гибкостью <strong>для поддержки любого типа структурированного продукта и деноминации обеспечения</strong>, хотя будет сделано различие в том, содержит ли основной продукт функцию 'защиты капитала' или нет. Таким образом, наши <strong>дизайны Хранилищ разделены на 2 основные, самопоясняющиеся категории продуктов под названием 'Заработок' и 'Увеличение'</strong>.</p>
-<p>Пример Таксономии Хранилищ на Запуске SOFA</p>
-<p><img src="../../static/NON1bznnEocSeJxK0mAuxBR0sqh.png" alt=""></img></p>
-<h2 id="доступные-продукты-на-запуске">Доступные Продукты на Запуске</h2>
-<p>В качестве нашего первоначального доказательства концепции мы сначала сосредоточимся на трех популярных структурах продуктов под названием <strong>'Диапазонный' и 'Тренд'</strong>. Более того, все эти продукты доступны как в протоколах Заработка, так и Увеличения. Более того, дополнительные типы продуктов будут постоянно добавляться на основе спроса пользователей и отзывов экосистемы.</p>
-<h2 id="диапазонные-продукты">Диапазонные Продукты</h2>
-<h3 id="обзор-продукта">Обзор Продукта</h3>
-<p>Диапазонные продукты представляют собой тип структурированного продукта, основанного на ценовых границах. <strong>Депозиторы могут получать прибыль, если основной актив не коснется заранее установленных барьеров в течение наблюдательного периода до истечения срока</strong>. Эти продукты подходят для пользователей, которые ожидают, что рынок останется в фазе боковой консолидации с низкой волатильностью.</p>
-<p>Ссылаясь на диаграмму выплат ниже, пользователь считает, что BTC будет находиться в диапазоне, определенном нижним и верхним барьерами, но не хочет нести значительные убытки, даже если его мнение окажется неверным. Продукт Диапазонный гарантирует пользователю минимальную базовую доходность (A), даже если цена диапазона вырвется с любой стороны, но пользователь будет иметь право на дополнительную прибыль, эквивалентную (A+B), если цены останутся в пределах барьеров.</p>
-<p>Что касается вариантов настройки, <strong>пользователь может свободно регулировать ширину ценового диапазона, что приведет к различному профилю базовой и верхней прибыли в зависимости от выбранных уровней</strong>. Естественно, указание более узкого ценового диапазона представляет собой более агрессивную ставку на низкую волатильность, что приведет к более высоким доходам. Напротив, более широкий ценовой диапазон снизит избыточную прибыль в обмен на более высокую вероятность выигрыша. Наконец, для удобства управления продукт может быть настроен на автоматическое 'перекатывание' по истечении срока как продолжение ставки при следующем обновлении протокола. (Функция 'перекатывания' будет внедрена на следующем этапе обновления).</p>
-<p><img src="../../static/Yfu7bNF7soTStDxRAp7u4g31sTe.png" alt=""></img></p>
-<h2 id="трендовые-продукты">Трендовые Продукты</h2>
-<h3 id="обзор-продукта">Обзор Продукта</h3>
-<p><strong>Трендовый продукт подходит для депозиторов, которые ожидают, что рынок вскоре пройдет через плавный и стабильный тренд, но все же желают некоторой защиты от убытков</strong>. Определяя как нижнюю, так и верхнюю ценовую границу, пользователи начнут накапливать доходы, как только основной инструмент пересечет начальный ценовой порог, с увеличением выплат до достижения максимума на 2-й границе.</p>
-<p>Более того, в отличие от Диапазонного продукта, Трендовый продукт только наблюдает на момент расчета, попадает ли цена основного актива в установленный диапазон, чтобы определить окончательную прибыль (т.е. европейский опцион). <strong>Этот продукт доступен как через Бычьи, так и через Медвежьи выражения</strong>.</p>
-<p>В качестве примера, если пользователь настроен на рост BTC и предсказывает, что в течение следующих семи дней цена BTC останется выше $68,500, но не превысит $71,500, он может выбрать покупку Бычьего Трендового продукта, установив $68,500 как нижний предел и $71,500 как верхний предел диапазона прибыли. Ссылаясь на диаграмму ниже, на момент расчета пользователь будет иметь право на выплату от базовой прибыли (A) до верхнего предела (A+B), в зависимости от того, какова цена BTC на тот момент.</p>
-<p><img src="../../static/VPCFbWcRso4WYsxeEExu2Wrjsyv.png" alt=""></img></p>
-<h3 id="применимые-сценарии">Применимые Сценарии</h3>
-<p>Продукт может быть <strong>подходящим для вкладчиков, которые верят, что актив отреагирует на конкретное экономическое событие, но также обеспокоены риском снижения цены, если они окажутся неправы</strong> в своем рыночном прогнозе.</p>
-<p>Например, пользователь может желать спекулировать на ценах BTC на следующем решении FOMC, событии халвинга или объявлении о следующем одобрении ETF. Эта стратегия <strong>подходит для пользователей, которые уверены в рынке в отношении этих важных, но рискованных событий, и хотят оставаться дисциплинированными в управлении убытками на случай, если их мнение окажется неверным</strong>.</p>
-<h2 id="shark-fin-для-позже">Shark Fin (Для позже)</h2>
+                                <h1 id="классификация-хранилищ">Классификация хранилищ</h1>
+<p>Контракт хранилища использует стандарт ERC-1155 для поддержки взаимозаменяемости Токенов Позиции с одинаковой ценой страйка и временем истечения. Токены с разными ценами страйка или временем истечения будут иметь разные идентификаторы токенов (т.е. как NFT), оставаясь при этом под одним и тем же контрактом хранилища.</p>
+<p>Протокол SOFA разработан с гибкостью для поддержки любого типа структурированного продукта и деноминации обеспечения, хотя будет проводиться различие в том, содержит ли базовый продукт функцию «защиты основной суммы» или нет. Таким образом, наши дизайны хранилищ разделены на 2 основные, говорящие сами за себя категории продуктов под названием «Earn» и «Surge».</p>
+<p>Пример таксономии хранилищ на момент запуска SOFA</p>
+<p><img src="../../static/NON1bznnEocSeJxK0mAuxBR0sqh.png" alt="Классификация хранилищ"></img></p>
+<h2 id="доступные-продукты-на-момент-запуска">Доступные продукты на момент запуска</h2>
+<p>В качестве нашего первого подтверждения концепции мы сначала сосредоточимся на двух популярных структурах продуктов под названием <strong>«Rangebound» и «Trend»</strong>. Кроме того, все эти продукты доступны как в протоколе Earn, так и в протоколе Surge. Более того, дополнительные типы продуктов будут постоянно добавляться на основе спроса пользователей и отзывов экосистемы.</p>
+<h2 id="продукты-rangebound">Продукты Rangebound</h2>
 <h3 id="обзор-продукта">Обзор продукта</h3>
-<p>По сравнению с продуктами Rangebound и Trend, продукт 'Shark Fin' относительно более известен на рынках TradFi благодаря своему запоминающемуся названию. Его дизайн и выплаты схожи с Trend (т.е. европейский опцион), с <strong>главным исключением, что вкладчик спекулирует гораздо более агрессивно на цены, находящиеся в определенном диапазоне</strong>.</p>
-<p>Иными словами, продукт Shark Fin <strong>принимает более консервативный взгляд на рыночную волатильность, жертвуя большей прибылью при большом движении рынка в обмен на более агрессивные прибыли в пределах нижних ценовых границ</strong>.</p>
-<p>Например, предположим, что пользователь оптимистично настроен по отношению к BTC, но уверен, что он не преодолеет определенную верхнюю границу на уровне сильного технического сопротивления. В таком сценарии пользователь может выбрать покупку продукта Bullish Shark Fin с профилем выплат, как показано на диаграмме ниже. При расчете продукта пользователь получит доход в диапазоне от (A) до (A+B) в зависимости от того, где находится спотовый BTC; однако, в отличие от продуктов Trend, обратите внимание, что доход <em>снижается</em> до (A+C) при пробитии верхней ценовой границы, предлагая компромисс в обмен на более агрессивные прибыли в предыдущем диапазоне.</p>
-<p><img src="../../static/LaiabPyJAokoogxs2luuq7hsslb.png" alt=""></img></p>
+<p>Продукты Rangebound представляют собой тип структурированного продукта, основанного на ценовых границах. Вкладчики могут получать прибыль, если базовый актив не коснется заранее установленных барьеров в течение периода наблюдения до истечения срока. Эти продукты подходят для пользователей, которые ожидают, что рынок останется в фазе боковой консолидации с низкой волатильностью.</p>
+<p>Обратимся к диаграмме выплат ниже: пользователь считает, что BTC будет находиться в диапазоне, определенном нижним и верхним барьерами, но не хочет нести значительные убытки, даже если его мнение окажется неверным. Продукт Rangebound гарантирует пользователю минимальную базовую доходность (A), даже если цена выйдет из диапазона с любой стороны, но пользователь будет иметь право на дополнительную прибыль, эквивалентную (A+B), если цены останутся в пределах барьеров.</p>
+<p>Что касается вариантов настройки, пользователь может свободно регулировать ширину ценового диапазона, что приведет к различному профилю базовой и дополнительной прибыли в зависимости от выбранных уровней. Естественно, указание более узкого ценового диапазона представляет собой более агрессивную ставку на низкую волатильность, что приведет к более высокой дополнительной доходности. Напротив, более широкий ценовой диапазон снизит избыточную прибыль в обмен на более высокую вероятность выигрыша. Наконец, для удобства управления продукт можно будет настроить на автоматическое «перекладывание» по истечении срока как продолжение ставки при последующем обновлении протокола. (Функция «перекладывания» будет внедрена на следующем этапе обновления).</p>
+<p><img src="../../static/Yfu7bNF7soTStDxRAp7u4g31sTe.png" alt="Обзор продукта"></img></p>
+<h2 id="продукты-trend">Продукты Trend</h2>
+<h3 id="обзор-продукта">Обзор продукта</h3>
+<p>Продукт Trend подходит для вкладчиков, которые ожидают, что рынок вскоре войдет в плавный и стабильный тренд, но все же желают некоторой защиты от убытков. Определяя как нижнюю, так и верхнюю ценовую границу, пользователи начнут накапливать доход, как только базовый инструмент пересечет начальный ценовой порог, с увеличением выплат до достижения максимума на 2-й границе.</p>
+<p>Более того, в отличие от продукта Rangebound, продукт Trend только на момент расчета проверяет, попадает ли цена базового актива в установленный диапазон, чтобы определить окончательную прибыль (т.е. европейский опцион). Этот продукт доступен как в бычьем, так и в медвежьем варианте.</p>
+<p>В качестве примера, если пользователь настроен на рост BTC и предсказывает, что в течение следующих семи дней цена BTC останется выше $68,500, но не превысит $71,500, он может выбрать покупку продукта Bull Trend, установив $68,500 как нижний предел и $71,500 как верхний предел диапазона прибыли. Согласно диаграмме ниже, на момент расчета пользователь будет иметь право на выплату от базовой прибыли (A) до верхнего предела (A+B), в зависимости от того, какова цена BTC на тот момент.</p>
+<p><img src="../../static/VPCFbWcRso4WYsxeEExu2Wrjsyv.png" alt="Обзор продукта"></img></p>
+<h3 id="применимые-сценарии">Применимые сценарии</h3>
+<p>Продукт может быть подходящим для вкладчиков, которые верят, что актив сильно отреагирует на конкретное экономическое событие, но также обеспокоены риском снижения цены, если они окажутся неправы в своем рыночном прогнозе.</p>
+<p>Например, пользователь может желать спекулировать на ценах BTC в преддверии следующего решения FOMC, халвинга или объявления о следующем одобрении ETF. Эта стратегия подходит для пользователей, которые твердо уверены в своем взгляде на рынок перед этими важными, но рискованными событиями и хотят оставаться дисциплинированными в управлении убытками на случай, если их мнение окажется неверным.</p>
+<h2 id="shark-fin-на-будущее">Shark Fin (на будущее)</h2>
+<h3 id="обзор-продукта">Обзор продукта</h3>
+<p>По сравнению с продуктами Rangebound и Trend, продукт «Shark Fin» относительно более известен на рынках TradFi благодаря своему запоминающемуся названию. Его дизайн и выплаты схожи с Trend (т.е. европейский опцион), с тем главным исключением, что вкладчик гораздо более агрессивно спекулирует на том, что цены окажутся в определенном диапазоне.</p>
+<p>Иными словами, продукт Shark Fin принимает более консервативный взгляд на рыночную волатильность, жертвуя большей частью прибыли при сильном движении рынка в обмен на более агрессивную прибыль в пределах нижних ценовых границ.</p>
+<p>Например, предположим, что пользователь оптимистично настроен по отношению к BTC, но твердо уверен, что он не преодолеет определенную верхнюю границу на уровне сильного технического сопротивления. В таком сценарии пользователь может выбрать покупку продукта Bullish Shark Fin с профилем выплат, как показано на диаграмме ниже. При расчете продукта пользователь получит доход в диапазоне от (A) до (A+B) в зависимости от того, где находится спотовая цена BTC; однако, в отличие от продуктов Trend, обратите внимание, что доход <em>снижается</em> до (A+C) при пробитии верхнего ценового барьера, что является компромиссом в обмен на более агрессивную прибыль в предшествующем диапазоне.</p>
+<p><img src="../../static/LaiabPyJAokoogxs2luuq7hsslb.png" alt="Обзор продукта"></img></p>
+<h2 id="справочник-контрактов-хранилищ">Справочник контрактов хранилищ</h2>
+<p>В таблице ниже контракты хранилищ из репозитория <a href="https://github.com/sofa-org/sofa-protocol" target="_blank">sofa-protocol</a> сопоставлены с продуктами, которые они обслуживают. Адреса развертывания перечислены в разделе <a href="../developer/contracts.html">Развернутые контракты</a>.</p>
+<table>
+<thead>
+<tr>
+<th><strong>Контракт</strong></th>
+<th><strong>Продукт</strong></th>
+<th><strong>Токен депозита</strong></th>
+<th><strong>Где находится депозит</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SmartTrendVault</code>, <code>DNTVault</code></td>
+<td>Surge (Trend, Rangebound)</td>
+<td>USDT, $RCH и другие обычные токены</td>
+<td>Хранится в хранилище</td>
+</tr>
+<tr>
+<td><code>AAVESmartTrendVault</code>, <code>AAVEDNTVault</code></td>
+<td>Earn (Trend, Rangebound)</td>
+<td>USDT, USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHSmartTrendVault</code>, <code>StETHDNTVault</code></td>
+<td>Earn (Trend, Rangebound)</td>
+<td>stETH</td>
+<td>Хранится в виде stETH</td>
+</tr>
+<tr>
+<td><code>RCHSmartTrendVault</code>, <code>RCHDNTVault</code></td>
+<td>SOFA Earn (Trend, Rangebound)</td>
+<td>$RCH</td>
+<td>Стейкинг $RCH</td>
+</tr>
+<tr>
+<td><code>CrvUSDSmartTrendVault</code></td>
+<td>Earn (Trend)</td>
+<td>crvUSD</td>
+<td>Сбережения Curve (scrvUSD)</td>
+</tr>
+<tr>
+<td><code>SUSDaSmartTrendVault</code></td>
+<td>Earn (Trend)</td>
+<td>sUSDa</td>
+<td>Хранится в виде sUSDa</td>
+</tr>
+<tr>
+<td><code>LeverageSmartTrendVault</code>, <code>LeverageDNTVault</code></td>
+<td>Leverage Earn (Trend, Rangebound)</td>
+<td>USDT, USDC</td>
+<td>Aave</td>
+</tr>
+<tr>
+<td><code>StETHLeverageSmartTrendVault</code>, <code>StETHLeverageDNTVault</code></td>
+<td>Leverage Earn (Trend, Rangebound)</td>
+<td>stETH</td>
+<td>Хранится в виде stETH</td>
+</tr>
+<tr>
+<td><code>RebaseSmartTrendVault</code></td>
+<td>Earn (Trend) для ребейз-токенов</td>
+<td>rtCIC и подобные</td>
+<td>Хранится в виде ребейз-токена</td>
+</tr>
+<tr>
+<td><code>DualVault</code></td>
+<td>Dual Currency</td>
+<td>CRV</td>
+<td>Хранится в хранилище</td>
+</tr>
+<tr>
+<td><code>AAVEDualVault</code>, <code>CrvUSDDualVault</code>, <code>RCHDualVault</code></td>
+<td>Dual Currency</td>
+<td>USDT, crvUSD, $RCH</td>
+<td>Aave, сбережения Curve, стейкинг $RCH</td>
+</tr>
+<tr>
+<td><code>SimpleSmartTrendVault</code>, <code>RebaseSmartTrendVault</code> (версии для Automator)</td>
+<td>Хранилища Trend, через которые торгуют Automator</td>
+<td>scrvUSD, aUSDT, aUSDC</td>
+<td>Хранится в виде доходного токена</td>
+</tr>
+<tr>
+<td><code>Automator</code>, <code>CrvUSDAutomator</code>, <code>AutomatorFactory</code> и его базовые контракты</td>
+<td>Automator</td>
+<td>USDT, USDC, crvUSD, $RCH, stETH</td>
+<td>Aave, сбережения Curve, стейкинг $RCH или stETH, в зависимости от Automator</td>
+</tr>
+</tbody>
+</table>
+<p>Хранилища Trend используют стратегии <code>SmartBull</code> и <code>SmartBear</code>, а хранилища Rangebound — стратегию <code>DNT</code>.</p>
 
                                 
                                 </section>
@@ -632,7 +783,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Классификация хранилищ","level":"1.6.1","depth":2,"next":{"title":"Определение вашего уровня риска","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"Технический дизайн","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"Классификация хранилищ","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"Определение вашего уровня риска","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"Конструкция оракула","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"Соображения по расчетам в блокчейне","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"Комиссии протокола","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Автоматизатор","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ru","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/vault-classification.md","mtime":"2026-12-04T09:01:40.763Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ru"}});
+            gitbook.page.hasChanged({"page":{"description":"Контракт хранилища использует стандарт ERC-1155 для поддержки взаимозаменяемости Токенов Позиции с одинаковой ценой страйка и временем истечения.","title":"Классификация хранилищ","level":"1.6.1","depth":2,"next":{"title":"Определение вашего уровня риска","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},"previous":{"title":"Технический дизайн","level":"1.6","depth":1,"path":"technical-design/README.md","ref":"technical-design/README.md","articles":[{"title":"Классификация хранилищ","level":"1.6.1","depth":2,"path":"technical-design/vault-classification.md","ref":"technical-design/vault-classification.md","articles":[]},{"title":"Определение вашего уровня риска","level":"1.6.2","depth":2,"path":"technical-design/risk-prefer.md","ref":"technical-design/risk-prefer.md","articles":[]},{"title":"Конструкция оракула","level":"1.6.3","depth":2,"path":"technical-design/oracle.md","ref":"technical-design/oracle.md","articles":[]},{"title":"Соображения по расчетам в блокчейне","level":"1.6.4","depth":2,"path":"technical-design/settlement.md","ref":"technical-design/settlement.md","articles":[]},{"title":"Комиссии протокола","level":"1.6.5","depth":2,"path":"technical-design/fees.md","ref":"technical-design/fees.md","articles":[]},{"title":"Automator","level":"1.6.6","depth":2,"path":"technical-design/automator.md","ref":"technical-design/automator.md","articles":[]},{"title":"Dual Currency","level":"1.6.7","depth":2,"path":"technical-design/dual.md","ref":"technical-design/dual.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ru","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"technical-design/vault-classification.md","mtime":"2026-12-04T09:59:20.108Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ru"}});
         });
     </script>
 </div>

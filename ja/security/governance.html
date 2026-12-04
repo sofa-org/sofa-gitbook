@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <title>ガバナンスフレームワーク · SOFA.org Documentation</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="">
+        <meta name="description" content="SOFA.org は、DeFi エコシステム内での分散型ガバナンスの価値を認識しており、ガバナンスフレームワークはガバナンストークン保有者に意思決定権を与えます。">
         <meta name="generator" content="HonKit 6.2.6">
         <meta name="author" content="SOFA.org">
         
@@ -127,7 +127,7 @@
                 <a href="../protocols/">
             
                     
-                    🌏 SOFA プロトコルへようこそ 🌏
+                    SOFA プロトコルへようこそ
             
                 </a>
             
@@ -167,7 +167,7 @@
                 <a href="../user-guide/earn.html">
             
                     
-                    稼ぐ
+                    Earn
             
                 </a>
             
@@ -180,7 +180,7 @@
                 <a href="../user-guide/surge.html">
             
                     
-                    サージ
+                    Surge
             
                 </a>
             
@@ -193,7 +193,7 @@
                 <a href="../user-guide/claim.html">
             
                     
-                    $RCH 報酬の請求！ 🎁
+                    $RCH 報酬の請求！
             
                 </a>
             
@@ -290,7 +290,20 @@
                 <a href="../technical-design/automator.html">
             
                     
-                    オートメーター
+                    Automator
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="../technical-design/dual.html">
+            
+                <a href="../technical-design/dual.html">
+            
+                    
+                    デュアルカレンシー
             
                 </a>
             
@@ -438,7 +451,7 @@
                 <a href="../developer/marketmaker-open-apis.html">
             
                     
-                    マーケットメイカーオープンAPI
+                    マーケットメイカーオープン API
             
                 </a>
             
@@ -451,11 +464,56 @@
                 <a href="../developer/dapp-open-apis.html">
             
                     
-                    DAPP オープンAPI
+                    DAPP オープン API
             
                 </a>
             
 
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.11.2.1" data-path="../developer/dapp-open-apis-dnt.html">
+            
+                <a href="../developer/dapp-open-apis-dnt.html">
+            
+                    
+                    DNT
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.2" data-path="../developer/dapp-open-apis-smart-trend.html">
+            
+                <a href="../developer/dapp-open-apis-smart-trend.html">
+            
+                    
+                    スマートトレンド
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.11.2.3" data-path="../developer/dapp-open-apis-generic.html">
+            
+                <a href="../developer/dapp-open-apis-generic.html">
+            
+                    
+                    汎用インターフェース
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -477,7 +535,7 @@
                 <a href="../developer/contracts.html">
             
                     
-                    デプロイメント契約
+                    デプロイ済みコントラクト
             
                 </a>
             
@@ -562,16 +620,16 @@
                                 <section class="normal markdown-section">
                                 
                                 <h1 id="ガバナンスフレームワーク">ガバナンスフレームワーク</h1>
-<p>SOFA.orgは、DeFiエコシステム内での分散型ガバナンスの価値を認識しており、私たちのガバナンスフレームワークは、ガバナンストークン保有者（$SOFA）にプロトコルの方向性を導くための特定の意思決定権を与えます。</p>
-<p>さらに、マルチシグウォレット、タイムロック契約、信頼できる投票プラットフォーム（Snapshot.org）の慎重な使用を通じて、私たちはガバナンスプロセスが透明で、安全かつ包括的であることを確保するよう努めています。</p>
+<p>SOFA.org は、DeFi エコシステム内での分散型ガバナンスの価値を認識しており、私たちのガバナンスフレームワークは、ガバナンストークン保有者（$SOFA）にプロトコルの方向性を導くための特定の意思決定権を与えます。</p>
+<p>さらに、マルチシグウォレット、タイムロックコントラクト、信頼できる投票プラットフォーム（Snapshot.org）の慎重な使用を通じて、私たちはガバナンスプロセスが透明で、安全かつ包括的であることを確保するよう努めています。</p>
 <p><strong>コアメカニズム</strong></p>
 <ul>
-<li><strong>マルチシグウォレット:</strong>  取引の実行が行われる前に、指定されたコミュニティメンバーまたは利害関係者からの複数の承認が必要です。  これにより、意思決定が単一の主体によってではなく、共同で行われることが保証され、ガバナンスの堅牢性が強化されます。</li>
-<li><strong>タイムロック契約:</strong>  タイムロック契約は、提案の開始とその実行の間に遅延を追加します。  この遅延は、コミュニティが提案された変更をレビューし、反応するためのウィンドウを提供し、もう一つのセキュリティとガバナンスの透明性の層を追加します。</li>
-<li><strong>Snapshot.org:</strong>  Snapshotは、ガバナンストークン保有者がガス料金をかけずに提案に投票できる分散型投票プラットフォームです。  これは、ガバナンス提案を実施するためのユーザーフレンドリーなインターフェースを提供することで、コミュニティの関与と意思決定を促進します。</li>
-<li><strong>$SOFAトークン:</strong>  $SOFAトークンは、SOFAガバナンスシステムの中心にあります。  このガバナンストークンは、コミュニティメンバーが提案されたイニシアティブの投票および意思決定プロセスに参加する権利を提供します。</li>
+<li><strong>マルチシグウォレット:</strong>  取引の実行が行われる前に、指定されたコミュニティメンバーまたは利害関係者からの複数の承認が必要です。これにより、意思決定が単一の主体によってではなく、共同で行われることが保証され、ガバナンスの堅牢性が強化されます。</li>
+<li><strong>タイムロックコントラクト</strong>: タイムロックコントラクトは、提案の開始とその実行の間に遅延を追加します。この遅延は、コミュニティが提案された変更をレビューし、反応するためのウィンドウを提供し、もう一つのセキュリティとガバナンスの透明性の層を追加します。</li>
+<li><strong>Snapshot.org</strong>: Snapshot は、ガバナンストークン保有者がガス料金をかけずに提案に投票できる分散型投票プラットフォームです。これは、ガバナンス提案を実施するためのユーザーフレンドリーなインターフェースを提供することで、コミュニティの関与と意思決定を促進します。</li>
+<li><strong>$SOFA トークン</strong>: $SOFA トークンは、SOFA ガバナンスシステムの中心にあります。このガバナンストークンは、コミュニティメンバーが提案されたイニシアティブの投票および意思決定プロセスに参加する権利として機能します。</li>
 </ul>
-<p>これらのツールの組み合わせは、<strong>SOFAのガバナンスモデルが民主的かつコミュニティの合意の下で運営されることを保証します</strong>。  優先されるガバナンスガイドラインは、トークン所有を通じてプロトコルユーザーと利害関係者の長期的な成功と利益の整合を促進することです。</p>
+<p>これらのツールの組み合わせは、SOFA のガバナンスモデルが民主的かつコミュニティの合意の下で運営されることを保証します。最優先のガバナンス指針は、トークン所有を通じてプロトコルユーザーと利害関係者の長期的な成功と利益の整合を促進することです。</p>
 
                                 
                                 </section>
@@ -615,7 +673,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"ガバナンスフレームワーク","level":"1.7.2","depth":2,"next":{"title":"外部の不測の事態とリスク要因","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]},"previous":{"title":"バグバウンティプログラム","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/governance.md","mtime":"2026-12-04T09:01:40.758Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:01:53.196Z"},"basePath":"..","book":{"language":"ja"}});
+            gitbook.page.hasChanged({"page":{"description":"SOFA.org は、DeFi エコシステム内での分散型ガバナンスの価値を認識しており、ガバナンスフレームワークはガバナンストークン保有者に意思決定権を与えます。","title":"ガバナンスフレームワーク","level":"1.7.2","depth":2,"next":{"title":"外部の不測の事態とリスク要因","level":"1.7.3","depth":2,"path":"security/external.md","ref":"security/external.md","articles":[]},"previous":{"title":"バグバウンティプログラム","level":"1.7.1","depth":2,"path":"security/bug-bounty.md","ref":"security/bug-bounty.md","articles":[]},"dir":"ltr"},"config":{"plugins":["katex","-lunr","-search","search-plus","back-to-top-button","chapter-fold","intopic-toc"],"styles":{"website":"styles/website.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":2},"back-to-top-button":{},"chapter-fold":{},"katex":{"delimiters":[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"\\(","right":"\\)","display":false},{"left":"$","right":"$","display":false}]},"search-plus":{},"intopic-toc":{"selector":".markdown-section h2, .markdown-section h3","mode":"nested","maxDepth":2,"isCollapsed":false,"isScrollspyActive":true,"visible":true,"label":{"de":"Auf dieser Seite","zh-tw":"本頁內容","ru":"На этой странице","ko":"이 페이지의 내용","en":"On this page","fr":"Sur cette page","zh":"本页内容","ar":"في هذه الصفحة","ja":"このページの内容"}},"highlight":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"SOFA.org","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"SOFA.org Documentation","language":"ja","gitbook":"*","description":"Documentation for SOFA.org and the SOFA protocols: products, technical design, tokenomics, and developer references."},"file":{"path":"security/governance.md","mtime":"2026-12-04T09:59:20.104Z","type":"markdown"},"gitbook":{"version":"6.2.6","time":"2026-12-04T09:59:30.871Z"},"basePath":"..","book":{"language":"ja"}});
         });
     </script>
 </div>
